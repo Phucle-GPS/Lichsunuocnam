@@ -288,6 +288,17 @@
    "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/phu-xuan-1786/nguon.json"
   },
   {
+   "id": "thang-long-1786",
+   "ten": "Thăng Long 1786",
+   "nam": 1786,
+   "video": "phim-ban-do/thang-long-1786.mp4",
+   "anh_bia": "phim-ban-do/thang-long-1786.jpg",
+   "thoi_luong": "1:07",
+   "ngay": "2026-11-29",
+   "mo_ta": "Mùa hè năm 1786, đoàn quân Tây Sơn của Nguyễn Huệ tiến ra Bắc, chấm dứt hơn hai trăm năm cát cứ của họ Trịnh.",
+   "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/thang-long-1786/nguon.json"
+  },
+  {
    "id": "dong-da-1789",
    "ten": "Ngọc Hồi – Đống Đa 1789",
    "nam": 1789,
