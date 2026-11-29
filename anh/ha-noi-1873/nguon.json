@@ -1,0 +1,44 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Cửa Nam thành Hà Nội (ảnh thời Pháp)",
+  "credit": "Ảnh: Khuyết danh (bưu ảnh thời Pháp) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (bưu ảnh thời Pháp)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Hanoi_-_La_Porte_du_Sud_de_la_Citadelle_(1).jpg",
+  "tep": "File:Hanoi - La Porte du Sud de la Citadelle (1).jpg"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Chân dung Nguyễn Tri Phương – vị lão tướng giữ thành Hà Nội năm 1873",
+  "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2n_dung_Danh_t%C6%B0%E1%BB%9Bng_Nguy%E1%BB%85n_Tri_Ph%C6%B0%C6%A1ng.jpg",
+  "tep": "File:Chân dung Danh tướng Nguyễn Tri Phương.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Bản đồ thành Hà Nội và vùng lân cận thời Pháp (Charles Halais)",
+  "credit": "Ảnh: Charles Halais (bản đồ) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Charles Halais (bản đồ)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Citadelle_de_Hano%C3%AF_(Plan_de_Hano%C3%AF_et_de_ses_Environs).png",
+  "tep": "File:Citadelle de Hanoï (Plan de Hanoï et de ses Environs).png",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Cửa Bắc thành Hà Nội – còn vết đạn đại bác thời Pháp đánh thành",
+  "credit": "Ảnh: Nguyễn Thanh Quang · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "artist": "Nguyễn Thanh Quang",
+  "nguon": "https://commons.wikimedia.org/wiki/File:B%E1%BA%AFc_M%C3%B4n,_v%E1%BA%BFt_%C4%91%E1%BA%A1i_b%C3%A1c.JPG",
+  "tep": "File:Bắc Môn, vết đại bác.JPG"
+ }
+]

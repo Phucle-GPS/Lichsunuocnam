@@ -1200,3 +1200,34 @@ if (!only || only === 'nhat-tao-1861') { const id = 'nhat-tao-1861', H = moTran(
       { xy: tau, chu: 'Tàu Hy Vọng bốc cháy dữ dội rồi chìm', ben: 'ta', t0: 26.2, t1: 30.8 },
       { xy: at(R(2), .2), chu: 'Tiếng vang của trận đánh khiến quân Pháp bàng hoàng', ben: 'ta', t0: 31, t1: 34.2 }] };
   ghi(id, kb); }
+
+/* ==================== THÀNH HÀ NỘI 1873 (Nguyễn Tri Phương giữ thành, Garnier) ==================== */
+if (!only || only === 'ha-noi-1873') { const id = 'ha-noi-1873', H = moTran(id), { R, at, DD, ganDat, thuy } = H;
+  const TH = DD['Thành Hà Nội'], CN = DD['Cửa Nam'], TT = DD['Trường Thi (quân Garnier đóng)'], T0 = thuy(0);
+  const kb = { ...CHUNG, chu_co_ta: 'NGUYỄN', ti_le_thuyen: .5,
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 lấy cớ vụ Jean Dupuis, Garnier ra Bắc, bất ngờ nổ súng · 7,5 Pháp ít nhưng có tàu chiến, đại bác; quân giữ thành đông, vũ khí lạc hậu
+    // 14,5 tàu nã pháo, lính Pháp xông vào cửa Nam · 19,4 chống trả, không cầm cự lâu · 23,1 Nguyễn Lâm tử trận · 26,4 Nguyễn Tri Phương bị thương nặng, bị bắt · 29 từ chối thuốc, nhịn ăn đến chết
+    may_quay: [[0, 1420, 900, 620, 64, 0], [7.1, 1380, 820, 520, 62, -4], [14.1, 1330, 780, 420, 58, -6], [19.4, 1290, 740, 360, 56, -8], [23.1, 1270, 710, 330, 55, -8],
+      [29, 1265, 700, 360, 56, -6], [34.27, 1300, 740, 480, 60, -4]],
+    may_quay_sau: [[0, TH[0] - 430, TH[1] - 150, 720, 64, 0], [7.9, TH[0] - 410, TH[1] - 170, 680, 62, -4]],
+    doan_quan: [
+      { ten: 'Tàu chiến Pháp', ben: 'dich', tuong: true, co: 'GARNIER', phuong_tien: 'thuyen', tau: true, thuyen: 2, gian_cach: .12, ngang: 0, duong: T0, t0: .6, t1: 6.2, ban: [14.5, 19.6] },
+      { ten: 'Quân Pháp ở Trường Thi', ben: 'dich', linh: 8, gian_cach: .2, duong: [ganDat([TT[0] + 30, TT[1] + 10]), ganDat(TT)], t0: 3, t1: 4, an_sau: 16.6 },
+      { ten: 'Quân giữ thành', ben: 'ta', tuong: true, co: 'TRI PHƯƠNG', linh: 14, gian_cach: .1, duong: [ganDat([TH[0] - 40, TH[1] - 30]), ganDat([TH[0] + 20, TH[1] - 10]), ganDat([TH[0] + 30, TH[1] + 30])], t0: .3, t1: .6, nga_tai: 27, an_sau: 29.4 },
+      { ten: 'Nguyễn Lâm', ben: 'ta', tuong: true, co: 'NGUYỄN LÂM', linh: 4, gian_cach: .2, duong: [ganDat([TH[0] + 26, TH[1] + 50]), ganDat([CN[0] - 6, CN[1] - 12])], t0: 19.6, t1: 21.2, nga_tai: 23.6, an_sau: 26.4 },
+      { ten: 'Lính Pháp xông vào cửa Nam', ben: 'dich', tuong: true, co: 'PHÁP', linh: 12, gian_cach: .05, duong: 1, t0: 16.6, t1: 20 }],
+    mui_ten: [{ duong: T0, ben: 'dich', net: 'dut', t0: .6, t1: 6.2 }, { duong: 1, ben: 'dich', net: 'dut', t0: 16.6, t1: 20 },
+      { duong: [ganDat([TH[0] + 10, TH[1] + 20]), ganDat([CN[0] + 4, CN[1] + 14])], ben: 'ta', t0: 19.6, t1: 21, day: 10 }, { duong: [ganDat([TH[0] + 34, TH[1]]), ganDat([CN[0] + 30, CN[1] + 4])], ben: 'ta', t0: 19.9, t1: 21.3, day: 9 }],
+    lua: [{ xy: ganDat([TH[0] + 6, TH[1] + 4]), ban_kinh: 34, t0: 15, t1: 26, ngon: 6 }, { xy: ganDat([CN[0], CN[1] - 4]), ban_kinh: 28, t0: 17, t1: 25, ngon: 5 }],
+    co_cam: [{ xy: ganDat([TH[0] - 8, TH[1] - 6]), ben: 'dich', t0: 27.6 }],
+    nhan: [
+      { xy: at(R(0), .5), chu: 'Lấy cớ giải quyết vụ Jean Dupuis, Garnier đem quân ra Bắc', ben: 'dich', t0: .6, t1: 4.1 },
+      { xy: TT, chu: 'Rồi bất ngờ nổ súng đánh thành', ben: 'dich', t0: 4.2, t1: 7 },
+      { xy: at(R(0), .9), chu: 'Quân Pháp ít nhưng có tàu chiến và đại bác', ben: 'dich', t0: 7.6, t1: 10.4 },
+      { xy: TH, chu: 'Quân giữ thành đông hơn nhưng vũ khí lạc hậu', ben: 'ta', t0: 10.5, t1: 13.9 },
+      { xy: CN, chu: 'Tàu chiến nã pháo vào thành, lính Pháp xông vào cửa Nam', ben: 'dich', t0: 14.5, t1: 19.3 },
+      { xy: TH, chu: 'Quân giữ thành chống trả, không cầm cự được lâu', ben: 'ta', t0: 19.5, t1: 23 },
+      { xy: CN, chu: 'Con trai Nguyễn Tri Phương là Nguyễn Lâm tử trận', ben: 'ta', t0: 23.1, t1: 26.3 },
+      { xy: TH, chu: 'Nguyễn Tri Phương bị thương nặng, bị bắt', ben: 'ta', t0: 26.4, t1: 29 },
+      { xy: [TH[0] - 30, TH[1] - 50], chu: 'Từ chối thuốc chữa của giặc, nhịn ăn cho đến chết', ben: 'ta', t0: 29.1, t1: 33.9 }] };
+  ghi(id, kb); }

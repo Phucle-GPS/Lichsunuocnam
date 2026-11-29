@@ -1197,7 +1197,13 @@
         PTS(['Lấy vũ khí thô sơ thắng tàu chiến hiện đại', 'Cổ vũ phong trào kháng chiến Nam Kỳ', 'Hỏa hồng Nhật Tảo đi vào thơ ca'], 'Nhà thơ Huỳnh Mẫn Đạt đã ca ngợi chiến công này bằng câu: Hỏa hồng Nhật Tảo oanh thiên địa, kiếm bạt Kiên Giang khấp quỷ thần.'),
         END('Nhật Tảo 1861 · Nguyễn Trung Trực')] },
 
-    /* 32 */ { id: 'ha-noi-1873', year: '1873', name: 'Thành Hà Nội 1873', who: 'Nguyễn Tri Phương', vs: 'Pháp', seed: 72, series: PHAP,
+    /* 32 */ { id: 'ha-noi-1873', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/ha-noi-1873/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "caption": "Cửa Nam thành Hà Nội (ảnh thời Pháp)", "credit": "Ảnh: Khuyết danh (bưu ảnh thời Pháp) · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Chân dung Nguyễn Tri Phương – vị lão tướng giữ thành Hà Nội năm 1873", "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Bản đồ thành Hà Nội và vùng lân cận thời Pháp (Charles Halais)", "credit": "Ảnh: Charles Halais (bản đồ) · Public domain · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Cửa Bắc thành Hà Nội – còn vết đạn đại bác thời Pháp đánh thành", "credit": "Ảnh: Nguyễn Thanh Quang · CC BY-SA 3.0 · Wikimedia Commons"}
+      ],
+      year: '1873', name: 'Thành Hà Nội 1873', who: 'Nguyễn Tri Phương', vs: 'Pháp', seed: 72, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược'], hook: 'KHÍ TIẾT NGUYỄN TRI PHƯƠNG', hookQ: 'VÌ SAO NGUYỄN TRI PHƯƠNG KHÔNG CHỊU ĐỂ PHÁP CHỮA THƯƠNG?',
       scenes: [
         T('HÀ NỘI 1873', 'PHÁP ĐÁNH THÀNH HÀ NỘI LẦN THỨ NHẤT', 'NGUYỄN TRI PHƯƠNG GIỮ THÀNH', 'KHÍ TIẾT', { size: 150, say: 'Ngày 20 tháng 11 năm 1873, quân Pháp do Francis Garnier chỉ huy nổ súng đánh thành Hà Nội, mở đầu cuộc xâm lược Bắc Kỳ lần thứ nhất.' }),
