@@ -330,6 +330,17 @@
    "ngay": "2026-11-29",
    "mo_ta": "Tháng 2 năm 1861, quân Pháp tấn công Đại đồn Chí Hòa, phòng tuyến lớn nhất của triều Nguyễn ở Gia Định.",
    "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/ky-hoa-1861/nguon.json"
+  },
+  {
+   "id": "nhat-tao-1861",
+   "ten": "Nhật Tảo 1861",
+   "nam": 1861,
+   "video": "phim-ban-do/nhat-tao-1861.mp4",
+   "anh_bia": "phim-ban-do/nhat-tao-1861.jpg",
+   "thoi_luong": "1:14",
+   "ngay": "2026-11-29",
+   "mo_ta": "Ngày 10 tháng 12 năm 1861, trên vàm Nhật Tảo, nghĩa quân của Nguyễn Trung Trực đã đốt cháy chiếc tàu chiến Pháp mang tên Hy Vọng.",
+   "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/nhat-tao-1861/nguon.json"
   }
  ]
 }
