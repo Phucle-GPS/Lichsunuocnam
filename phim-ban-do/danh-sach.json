@@ -277,6 +277,17 @@
    "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/rach-gam-1785/nguon.json"
   },
   {
+   "id": "phu-xuan-1786",
+   "ten": "Phú Xuân 1786",
+   "nam": 1786,
+   "video": "phim-ban-do/phu-xuan-1786.mp4",
+   "anh_bia": "phim-ban-do/phu-xuan-1786.jpg",
+   "thoi_luong": "1:06",
+   "ngay": "2026-11-28",
+   "mo_ta": "Mùa hè năm 1786, Nguyễn Huệ đem thủy bộ ra đánh thành Phú Xuân, khi ấy do quân Trịnh chiếm giữ.",
+   "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/phu-xuan-1786/nguon.json"
+  },
+  {
    "id": "dong-da-1789",
    "ten": "Ngọc Hồi – Đống Đa 1789",
    "nam": 1789,
