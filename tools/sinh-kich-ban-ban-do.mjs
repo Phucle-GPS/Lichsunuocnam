@@ -1061,3 +1061,38 @@ if (!only || only === 'phu-xuan-1786') { const id = 'phu-xuan-1786', H = moTran(
       { xy: TH, chu: 'Trấn thủ Phạm Ngô Cầu đầu hàng', ben: 'dich', t0: 25.7, t1: 27.4 },
       { xy: TH, chu: 'Tây Sơn làm chủ Phú Xuân và toàn vùng Thuận Hóa', ben: 'ta', t0: 27.5, t1: 33.4 }] };
   ghi(id, kb); }
+
+/* ==================== THĂNG LONG 1786 (Nguyễn Huệ ra Bắc, phù Lê diệt Trịnh) ==================== */
+if (!only || only === 'thang-long-1786') { const id = 'thang-long-1786', H = moTran(id), { R, at, DD, ganDat, thuy } = H;
+  const TL = DD['Thăng Long'], VH = DD['Kho lương Vị Hoàng'], ST = DD['Sơn Tây'], gap = at(R(1), .9);
+  const T0 = thuy(0), T1a = thuy(1, 0, .86), T1b = thuy(1, .86, 1), Tr = thuy(2);
+  const ben = ganDat([TL[0] + 30, TL[1] + 40]);   // bến đổ bộ dưới chân thành
+  const kb = { ...CHUNG, chu_co_ta: 'TÂY SƠN', ti_le_thuyen: .5,
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 theo đường biển ra Bắc, chiếm kho lương Vị Hoàng ở Sơn Nam, tiến thẳng về Thăng Long · 7,5 quân Trịnh suy yếu, kiêu binh lộng hành
+    // 14,2 thủy quân ngược sông Hồng · 17,4 thủy quân Trịnh chặn đánh, tan vỡ · 21,1 Trịnh Khải chạy lên Sơn Tây, bị bắt, tự vẫn · 24,6 Nguyễn Huệ vào Thăng Long, yết kiến vua Lê
+    may_quay: [[0, 1500, 740, 860, 68, 0], [4.2, 1380, 900, 560, 62, -4], [7.1, 1100, 400, 560, 62, -4], [13.8, 1160, 600, 640, 64, -4], [17.3, 1090, 390, 430, 58, -6],
+      [21.1, 1050, 300, 420, 57, -6], [24.6, 850, 230, 520, 60, -4], [28, 1010, 280, 420, 57, -6], [32.09, 1030, 310, 520, 60, -4]],
+    may_quay_sau: [[0, TL[0] - 420, TL[1] + 130, 760, 66, 0], [8.1, TL[0] - 400, TL[1] + 110, 720, 64, -4]],
+    doan_quan: [
+      { ten: 'Thủy quân Tây Sơn theo đường biển', ben: 'ta', tuong: true, co: 'HUỆ', phuong_tien: 'thuyen', thuyen: 10, gian_cach: .05, ngang: 0, duong: T0, t0: .6, t1: 4.2, an_sau: 14.2 },
+      { ten: 'Thủy quân ngược sông Hồng', ben: 'ta', tuong: true, co: 'HUỆ', phuong_tien: 'thuyen', thuyen: 10, gian_cach: .04, ngang: 0, duong: T1a, t0: 14.3, t1: 17.3, an_sau: 17.4 },
+      { ten: 'Thủy quân Tây Sơn đánh tan quân Trịnh', ben: 'ta', tuong: true, co: 'HUỆ', phuong_tien: 'thuyen', thuyen: 10, gian_cach: .1, ngang: 0, duong: T1b, t0: 17.4, t1: 20.6 },
+      { ten: 'Thủy quân Trịnh chặn đánh', ben: 'dich', tuong: true, co: 'TRỊNH', phuong_tien: 'thuyen', lon: true, thuyen: 7, gian_cach: .12, ngang: 0, duong: Tr, t0: 17.4, t1: 19.2, dam_tai: 19.9, ti_le_dam: .7, chay: true, an_sau: 24.6 },
+      { ten: 'Quân Trịnh giữ Thăng Long', ben: 'dich', linh: 10, gian_cach: .12, duong: [ganDat([TL[0] - 26, TL[1] - 10]), ganDat([TL[0] - 4, TL[1] - 2])], t0: 0, t1: .2, an_sau: 21.2 },
+      { ten: 'Trịnh Khải chạy lên Sơn Tây', ben: 'dich', tuong: true, co: 'TRỊNH KHẢI', linh: 5, ngua: 3, gian_cach: .06, duong: 3, t0: 21.2, t1: 24.2, nga_tai: 24.4, an_sau: 27 },
+      { ten: 'Nguyễn Huệ vào Thăng Long', ben: 'ta', tuong: true, co: 'HUỆ', linh: 14, ngua: 4, gian_cach: .05, duong: [ganDat([gap[0] - 20, gap[1] + 10]), ben, ganDat([TL[0] + 4, TL[1] + 6])], t0: 24.7, t1: 27.6 }],
+    mui_ten: [{ duong: T0, ben: 'ta', t0: .6, t1: 4.2, day: 13 }, { duong: T1a, ben: 'ta', t0: 14.3, t1: 17.3, day: 12 }, { duong: T1b, ben: 'ta', t0: 17.4, t1: 20.6, day: 12 },
+      { duong: Tr, ben: 'dich', net: 'dut', t0: 17.4, t1: 19.2 }, { duong: 3, ben: 'dich', net: 'dut', t0: 21.2, t1: 24.2 }],
+    lua: [{ xy: ganDat([VH[0] + 14, VH[1] - 10]), ban_kinh: 32, t0: 3.8, t1: 8, ngon: 5 }, { xy: at(R(2), .7), ban_kinh: 34, t0: 19.4, t1: 24, ngon: 6 }],
+    co_cam: [{ xy: ganDat([VH[0] + 8, VH[1] + 14]), ben: 'ta', t0: 4.4 }, { xy: ganDat([TL[0] - 10, TL[1] - 12]), ben: 'ta', t0: 26.4 }],
+    nhan: [
+      { xy: at(R(0), .3), chu: 'Từ Phú Xuân, quân Tây Sơn theo đường biển ra Bắc', ben: 'ta', t0: .6, t1: 3.6 },
+      { xy: VH, chu: 'Đánh chiếm kho lương Vị Hoàng ở Sơn Nam', ben: 'ta', t0: 3.7, t1: 5.6 },
+      { xy: at(R(1), .5), chu: 'Rồi tiến thẳng về Thăng Long', ben: 'ta', t0: 5.7, t1: 7.2 },
+      { xy: TL, chu: 'Quân Trịnh suy yếu: kiêu binh lộng hành, triều chính rối ren', ben: 'dich', t0: 7.6, t1: 13.4 },
+      { xy: at(R(1), .6), chu: 'Thủy quân Tây Sơn ngược dòng sông Hồng', ben: 'ta', t0: 14.3, t1: 17.3 },
+      { xy: at(R(2), .5), chu: 'Thủy quân Trịnh dàn ra chặn đánh, nhanh chóng tan vỡ', ben: 'dich', t0: 17.4, t1: 21 },
+      { xy: at(R(3), .6), chu: 'Trịnh Khải chạy lên Sơn Tây, bị bắt và tự vẫn', ben: 'dich', t0: 21.2, t1: 24.5 },
+      { xy: TL, chu: 'Nguyễn Huệ vào Thăng Long, yết kiến vua Lê Hiển Tông', ben: 'ta', t0: 24.7, t1: 28 },
+      { xy: [TL[0] + 40, TL[1] + 60], chu: 'Chấm dứt hơn 200 năm cát cứ của họ Trịnh', ben: 'ta', t0: 28.1, t1: 31.8 }] };
+  ghi(id, kb); }

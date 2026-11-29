@@ -1,0 +1,23 @@
+{
+ "id": "thang-long-1786",
+ "che_do": "co",
+ "ten": "Thăng Long 1786",
+ "ghi_chu": "Bản đồ CỔ: không dùng dữ liệu bản đồ hiện đại (OSM). Sông Hồng khai báo tay, vẽ cong trơn (đồng bằng phẳng); độ rộng PHÓNG ĐẠI để đội thuyền hiển thị được. Thăng Long, kho lương Vị Hoàng (Nam Định ngày nay), Sơn Tây theo sử liệu, vị trí ước lượng. Quân Tây Sơn từ Phú Xuân (ngoài khung, phía nam) ra theo đường biển. Biển thế kỷ 18 (mực nước cổ 1 m).",
+ "vung": { "tay": 105.35, "dong": 106.78, "nam": 20.05, "bac": 21.25 },
+ "muc_nuoc_co": 1,
+ "bien_tai": [[106.76, 20.08], [106.74, 20.2]],
+ "song_xua": [
+  { "ten": "Sông Hồng", "rong_m": 1500, "hut_thung_lung": 0, "diem": [[105.4, 21.26], [105.52, 21.16], [105.65, 21.105], [105.78, 21.09], [105.845, 21.045], [105.87, 21.0], [105.91, 20.92], [105.95, 20.84], [106.0, 20.74], [106.05, 20.65], [106.12, 20.5], [106.2, 20.42], [106.3, 20.34], [106.42, 20.29], [106.55, 20.25], [106.66, 20.2]] }
+ ],
+ "dia_danh": [
+  { "ten": "Thăng Long", "lon": 105.84, "lat": 21.035, "loai": "thanh", "trai": true },
+  { "ten": "Kho lương Vị Hoàng", "lon": 106.17, "lat": 20.44, "trai": true },
+  { "ten": "Sơn Tây", "lon": 105.5, "lat": 21.14 }
+ ],
+ "tuyen": [
+  { "ten": "Thủy quân Tây Sơn theo đường biển vào Vị Hoàng", "ben": "ta", "cachDi": "thuy", "diem": [[106.74, 20.12], [106.62, 20.21], [106.5, 20.265], [106.36, 20.31], [106.25, 20.375], [106.2, 20.42]] },
+  { "ten": "Thủy quân Tây Sơn ngược sông Hồng", "ben": "ta", "cachDi": "thuy", "diem": [[106.2, 20.42], [106.12, 20.5], [106.05, 20.65], [106.0, 20.74], [105.95, 20.84], [105.91, 20.92], [105.88, 20.98]] },
+  { "ten": "Thủy quân Trịnh chặn đánh", "ben": "dich", "cachDi": "thuy", "diem": [[105.86, 21.03], [105.875, 20.99], [105.9, 20.94]] },
+  { "ten": "Trịnh Khải chạy lên Sơn Tây", "ben": "dich", "diem": [[105.83, 21.04], [105.72, 21.06], [105.6, 21.1], [105.5, 21.13]] }
+ ]
+}

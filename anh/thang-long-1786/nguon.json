@@ -1,0 +1,44 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Bản đồ sông Đàng Ngoài từ cửa biển lên Kẻ Chợ (Thăng Long) – Isaak de Graaf",
+  "credit": "Ảnh: Isaak de Graaf · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Isaak de Graaf",
+  "nguon": "https://commons.wikimedia.org/wiki/File:AMH-5165-NA_Map_of_the_river_of_Tonquin,_to_the_Dutch_lodge.jpg",
+  "tep": "File:AMH-5165-NA Map of the river of Tonquin, to the Dutch lodge.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Tượng Quang Trung Nguyễn Huệ – Bảo tàng Lịch sử Quân sự Việt Nam",
+  "credit": "Ảnh: Gary Todd · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "artist": "Gary Todd",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Quang_Trung_(Nguyen_Hue,_1753-1792)_(9735335538).jpg",
+  "tep": "File:Quang Trung (Nguyen Hue, 1753-1792) (9735335538).jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Nền điện Kính Thiên, Hoàng thành Thăng Long – nơi vua Lê thiết triều",
+  "credit": "Ảnh: Gryffindor · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "artist": "Gryffindor",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Hanoi_Citadel_0359_(cropped).JPG",
+  "tep": "File:Hanoi Citadel 0359 (cropped).JPG"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Rồng đá thời Lê ở bậc điện Kính Thiên, Hoàng thành Thăng Long",
+  "credit": "Ảnh: Viethavvh · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Viethavvh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Dragon_(Le_dynasty,_Vietnam).jpg",
+  "tep": "File:Dragon (Le dynasty, Vietnam).jpg"
+ }
+]

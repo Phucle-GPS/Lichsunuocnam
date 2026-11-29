@@ -1100,7 +1100,13 @@
         PTS(['Chấm dứt sự chiếm đóng của quân Trịnh ở Thuận Hóa', 'Phối hợp thủy bộ, chớp thời cơ thời tiết', 'Mở đường tiến ra Bắc'], 'Phú Xuân sau này trở thành kinh đô của vua Quang Trung, trung tâm của vương triều Tây Sơn.'),
         END('Phú Xuân 1786 · Nguyễn Huệ')] },
 
-    /* 28 */ { id: 'thang-long-1786', year: '1786', name: 'Thăng Long 1786', who: 'Nguyễn Huệ', vs: 'quân Trịnh', seed: 68, series: TS,
+    /* 28 */ { id: 'thang-long-1786', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/thang-long-1786/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Bản đồ sông Đàng Ngoài từ cửa biển lên Kẻ Chợ (Thăng Long) – Isaak de Graaf", "credit": "Ảnh: Isaak de Graaf · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Tượng Quang Trung Nguyễn Huệ – Bảo tàng Lịch sử Quân sự Việt Nam", "credit": "Ảnh: Gary Todd · CC0 · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "caption": "Nền điện Kính Thiên, Hoàng thành Thăng Long – nơi vua Lê thiết triều", "credit": "Ảnh: Gryffindor · CC BY-SA 3.0 · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Rồng đá thời Lê ở bậc điện Kính Thiên, Hoàng thành Thăng Long", "credit": "Ảnh: Viethavvh · Public domain · Wikimedia Commons"}
+      ],
+      year: '1786', name: 'Thăng Long 1786', who: 'Nguyễn Huệ', vs: 'quân Trịnh', seed: 68, series: TS,
       sources: ['Hoàng Lê nhất thống chí', 'Khâm định Việt sử thông giám cương mục'], hook: 'CHẤM DỨT 200 NĂM HỌ TRỊNH', hookQ: 'VÌ SAO HỌ TRỊNH SỤP ĐỔ CHỈ TRONG MỘT MÙA HÈ?',
       scenes: [
         T('THĂNG LONG', 'TÂY SƠN RA BẮC NĂM 1786', 'PHÙ LÊ DIỆT TRỊNH', 'CHẤM DỨT HỌ TRỊNH', { ships: 7, say: 'Mùa hè năm 1786, đoàn quân Tây Sơn của Nguyễn Huệ tiến ra Bắc, chấm dứt hơn hai trăm năm cát cứ của họ Trịnh.' }),
