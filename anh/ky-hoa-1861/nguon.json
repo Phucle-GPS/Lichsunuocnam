@@ -1,0 +1,45 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Quân Pháp tấn công phòng tuyến Kỳ Hòa ngày 24/2/1861 – tranh khắc năm 1861 (Gustave Doré)",
+  "credit": "Ảnh: Gustave Doré, Émile Roch (khắc) · CC0 · Wikimedia Commons",
+  "license": "CC0",
+  "artist": "Gustave Doré, Émile Roch (khắc)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Exp%C3%A9dition_de_Cochinchine_Attaque_des_lignes_annamites_de_Sa%C3%AFgon_(24_f%C3%A9vrier)._IFF_80,_PPG3721.jpg",
+  "tep": "File:Expédition de Cochinchine Attaque des lignes annamites de Saïgon (24 février). IFF 80, PPG3721.jpg"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Tượng Nguyễn Tri Phương ở Đà Nẵng",
+  "credit": "Ảnh: Vuong Tri Binh · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Vuong Tri Binh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Statue_of_Nguyen_Tri_Phuong_in_Da_Nang_in_2015.jpg",
+  "tep": "File:Statue of Nguyen Tri Phuong in Da Nang in 2015.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Bản đồ phòng tuyến Kỳ Hòa và diễn biến ngày 24 – 25/2/1861",
+  "credit": "Ảnh: Hienzquynh · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Hienzquynh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Map_of_Saigon_during_the_Battle_of_Ky_Hoa_1861.png",
+  "tep": "File:Map of Saigon during the Battle of Ky Hoa 1861.png",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Bản vẽ thành Gia Định (thành Phụng) sau khi Pháp chiếm năm 1859",
+  "credit": "Ảnh: Khuyết danh (bản vẽ thời Pháp) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (bản vẽ thời Pháp)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Ph%E1%BB%A5ng_(th%C3%A0nh_Gia_%C4%90%E1%BB%8Bnh),_S%C3%A0i_G%C3%B2n,_sau_tr%E1%BA%ADn_Gia_%C4%90%E1%BB%8Bnh,_ng%C3%A0y_8_th%C3%A1ng_3_n%C4%83m_1859.jpg",
+  "tep": "File:Bản vẽ thành Phụng (thành Gia Định), Sài Gòn, sau trận Gia Định, ngày 8 tháng 3 năm 1859.jpg",
+  "fit": "contain"
+ }
+]

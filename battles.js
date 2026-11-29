@@ -1149,7 +1149,13 @@
         PTS(['Làm thất bại kế hoạch đánh nhanh thắng nhanh', 'Tinh thần chống ngoại xâm của nhân dân', 'Mở đầu gần 100 năm chống Pháp'], 'Mặt trận Đà Nẵng mở đầu cho cuộc đấu tranh chống thực dân Pháp kéo dài gần một thế kỷ của dân tộc.'),
         END('Đà Nẵng 1858 · Nguyễn Tri Phương')] },
 
-    /* 30 */ { id: 'ky-hoa-1861', year: '1861', name: 'Đại đồn Chí Hòa 1861', who: 'Nguyễn Tri Phương', vs: 'Pháp', seed: 70, series: PHAP,
+    /* 30 */ { id: 'ky-hoa-1861', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/ky-hoa-1861/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "caption": "Quân Pháp tấn công phòng tuyến Kỳ Hòa ngày 24/2/1861 – tranh khắc năm 1861 (Gustave Doré)", "credit": "Ảnh: Gustave Doré, Émile Roch (khắc) · CC0 · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Tượng Nguyễn Tri Phương ở Đà Nẵng", "credit": "Ảnh: Vuong Tri Binh · CC BY-SA 4.0 · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Bản đồ phòng tuyến Kỳ Hòa và diễn biến ngày 24 – 25/2/1861", "credit": "Ảnh: Hienzquynh · CC BY-SA 4.0 · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "fit": "contain", "caption": "Bản vẽ thành Gia Định (thành Phụng) sau khi Pháp chiếm năm 1859", "credit": "Ảnh: Khuyết danh (bản vẽ thời Pháp) · Public domain · Wikimedia Commons"}
+      ],
+      year: '1861', name: 'Đại đồn Chí Hòa 1861', who: 'Nguyễn Tri Phương', vs: 'Pháp', seed: 70, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược'], hook: 'ĐẠI ĐỒN CHÍ HÒA KIÊN CƯỜNG', hookQ: 'ĐẠI ĐỒN NÀO CẦM CỰ HAI NGÀY TRƯỚC PHÁO PHÁP?',
       scenes: [
         T('CHÍ HÒA', 'TRẬN ĐẠI ĐỒN CHÍ HÒA NĂM 1861', 'BẢO VỆ GIA ĐỊNH', 'BI TRÁNG', { say: 'Tháng 2 năm 1861, quân Pháp tấn công Đại đồn Chí Hòa, phòng tuyến lớn nhất của triều Nguyễn ở Gia Định.' }),

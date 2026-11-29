@@ -1,0 +1,22 @@
+{
+ "id": "ky-hoa-1861",
+ "che_do": "co",
+ "ten": "Đại đồn Chí Hòa 1861",
+ "ghi_chu": "Bản đồ CỔ: không dùng dữ liệu bản đồ hiện đại (OSM). Sông Sài Gòn, rạch Bến Nghé khai báo tay, vẽ cong trơn; độ rộng PHÓNG ĐẠI. Thành Gia Định (Pháp chiếm từ 1859), Đại đồn Chí Hòa (vùng Kỳ Hòa, tây bắc thành Gia Định), chùa Cây Mai theo sử liệu, vị trí ước lượng. Không có biển trong khung.",
+ "vung": { "tay": 106.52, "dong": 106.84, "nam": 10.68, "bac": 10.88 },
+ "song_xua": [
+  { "ten": "Sông Sài Gòn", "rong_m": 420, "hut_thung_lung": 0, "diem": [[106.69, 10.885], [106.705, 10.85], [106.72, 10.82], [106.735, 10.8], [106.72, 10.785], [106.708, 10.772], [106.72, 10.755], [106.745, 10.735], [106.76, 10.71], [106.775, 10.68]] },
+  { "ten": "Rạch Bến Nghé", "rong_m": 220, "hut_thung_lung": 0, "diem": [[106.62, 10.748], [106.65, 10.752], [106.68, 10.758], [106.7, 10.765], [106.708, 10.772]] }
+ ],
+ "dia_danh": [
+  { "ten": "Thành Gia Định (Pháp chiếm)", "lon": 106.698, "lat": 10.787, "loai": "thanh" },
+  { "ten": "Đại đồn Chí Hòa", "lon": 106.658, "lat": 10.79, "trai": true },
+  { "ten": "Chùa Cây Mai", "lon": 106.65, "lat": 10.758, "trai": true }
+ ],
+ "tuyen": [
+  { "ten": "Viện binh Pháp theo sông Sài Gòn", "ben": "dich", "cachDi": "thuy", "diem": [[106.775, 10.682], [106.76, 10.71], [106.745, 10.735], [106.72, 10.755], [106.71, 10.77]] },
+  { "ten": "Bộ binh Pháp xung phong vào đại đồn", "ben": "dich", "diem": [[106.697, 10.79], [106.685, 10.8], [106.672, 10.803], [106.663, 10.797]] },
+  { "ten": "Pháp đánh chiếm các tỉnh miền Đông", "ben": "dich", "diem": [[106.655, 10.795], [106.62, 10.82], [106.57, 10.85], [106.53, 10.875]] },
+  { "ten": "Pháo binh Pháp tiến từ chùa Cây Mai", "ben": "dich", "diem": [[106.651, 10.76], [106.655, 10.772], [106.656, 10.78]] }
+ ]
+}

@@ -1132,3 +1132,41 @@ if (!only || only === 'da-nang-1858') { const id = 'da-nang-1858', H = moTran(id
       { xy: ST, chu: 'Kế hoạch đánh nhanh thắng nhanh thất bại', ben: 'ta', t0: 26.8, t1: 29.3 },
       { xy: at(R(3), .62), chu: 'Đầu năm 1859: địch chuyển hướng vào Gia Định', ben: 'dich', t0: 29.4, t1: 32.7 }] };
   ghi(id, kb); }
+
+/* ==================== ĐẠI ĐỒN CHÍ HÒA 1861 (Nguyễn Tri Phương) ==================== */
+if (!only || only === 'ky-hoa-1861') { const id = 'ky-hoa-1861', H = moTran(id), { R, at, DD, ganDat, thuy } = H;
+  const GD = DD['Thành Gia Định (Pháp chiếm)'], DD0 = DD['Đại đồn Chí Hòa'], CM = DD['Chùa Cây Mai'];
+  const tuyen = [ganDat([DD0[0] - 26, DD0[1] + 110]), ganDat(DD0), ganDat([DD0[0] + 26, DD0[1] - 108])];   // phòng tuyến đại đồn (bắc – nam)
+  const don = [tuyen[0], tuyen[1], tuyen[2], ganDat([DD0[0] + 14, DD0[1] - 54]), ganDat([DD0[0] - 12, DD0[1] + 56])];
+  const T0 = thuy(0);
+  const kb = { ...CHUNG, chu_co_ta: 'NGUYỄN',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 đại đồn ở Kỳ Hòa, tây bắc thành Gia Định, dài nhiều cây số, hào lũy chông · 8,5 Pháp tăng viện từ Trung Quốc, đại bác, súng trường
+    // 13,9 đại bác bắn phá rồi xung phong · 16,7 quân giữ đồn chống trả quyết liệt hai ngày · 19,4 Nguyễn Duy tử trận, Nguyễn Tri Phương bị thương · 23,6 đại đồn thất thủ, Pháp đánh chiếm miền Đông
+    may_quay: [[0, 1250, 690, 560, 62, 0], [8.1, 1450, 880, 600, 62, -4], [13.5, 1220, 690, 440, 58, -4], [16.7, 1150, 660, 420, 58, -6], [19.4, 1140, 650, 380, 56, -6],
+      [23.6, 1140, 640, 420, 58, -6], [30.5, 900, 460, 760, 66, -2]],
+    may_quay_sau: [[0, DD0[0] - 430, DD0[1] - 160, 740, 66, 0], [7.8, DD0[0] - 410, DD0[1] - 180, 700, 64, -4]],
+    doan_quan: [
+      { ten: 'Quân giữ Đại đồn Chí Hòa', ben: 'ta', tuong: true, co: 'TRI PHƯƠNG', linh: 18, gian_cach: .05, duong: tuyen, t0: .2, t1: .5, an_sau: 23.6 },
+      { ten: 'Nguyễn Duy', ben: 'ta', tuong: true, co: 'NGUYỄN DUY', linh: 4, gian_cach: .2, duong: [ganDat([DD0[0] + 30, DD0[1] - 30]), ganDat([DD0[0] + 40, DD0[1] - 20])], t0: 16.8, t1: 18.4, nga_tai: 20.2, an_sau: 23.6 },
+      { ten: 'Quân Pháp ở thành Gia Định', ben: 'dich', tuong: true, co: 'PHÁP', linh: 8, gian_cach: .2, duong: [ganDat([GD[0] + 20, GD[1] + 10]), ganDat(GD)], t0: .3, t1: .6, an_sau: 15 },
+      { ten: 'Viện binh Pháp', ben: 'dich', tuong: true, co: 'PHÁP', phuong_tien: 'thuyen', tau: true, thuyen: 6, gian_cach: .07, ngang: 0, duong: T0, t0: 8.6, t1: 12.8, an_sau: 23.6 },
+      { ten: 'Pháo binh Pháp', ben: 'dich', linh: 8, gian_cach: .1, duong: 3, t0: 13.9, t1: 15.6, an_sau: 23.6 },
+      { ten: 'Bộ binh Pháp xung phong', ben: 'dich', tuong: true, co: 'CHARNER', linh: 14, ngua: 2, gian_cach: .05, duong: 1, t0: 15, t1: 18.8 },
+      { ten: 'Pháp đánh chiếm miền Đông', ben: 'dich', tuong: true, co: 'PHÁP', linh: 12, ngua: 3, gian_cach: .025, duong: 2, t0: 25, t1: 29.8 }],
+    mui_ten: [{ duong: T0, ben: 'dich', net: 'dut', t0: 8.6, t1: 12.8 }, { duong: 3, ben: 'dich', net: 'dut', t0: 13.9, t1: 15.6 }, { duong: 1, ben: 'dich', net: 'dut', t0: 15, t1: 18.8 },
+      ...don.slice(0, 3).map((p, i) => ({ duong: [p, ganDat([p[0] + 70, p[1] - 10 + i * 6])], ben: 'ta', t0: 17 + i * .3, t1: 18.2 + i * .3, day: 9 })), { duong: 2, ben: 'dich', net: 'dut', t0: 25, t1: 29.8 }],
+    phuc_binh: don.slice(3).map((p, i) => ({ xy: p, ben: 'ta', t0: 16.8 + i * .4, huong_toi: GD })),
+    lua: don.map((p, i) => ({ xy: p, ban_kinh: 26 + (i % 2) * 8, t0: 14.1 + i * .5, t1: 25 + i, ngon: 5 })),
+    co_cam: [...don.slice(0, 3).map((p, i) => ({ xy: ganDat([p[0] - 14, p[1]]), ben: 'ta', t0: .8 + i * .4 })), { xy: ganDat([DD0[0] + 10, DD0[1] - 10]), ben: 'dich', t0: 24.2 }],
+    nhan: [
+      { xy: DD0, chu: 'Đại đồn Chí Hòa ở vùng Kỳ Hòa', ben: 'ta', t0: .5, t1: 3.2 },
+      { xy: GD, chu: 'Phía tây bắc thành Gia Định (Pháp chiếm từ 1859)', ben: 'dich', t0: 3.3, t1: 5.2 },
+      { xy: tuyen[0], chu: 'Dài nhiều cây số, có hào, lũy và chông', ben: 'ta', t0: 5.3, t1: 8 },
+      { xy: at(R(0), .5), chu: 'Pháp tăng viện từ chiến trường Trung Quốc', ben: 'dich', t0: 8.6, t1: 11 },
+      { xy: GD, chu: 'Đại bác và súng trường vượt trội', ben: 'dich', t0: 11.1, t1: 13.4 },
+      { xy: CM, chu: 'Đại bác Pháp bắn phá rồi xung phong', ben: 'dich', t0: 13.9, t1: 16.6 },
+      { xy: tuyen[1], chu: 'Quân giữ đồn chống trả quyết liệt suốt hai ngày', ben: 'ta', t0: 16.7, t1: 19.3 },
+      { xy: [DD0[0] + 40, DD0[1] - 30], chu: 'Nguyễn Duy tử trận, Nguyễn Tri Phương bị thương', ben: 'ta', t0: 19.4, t1: 23.5 },
+      { xy: DD0, chu: 'Trước hỏa lực vượt trội, Đại đồn Chí Hòa thất thủ', ben: 'dich', t0: 23.6, t1: 26.4 },
+      { xy: at(R(2), .6), chu: 'Pháp mở rộng đánh chiếm các tỉnh miền Đông Nam Kỳ', ben: 'dich', t0: 26.5, t1: 30.2 }] };
+  ghi(id, kb); }
