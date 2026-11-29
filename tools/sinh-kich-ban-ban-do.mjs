@@ -1170,3 +1170,33 @@ if (!only || only === 'ky-hoa-1861') { const id = 'ky-hoa-1861', H = moTran(id),
       { xy: DD0, chu: 'Trước hỏa lực vượt trội, Đại đồn Chí Hòa thất thủ', ben: 'dich', t0: 23.6, t1: 26.4 },
       { xy: at(R(2), .6), chu: 'Pháp mở rộng đánh chiếm các tỉnh miền Đông Nam Kỳ', ben: 'dich', t0: 26.5, t1: 30.2 }] };
   ghi(id, kb); }
+
+/* ==================== NHẬT TẢO 1861 (Nguyễn Trung Trực đốt tàu Hy Vọng) ==================== */
+if (!only || only === 'nhat-tao-1861') { const id = 'nhat-tao-1861', H = moTran(id), { R, at, DD, ganDat, thuy } = H;
+  const VNT = DD['Vàm Nhật Tảo'], tau = at(R(0), 1), T1 = thuy(1), T2 = thuy(2), T3 = thuy(3), T0 = thuy(0);
+  const cx = tau[0], cy = tau[1];
+  const kb = { ...CHUNG, chu_co_ta: 'NGHĨA QUÂN', ti_le_thuyen: .55,
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 tàu Hy Vọng (Espérance) đậu ở vàm Nhật Tảo canh giữ đường sông · 8,8 nghĩa quân chỉ có giáo mác, lửa, nhưng gan dạ, bất ngờ
+    // 14,9 chia nhiều toán, thuyền nhỏ áp sát · 19,1 nhảy lên tàu đánh giáp lá cà · 22,7 phóng hỏa đốt tàu · 26,1 tàu cháy dữ dội rồi chìm · 30,9 quân Pháp bàng hoàng
+    may_quay: [[0, cx - 40, cy - 30, 620, 64, 0], [8.4, cx - 60, cy, 520, 60, -4], [14.5, cx - 80, cy + 10, 560, 60, -4], [19.1, cx, cy, 330, 55, -8], [22.7, cx, cy, 300, 54, -10],
+      [26.1, cx, cy, 320, 55, -10], [30.9, cx + 20, cy - 10, 480, 60, -4], [34.56, cx + 30, cy - 20, 600, 64, -2]],
+    may_quay_sau: [[0, cx - 330, cy - 140, 600, 64, 0], [10, cx - 310, cy - 160, 560, 62, -4]],
+    doan_quan: [
+      { ten: 'Tàu Hy Vọng', ben: 'dich', tuong: true, co: 'ESPÉRANCE', phuong_tien: 'thuyen', tau: true, thuyen: 0, duong: T0, t0: .2, t1: 1.2, ban: [19.4, 22.4], nga_tai: 28 },
+      { ten: 'Toán thuyền sông Nhật Tảo', ben: 'ta', tuong: true, co: 'TRUNG TRỰC', phuong_tien: 'thuyen', thuyen: 5, gian_cach: .06, ngang: 0, duong: T1, t0: 15, t1: 19.2, an_sau: 31 },
+      { ten: 'Toán thuyền thượng nguồn', ben: 'ta', phuong_tien: 'thuyen', thuyen: 5, gian_cach: .07, ngang: 0, duong: T2, t0: 15.4, t1: 19.4, an_sau: 31 },
+      { ten: 'Toán thuyền hạ nguồn', ben: 'ta', phuong_tien: 'thuyen', thuyen: 5, gian_cach: .07, ngang: 0, duong: T3, t0: 15.8, t1: 19.6, an_sau: 31 }],
+    mui_ten: [{ duong: T1, ben: 'ta', t0: 15, t1: 19.2, day: 11 }, { duong: T2, ben: 'ta', t0: 15.4, t1: 19.4, day: 11 }, { duong: T3, ben: 'ta', t0: 15.8, t1: 19.6, day: 11 }],
+    phuc_binh: [[cx - 70, cy - 50], [cx + 60, cy - 60], [cx - 60, cy + 70]].map((p, i) => ({ xy: ganDat(p), ben: 'ta', t0: 9.2 + i * .5, huong_toi: tau })),
+    lua: [{ xy: tau, ban_kinh: 46, t0: 23, t1: 33, ngon: 8 }, { xy: [cx + 10, cy - 8], ban_kinh: 30, t0: 24.2, t1: 31, ngon: 5 }],
+    nhan: [
+      { xy: tau, chu: 'Tàu Hy Vọng (Espérance) đậu ở vàm Nhật Tảo', ben: 'dich', t0: .5, t1: 4.6 },
+      { xy: VNT, chu: 'Long An ngày nay – canh giữ đường sông', ben: 'dich', t0: 4.7, t1: 8.2 },
+      { xy: [cx - 70, cy - 50], chu: 'Nghĩa quân chỉ có giáo mác và lửa', ben: 'ta', t0: 8.8, t1: 11.3 },
+      { xy: [cx + 60, cy - 60], chu: 'Nhưng gan dạ và bất ngờ', ben: 'ta', t0: 11.4, t1: 14.2 },
+      { xy: at(R(1), .75), chu: 'Chia nhiều toán, đi thuyền nhỏ áp sát tàu', ben: 'ta', t0: 15, t1: 19 },
+      { xy: tau, chu: 'Bất ngờ nhảy lên tàu, đánh giáp lá cà', ben: 'ta', t0: 19.2, t1: 22.6 },
+      { xy: tau, chu: 'Nghĩa quân phóng hỏa đốt tàu', ben: 'ta', t0: 22.8, t1: 26 },
+      { xy: tau, chu: 'Tàu Hy Vọng bốc cháy dữ dội rồi chìm', ben: 'ta', t0: 26.2, t1: 30.8 },
+      { xy: at(R(2), .2), chu: 'Tiếng vang của trận đánh khiến quân Pháp bàng hoàng', ben: 'ta', t0: 31, t1: 34.2 }] };
+  ghi(id, kb); }

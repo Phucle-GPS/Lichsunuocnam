@@ -1,0 +1,44 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Sông Vàm Cỏ Đông ngày nay, đoạn qua Bến Lức (Long An)",
+  "credit": "Ảnh: ASM (vi.wikipedia) · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "artist": "ASM (vi.wikipedia)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:S%C3%B4ng_V%C3%A0m_C%E1%BB%8F_%C4%90%C3%B4ng,_%C4%91o%E1%BA%A1n_qua_B%E1%BA%BFn_L%E1%BB%A9c,_Long_An.jpg",
+  "tep": "File:Sông Vàm Cỏ Đông, đoạn qua Bến Lức, Long An.jpg"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Tượng Nguyễn Trung Trực trước đền thờ ở Rạch Giá",
+  "credit": "Ảnh: Bùi Thụy Đào Nguyên · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bùi Thụy Đào Nguyên",
+  "nguon": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_Nguy%E1%BB%85n_Trung_Tr%E1%BB%B1c.jpg",
+  "tep": "File:Tượng Nguyễn Trung Trực.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Văn bản của Cơ mật viện triều Nguyễn về Nguyễn Trung Trực",
+  "credit": "Ảnh: Cơ mật viện triều Nguyễn · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Cơ mật viện triều Nguyễn",
+  "nguon": "https://commons.wikimedia.org/wiki/File:C%C3%A1c_v%C4%83n_b%E1%BA%A3n_c%E1%BB%A7a_C%C6%A1_m%E1%BA%ADt_Vi%E1%BB%87n_v%E1%BB%81_t%C3%ACm_hi%E1%BB%83u_s%E1%BB%B1_tr%E1%BA%A1ng_c%E1%BB%A7a_Nguy%E1%BB%85n_Trung_Tr%E1%BB%B1c_01.jpg",
+  "tep": "File:Các văn bản của Cơ mật Viện về tìm hiểu sự trạng của Nguyễn Trung Trực 01.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Đền thờ Nguyễn Trung Trực ở Rạch Giá (Kiên Giang)",
+  "credit": "Ảnh: Bùi Thụy Đào Nguyên · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bùi Thụy Đào Nguyên",
+  "nguon": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_Nguy%E1%BB%85n_Trung_Tr%E1%BB%B1c_(R%E1%BA%A1ch_Gi%C3%A1).jpg",
+  "tep": "File:Đền thờ Nguyễn Trung Trực (Rạch Giá).jpg"
+ }
+]

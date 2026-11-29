@@ -1,0 +1,192 @@
+{
+ "id": "nhat-tao-1861",
+ "che_do": "co",
+ "ten": "Nhật Tảo 1861",
+ "ghi_chu": "Bản đồ CỔ: không dùng dữ liệu bản đồ hiện đại (OSM). Sông Vàm Cỏ Đông, Vàm Cỏ Tây, sông Nhật Tảo khai báo tay, vẽ cong trơn; độ rộng PHÓNG ĐẠI để thuyền hiển thị được. Vàm Nhật Tảo (Tân Trụ, Long An) theo sử liệu, vị trí ước lượng. Sài Gòn ngoài khung (phía đông bắc). Không có biển trong khung.",
+ "vung": {
+  "tay": 106.32,
+  "dong": 106.62,
+  "nam": 10.43,
+  "bac": 10.62
+ },
+ "song_xua": [
+  {
+   "ten": "Sông Vàm Cỏ Đông",
+   "rong_m": 520,
+   "hut_thung_lung": 0,
+   "diem": [
+    [
+     106.44,
+     10.625
+    ],
+    [
+     106.465,
+     10.6
+    ],
+    [
+     106.462,
+     10.565
+    ],
+    [
+     106.475,
+     10.533
+    ],
+    [
+     106.51,
+     10.505
+    ],
+    [
+     106.56,
+     10.48
+    ],
+    [
+     106.62,
+     10.455
+    ],
+    [
+     106.68,
+     10.43
+    ],
+    [
+     106.74,
+     10.405
+    ]
+   ]
+  },
+  {
+   "ten": "Sông Nhật Tảo",
+   "rong_m": 330,
+   "hut_thung_lung": 0,
+   "diem": [
+    [
+     106.25,
+     10.505
+    ],
+    [
+     106.33,
+     10.515
+    ],
+    [
+     106.38,
+     10.522
+    ],
+    [
+     106.43,
+     10.527
+    ],
+    [
+     106.475,
+     10.533
+    ]
+   ]
+  },
+  {
+   "ten": "Sông Vàm Cỏ Tây",
+   "rong_m": 450,
+   "hut_thung_lung": 0,
+   "diem": [
+    [
+     106.24,
+     10.44
+    ],
+    [
+     106.32,
+     10.445
+    ],
+    [
+     106.4,
+     10.455
+    ],
+    [
+     106.48,
+     10.462
+    ],
+    [
+     106.56,
+     10.478
+    ]
+   ]
+  }
+ ],
+ "dia_danh": [
+  {
+   "ten": "Vàm Nhật Tảo",
+   "lon": 106.476,
+   "lat": 10.542
+  }
+ ],
+ "tuyen": [
+  {
+   "ten": "Tàu Hy Vọng đậu canh vàm sông",
+   "ben": "dich",
+   "cachDi": "thuy",
+   "diem": [
+    [
+     106.468,
+     10.54
+    ],
+    [
+     106.474,
+     10.534
+    ]
+   ]
+  },
+  {
+   "ten": "Toán thuyền từ sông Nhật Tảo",
+   "ben": "ta",
+   "cachDi": "thuy",
+   "diem": [
+    [
+     106.37,
+     10.521
+    ],
+    [
+     106.42,
+     10.526
+    ],
+    [
+     106.468,
+     10.532
+    ]
+   ]
+  },
+  {
+   "ten": "Toán thuyền từ thượng nguồn Vàm Cỏ Đông",
+   "ben": "ta",
+   "cachDi": "thuy",
+   "diem": [
+    [
+     106.457,
+     10.61
+    ],
+    [
+     106.463,
+     10.575
+    ],
+    [
+     106.471,
+     10.543
+    ]
+   ]
+  },
+  {
+   "ten": "Toán thuyền từ hạ nguồn",
+   "ben": "ta",
+   "cachDi": "thuy",
+   "diem": [
+    [
+     106.545,
+     10.486
+    ],
+    [
+     106.51,
+     10.505
+    ],
+    [
+     106.48,
+     10.53
+    ]
+   ]
+  }
+ ]
+}

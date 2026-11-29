@@ -1173,7 +1173,13 @@
         PTS(['Tinh thần chiến đấu kiên cường', 'Bài học về sự chênh lệch vũ khí, chiến lược phòng thủ thụ động', 'Phong trào kháng chiến của nhân dân lan rộng'], 'Dù đại đồn thất thủ, phong trào kháng chiến của nhân dân Nam Kỳ bùng lên mạnh mẽ, với những tên tuổi như Trương Định, Nguyễn Trung Trực.'),
         END('Đại đồn Chí Hòa 1861 · Nguyễn Tri Phương')] },
 
-    /* 31 */ { id: 'nhat-tao-1861', year: '1861', name: 'Nhật Tảo 1861', who: 'Nguyễn Trung Trực', vs: 'Pháp', seed: 71, series: PHAP,
+    /* 31 */ { id: 'nhat-tao-1861', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/nhat-tao-1861/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "caption": "Sông Vàm Cỏ Đông ngày nay, đoạn qua Bến Lức (Long An)", "credit": "Ảnh: ASM (vi.wikipedia) · CC BY-SA 3.0 · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Tượng Nguyễn Trung Trực trước đền thờ ở Rạch Giá", "credit": "Ảnh: Bùi Thụy Đào Nguyên · CC BY-SA 3.0 · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Văn bản của Cơ mật viện triều Nguyễn về Nguyễn Trung Trực", "credit": "Ảnh: Cơ mật viện triều Nguyễn · Public domain · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Đền thờ Nguyễn Trung Trực ở Rạch Giá (Kiên Giang)", "credit": "Ảnh: Bùi Thụy Đào Nguyên · CC BY-SA 3.0 · Wikimedia Commons"}
+      ],
+      year: '1861', name: 'Nhật Tảo 1861', who: 'Nguyễn Trung Trực', vs: 'Pháp', seed: 71, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược', 'Tài liệu tàu Espérance'], hook: 'LỬA BỪNG TRÊN SÔNG NHẬT TẢO', hookQ: 'AI ĐÃ ĐỐT CHÁY TÀU CHIẾN PHÁP TRÊN SÔNG NHẬT TẢO?',
       scenes: [
         T('NHẬT TẢO', 'TRẬN ĐỐT TÀU TRÊN SÔNG NHẬT TẢO', 'NGÀY 10 THÁNG 12 NĂM 1861', 'LỬA BỪNG VÀM NHẬT TẢO', { ships: 3, say: 'Ngày 10 tháng 12 năm 1861, trên vàm Nhật Tảo, nghĩa quân của Nguyễn Trung Trực đã đốt cháy chiếc tàu chiến Pháp mang tên Hy Vọng.' }),
