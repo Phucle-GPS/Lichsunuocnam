@@ -1124,7 +1124,13 @@
         PTS(['Chấm dứt thời kỳ cát cứ của họ Trịnh', 'Xóa bỏ ranh giới sông Gianh chia cắt đất nước', 'Bước đầu thống nhất đất nước'], 'Cuộc tiến quân ra Bắc năm 1786 xóa bỏ ranh giới sông Gianh đã chia cắt đất nước hơn một trăm năm mươi năm.'),
         END('Thăng Long 1786 · Nguyễn Huệ')] },
 
-    /* 29 */ { id: 'da-nang-1858', year: '1858', name: 'Đà Nẵng 1858', who: 'Nguyễn Tri Phương', vs: 'Pháp – Tây Ban Nha', seed: 69, series: PHAP,
+    /* 29 */ { id: 'da-nang-1858', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/da-nang-1858/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Liên quân Pháp bắn phá Đà Nẵng năm 1858 – tranh của Louis Le Breton", "credit": "Ảnh: Louis Le Breton · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Chân dung Nguyễn Tri Phương tại đền thờ ở quê nhà (Phong Điền, Thừa Thiên Huế)", "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Tranh người Việt vẽ mặt trận Đà Nẵng năm 1859 (chú thích tiếng Pháp)", "credit": "Ảnh: Họa sĩ Việt Nam khuyết danh · Public domain · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Bán đảo Sơn Trà ngày nay", "credit": "Ảnh: Bùi Đình Thiêm (vi.wikipedia) · CC BY-SA 3.0 · Wikimedia Commons"}
+      ],
+      year: '1858', name: 'Đà Nẵng 1858', who: 'Nguyễn Tri Phương', vs: 'Pháp – Tây Ban Nha', seed: 69, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược', 'Lịch sử Việt Nam – NXB Khoa học xã hội'], hook: 'CẦM CHÂN LIÊN QUÂN Ở BÁN ĐẢO SƠN TRÀ', hookQ: 'VÌ SAO LIÊN QUÂN PHÁP KHÔNG TIẾN NỔI KHỎI ĐÀ NẴNG?',
       scenes: [
         T('ĐÀ NẴNG', 'KHÁNG CHIẾN Ở ĐÀ NẴNG 1858 – 1859', 'NGUYỄN TRI PHƯƠNG CẦM CHÂN LIÊN QUÂN', 'MỞ ĐẦU CHỐNG PHÁP', { ships: 6, say: 'Ngày 1 tháng 9 năm 1858, liên quân Pháp và Tây Ban Nha nổ súng tấn công Đà Nẵng, mở đầu cuộc xâm lược Việt Nam.' }),

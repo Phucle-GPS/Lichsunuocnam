@@ -1,0 +1,45 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Liên quân Pháp bắn phá Đà Nẵng năm 1858 – tranh của Louis Le Breton",
+  "credit": "Ảnh: Louis Le Breton · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Louis Le Breton",
+  "nguon": "https://commons.wikimedia.org/wiki/File:French_bombing_Tourane_1958.png",
+  "tep": "File:French bombing Tourane 1958.png",
+  "fit": "contain"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Chân dung Nguyễn Tri Phương tại đền thờ ở quê nhà (Phong Điền, Thừa Thiên Huế)",
+  "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2n_dung_Danh_t%C6%B0%E1%BB%9Bng_Nguy%E1%BB%85n_Tri_Ph%C6%B0%C6%A1ng.jpg",
+  "tep": "File:Chân dung Danh tướng Nguyễn Tri Phương.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Tranh người Việt vẽ mặt trận Đà Nẵng năm 1859 (chú thích tiếng Pháp)",
+  "credit": "Ảnh: Họa sĩ Việt Nam khuyết danh · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Họa sĩ Việt Nam khuyết danh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Battle_of_Tourane_Vietnamese_depiction_with_French_legend_1859.jpg",
+  "tep": "File:Battle of Tourane Vietnamese depiction with French legend 1859.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Bán đảo Sơn Trà ngày nay",
+  "credit": "Ảnh: Bùi Đình Thiêm (vi.wikipedia) · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bùi Đình Thiêm (vi.wikipedia)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:B%C3%A1n_%C4%91%E1%BA%A3o_S%C6%A1n_Tr%C3%A0.jpg",
+  "tep": "File:Bán đảo Sơn Trà.jpg"
+ }
+]

@@ -1,0 +1,25 @@
+{
+ "id": "da-nang-1858",
+ "che_do": "co",
+ "ten": "Đà Nẵng 1858",
+ "ghi_chu": "Bản đồ CỔ: không dùng dữ liệu bản đồ hiện đại (OSM). Sông Hàn khai báo tay, vẽ cong trơn; độ rộng PHÓNG ĐẠI. Bán đảo Sơn Trà, đồn An Hải, thành Điện Hải, lũy Liên Trì theo sử liệu, vị trí ước lượng. Kinh thành Huế ngoài khung (phía tây bắc, qua đèo Hải Vân). Bờ biển giữa thế kỷ 19 gần như ngày nay (mực nước cổ 0,5 m).",
+ "vung": { "tay": 107.98, "dong": 108.42, "nam": 15.93, "bac": 16.24 },
+ "muc_nuoc_co": 0.5,
+ "bien_tai": [[108.41, 16.0], [108.35, 16.23]],
+ "song_xua": [
+  { "ten": "Sông Hàn", "rong_m": 380, "hut_thung_lung": 0, "diem": [[108.205, 15.98], [108.215, 16.02], [108.226, 16.05], [108.228, 16.075], [108.225, 16.1]] }
+ ],
+ "dia_danh": [
+  { "ten": "Bán đảo Sơn Trà", "lon": 108.27, "lat": 16.118 },
+  { "ten": "Đồn An Hải", "lon": 108.242, "lat": 16.078 },
+  { "ten": "Thành Điện Hải", "lon": 108.218, "lat": 16.074, "loai": "thanh", "trai": true },
+  { "ten": "Lũy Liên Trì", "lon": 108.2, "lat": 16.04, "trai": true },
+  { "ten": "Đèo Hải Vân (đường ra Huế)", "lon": 108.13, "lat": 16.19, "trai": true }
+ ],
+ "tuyen": [
+  { "ten": "Hạm đội liên quân vào vịnh Đà Nẵng", "ben": "dich", "cachDi": "thuy", "diem": [[108.415, 16.215], [108.34, 16.17], [108.27, 16.135], [108.24, 16.115]] },
+  { "ten": "Liên quân đổ bộ, chiếm Sơn Trà và đồn An Hải", "ben": "dich", "diem": [[108.252, 16.108], [108.25, 16.092], [108.244, 16.08]] },
+  { "ten": "Liên quân tính tiến ra Huế", "ben": "dich", "diem": [[108.232, 16.085], [108.205, 16.1], [108.17, 16.14], [108.13, 16.19]] },
+  { "ten": "Hạm đội chuyển hướng vào Gia Định", "ben": "dich", "cachDi": "thuy", "diem": [[108.24, 16.115], [108.3, 16.155], [108.38, 16.15], [108.41, 16.05], [108.415, 15.94]] }
+ ]
+}

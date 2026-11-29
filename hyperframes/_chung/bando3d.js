@@ -198,8 +198,23 @@
       j.than.rotation.x = Math.sin(t * 1.3 + ph * 7) * .04; j.than.rotation.z = Math.sin(t * 1.1 + ph * 5) * .025; j.than.position.y = -.35 + Math.sin(t * 1.7 + ph * 3) * .06;
       j.chèo.forEach(({ ch, s }, i) => { const a = (t * (chay ? 1.6 : .4) + ph) * PI2; ch.rotation.y = Math.sin(a) * .45 * s; ch.rotation.x = (Math.cos(a) * .18 - .05) * s; });
     }
+    /* ---------- TÀU CHIẾN PHƯƠNG TÂY (thế kỷ 19): thân gỗ sơn đen, dải trắng có lỗ pháo, 3 cột buồm vuông, ống khói hơi nước.
+       Dùng cho doan_quan có tau: true (chỉ các trận từ 1858 trở đi). ---------- */
+    VL.thanTau = L('#1c1a18'); VL.dai = L('#e9e2cf'); VL.buomTay = L('#efe8d6', { side: THREE.DoubleSide }); VL.khoi = L('#2a2725'); VL.lo = L('#0b0a09');
+    function taoTau(ben, chu) {
+      const g = new THREE.Group(), than = N(g, 0, -.35, 0), dai = 13, rong = 2.8, cao2 = 1.5, j = { g, than, chèo: [], tau: true };
+      M(vo(dai, rong, cao2), VL.thanTau, than); M(box(dai * .8, .06, rong * .8), VL.go2, than, 0, cao2 - .02, 0);
+      for (const sz of [-1, 1]) { M(box(dai * .72, .26, .05), VL.dai, than, 0, cao2 * .62, sz * rong * .46); for (let i = 0; i < 9; i++) M(box(.18, .16, .06), VL.lo, than, (i - 4) * dai * .075, cao2 * .62, sz * rong * .47); }
+      [[-.3, 7.2], [.02, 8.4], [.3, 7.4]].forEach(([x, h], i) => { const cot = N(than, x * dai, cao2, 0); M(cyl(.07, .1, h, 6), VL.goToi, cot, 0, h / 2, 0);
+        [[.28, 2.6, 1.5], [.55, 2.2, 1.25], [.78, 1.7, 1.0]].forEach(([yy, w, hh]) => { const b = new THREE.PlaneGeometry(w, hh, 4, 1), pp = b.attributes.position; for (let k = 0; k < pp.count; k++) pp.setZ(k, .18 * (1 - Math.pow(pp.getX(k) / (w / 2), 2))); b.computeVertexNormals();
+          M(b, VL.buomTay, cot, 0, h * yy + .2, 0, 0, Math.PI / 2, 0); M(box(.05, .05, w * 1.08), VL.goToi, cot, 0, h * yy + .2 + hh / 2, 0); }); j['cot' + i] = cot; });
+      const ong = N(than, -.12 * dai, cao2, 0); M(cyl(.38, .42, 2.4, 10), VL.khoi, ong, 0, 1.2, 0); M(cyl(.44, .44, .18, 10), VL.lo, ong, 0, 2.4, 0); j.ong = ong;
+      if (chu != null) { const co = taoCo(ben, chu, than, 3.4, 1.7); co.g.position.set(-dai * .47, cao2 + .2, 0); co.g.rotation.order = 'YXZ'; co.g.rotation.set(0, Math.PI, .08); j.coT = co; }
+      M(dia(), VL.bong, g, 0, .08, 0, 0, 0, 0, [dai * .55, 1, rong * .7]);
+      return j;
+    }
     const TLT = () => TL * (K.ti_le_thuyen || .6);
-    const taoTh = (ben, lon) => () => { const j = taoThuyen(ben, lon, null); j.g.scale.setScalar(TLT()); return j; };
+    const taoTh = (ben, lon) => () => { const j = lon === 'tau' ? taoTau(ben, null) : taoThuyen(ben, lon, null); j.g.scale.setScalar(TLT()); return j; };
 
     /* ---------- VOI CHIẾN: thân, đầu, vòi cong 3 đốt, tai, ngà, 4 chân cột bước đi; bành có lọng + người cưỡi ---------- */
     VL.voi = L('#7c7470'); VL.nga = L('#ece3cf'); VL.banh = { ta: L('#b5352a'), dich: L('#2f5591') };
@@ -326,20 +341,24 @@
           m.g.position.copy(P3(x + px, y + py, nang)); m.g.rotation.set(0, gocTG(hx, hy), 0); return m; };
         /* ----- thủy quân: đoàn thuyền 2 hàng, thuyền tướng đi đầu; dam_tai = thuyền nghiêng, chìm (ti_le_dam: phần thuyền bị đắm), chay = bốc cháy khi đắm ----- */
         if (q.phuong_tien === 'thuyen') {
-          const gT = q.gian_cach || .022, S = TLT(), lon = !!q.lon;
+          const gT = q.gian_cach || .022, S = TLT(), lon = q.tau ? 'tau' : !!q.lon;
           const chim = (m, k, he) => { if (q.dam_tai == null || ((k * 7) % 10) / 10 >= (q.ti_le_dam ?? 1)) return 0; const t0 = q.dam_tai + (k % 7) * .4, dk = ease(prog(t, t0, t0 + 2.6));
             if (dk > 0) { m.g.rotation.x = dk * .5 * (k % 2 ? 1 : -1); m.g.rotation.z = dk * .3; m.g.position.y -= dk * 2.6 * S * he; }
             if (q.chay && t > t0 - .6 && t < t0 + 4) { const kc = Math.min(prog(t, t0 - .6, t0), 1 - prog(t, t0 + 2.5, t0 + 4)); for (let f = 0; f < 3; f++) { const s = lay('lua', spLua); s.g.position.copy(m.g.position); s.g.position.x += (f - 1) * 2.2 * S; s.g.position.y += .8 * S;
               s.g.material.map = LUA_TX[(k + f) % 4]; const kk = (7.5 + f % 2 * 3) * S / 2.6 * kc * (1 + .15 * Math.sin(t * 12 + k + f)); s.g.scale.set(kk * .66, kk, 1); } }
             if (dk >= 1 && t > q.dam_tai + (k % 7) * .4 + 4.5) m.g.visible = false; return dk; };
+          /* ban: [t0, t1] – tàu nã pháo: chớp lửa đầu nòng bên mạn, nhịp lệch nhau theo từng tàu (liên tục theo t) */
+          const banPhao = (m, k) => { if (!q.ban || t < q.ban[0] || t > q.ban[1] || !m.g.visible) return; const nh = (t * 1.3 + k * .37) % 1; if (nh > .22) return;
+            const kc = Math.sin(nh / .22 * Math.PI), s = lay('lua', spLua), a = m.g.rotation.y, side = k % 2 ? 1 : -1; s.g.material.map = LUA_TX[k % 4];
+            s.g.position.copy(m.g.position); s.g.position.x += Math.sin(a) * side * 2 * S; s.g.position.z += Math.cos(a) * side * 2 * S; s.g.position.y += .5 * S; const kk = 3.2 * S / 2.6 * kc; s.g.scale.set(kk * 1.1, kk * .8, 1); };
           /* thuyền chỉ ở trên nước: thử độ lệch ngang mong muốn, nếu chỗ đó là đất (độ cao > mặt nước) thì thu dần về giữa dòng */
           const ngangNuoc = (uu, off) => { const [x, y] = d.tai(uu), [hx, hy] = d.huong(uu), Lh = Math.hypot(hx, hy) || 1;
             for (const k of [1, .7, .45, .2, 0]) { const o = off * k, X = x - hy / Lh * o, Y = y + hx / Lh * o; if (cao(X, Y) <= .02 && cao(X - hx / Lh * 8, Y - hy / Lh * 8) <= .02 && cao(X + hx / Lh * 8, Y + hy / Lh * 8) <= .02) return o; } return 0; };
           for (let k = 0; k < (q.thuyen || 0); k++) { const uu = u - (Math.floor(k / 2) + 1) * gT; if (uu < (q.tu ?? 0) - .001) continue;
-            const m = dat(lay('th-' + q.ben + (lon ? 'L' : ''), taoTh(q.ben, lon)), uu, ngangNuoc(uu, (k % 2 ? 1 : -1) * (q.ngang ?? 9) + ((k * 29) % 5 - 2) * 1.5), 0);
-            tuTheThuyen(m, t, k * .37, dangDi); chim(m, k, lon ? 1 : .8); }
-          if (q.tuong) { const m = TUONG[qi] || (TUONG[qi] = (() => { const j = taoThuyen(q.ben, lon, q.co || ''); j.g.scale.setScalar(S * 1.25); j.g.rotation.order = 'YXZ'; nhomMH.add(j.g); return j; })());
-            m.g.visible = true; dat(m, u, 0, 0); tuTheThuyen(m, t, qi, dangDi); bayCo(m.coT, t, qi, 1); if (nga) { m.g.rotation.x = nga * .55; m.g.position.y -= nga * 2.6 * S * 1.25; } }
+            const m = dat(lay('th-' + q.ben + (lon === 'tau' ? 'T' : lon ? 'L' : ''), taoTh(q.ben, lon)), uu, ngangNuoc(uu, (k % 2 ? 1 : -1) * (q.ngang ?? 9) + ((k * 29) % 5 - 2) * 1.5), 0);
+            tuTheThuyen(m, t, k * .37, dangDi); chim(m, k, lon ? 1 : .8); banPhao(m, k); }
+          if (q.tuong) { const m = TUONG[qi] || (TUONG[qi] = (() => { const j = lon === 'tau' ? taoTau(q.ben, q.co || '') : taoThuyen(q.ben, lon, q.co || ''); j.g.scale.setScalar(S * 1.25); j.g.rotation.order = 'YXZ'; nhomMH.add(j.g); return j; })());
+            m.g.visible = true; dat(m, u, 0, 0); tuTheThuyen(m, t, qi, dangDi); bayCo(m.coT, t, qi, 1); banPhao(m, 99); if (nga) { m.g.rotation.x = nga * .55; m.g.position.y -= nga * 2.6 * S * 1.25; } }
           return;
         }
         // voi chiến: hàng 2 ngay sau tướng

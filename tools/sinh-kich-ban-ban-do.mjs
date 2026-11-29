@@ -1096,3 +1096,39 @@ if (!only || only === 'thang-long-1786') { const id = 'thang-long-1786', H = moT
       { xy: TL, chu: 'Nguyễn Huệ vào Thăng Long, yết kiến vua Lê Hiển Tông', ben: 'ta', t0: 24.7, t1: 28 },
       { xy: [TL[0] + 40, TL[1] + 60], chu: 'Chấm dứt hơn 200 năm cát cứ của họ Trịnh', ben: 'ta', t0: 28.1, t1: 31.8 }] };
   ghi(id, kb); }
+
+/* ==================== ĐÀ NẴNG 1858 (Nguyễn Tri Phương cầm chân liên quân Pháp – Tây Ban Nha) ==================== */
+if (!only || only === 'da-nang-1858') { const id = 'da-nang-1858', H = moTran(id), { R, at, DD, ganDat, thuy } = H;
+  const ST = DD['Bán đảo Sơn Trà'], AH = DD['Đồn An Hải'], DH = DD['Thành Điện Hải'], LT = DD['Lũy Liên Trì'], HV = DD['Đèo Hải Vân (đường ra Huế)'];
+  const T0 = thuy(0), T3 = thuy(3), chan = at(R(2), .2);   // nơi đường tiến ra Huế bị lũy chặn
+  const kb = { ...CHUNG, chu_co_ta: 'NGUYỄN', ti_le_thuyen: .5,
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 đánh nhanh chiếm Đà Nẵng làm bàn đạp, tiến ra Huế · 5,7 ~3.000 quân, hơn 10 chiến hạm, vũ khí hiện đại
+    // 11,7 bắn phá, chiếm Sơn Trà · 14,4 Nguyễn Tri Phương đắp lũy dài, đặt đồn, vườn không nhà trống · 20,3 quấy rối ngày đêm, bị cầm chân, bệnh tật · 26,7 đánh nhanh thất bại → Gia Định
+    may_quay: [[0, 1560, 600, 740, 68, 0], [5.3, 1520, 560, 620, 64, -4], [11.3, 1500, 650, 520, 62, -4], [14.4, 1420, 760, 480, 60, -4], [20.2, 1400, 780, 460, 60, -6],
+      [26.7, 1520, 700, 620, 64, -4], [32.93, 1720, 840, 760, 68, 0]],
+    may_quay_sau: [[0, AH[0] - 560, AH[1] - 160, 760, 66, 0], [5.9, AH[0] - 540, AH[1] - 180, 720, 64, -4]],
+    doan_quan: [
+      { ten: 'Hạm đội liên quân', ben: 'dich', tuong: true, co: 'PHÁP', phuong_tien: 'thuyen', tau: true, thuyen: 8, gian_cach: .05, duong: T0, t0: .6, t1: 7.5, ban: [11.7, 16.5], an_sau: 27 },
+      { ten: 'Liên quân đổ bộ', ben: 'dich', tuong: true, co: 'PHÁP', linh: 12, gian_cach: .06, duong: 1, t0: 12.3, t1: 14.4, an_sau: 20.3 },
+      { ten: 'Lũy Liên Trì', ben: 'ta', tuong: true, co: 'TRI PHƯƠNG', linh: 14, gian_cach: .07, duong: [ganDat([LT[0] - 90, LT[1] + 30]), ganDat([LT[0] + 40, LT[1] - 50]), ganDat([chan[0] - 20, chan[1] + 30])], t0: 14.5, t1: 16.5 },
+      { ten: 'Liên quân tiến ra Huế bị chặn', ben: 'dich', linh: 10, gian_cach: .015, duong: 2, tu: 0, den: .22, t0: 20.4, t1: 23.2, an_sau: 27 },
+      { ten: 'Hạm đội chuyển hướng vào Gia Định', ben: 'dich', tuong: true, co: 'PHÁP', phuong_tien: 'thuyen', tau: true, thuyen: 8, gian_cach: .03, duong: T3, t0: 27, t1: 32.8 }],
+    mui_ten: [{ duong: T0, ben: 'dich', net: 'dut', t0: .6, t1: 7.5 }, { duong: 2, ben: 'dich', net: 'dut', t0: 2.8, t1: 4.9, an_sau: 11.3 }, { duong: 1, ben: 'dich', net: 'dut', t0: 12.3, t1: 14.4 },
+      { duong: [ganDat([LT[0] + 40, LT[1] - 50]), ganDat([AH[0] - 20, AH[1] + 26])], ben: 'ta', t0: 20.6, t1: 22.2, day: 10 }, { duong: [ganDat([chan[0] - 20, chan[1] + 30]), ganDat([chan[0] + 6, chan[1] - 6])], ben: 'ta', t0: 21.2, t1: 22.6, day: 10 },
+      { duong: T3, ben: 'dich', net: 'dut', t0: 27, t1: 32.8 }],
+    phuc_binh: [...[at(R(2), .3), at(R(2), .45)].map((p, i) => ({ xy: ganDat([p[0] - 40, p[1] + 30]), ben: 'ta', t0: 16 + i * .5, huong_toi: p })),
+      ...[[AH[0] - 50, AH[1] + 60], [AH[0] + 30, AH[1] + 70]].map((p, i) => ({ xy: ganDat(p), ben: 'ta', t0: 21 + i * .4, huong_toi: AH }))],
+    lua: [{ xy: ganDat([AH[0] + 6, AH[1] - 4]), ban_kinh: 32, t0: 12, t1: 18, ngon: 5 }, { xy: ganDat([ST[0] - 60, ST[1] + 30]), ban_kinh: 30, t0: 12.4, t1: 17, ngon: 5 }],
+    co_cam: [{ xy: ganDat([AH[0] + 10, AH[1] - 12]), ben: 'dich', t0: 14.4 }, { xy: ganDat([DH[0] - 6, DH[1] - 10]), ben: 'ta', t0: 15 }],
+    nhan: [
+      { xy: at(R(0), .4), chu: 'Liên quân định đánh nhanh, chiếm Đà Nẵng làm bàn đạp', ben: 'dich', t0: .6, t1: 2.9 },
+      { xy: HV, chu: 'Rồi tiến ra kinh thành Huế', ben: 'dich', t0: 3, t1: 5.4 },
+      { xy: at(R(0), .85), chu: 'Khoảng 3.000 quân, hơn 10 chiến hạm – vũ khí hiện đại hơn hẳn', ben: 'dich', t0: 5.8, t1: 11.2 },
+      { xy: AH, chu: 'Liên quân bắn phá, chiếm bán đảo Sơn Trà', ben: 'dich', t0: 11.8, t1: 14.3 },
+      { xy: LT, chu: 'Nguyễn Tri Phương đắp lũy dài, đặt đồn chặn đường tiến công', ben: 'ta', t0: 14.5, t1: 17.6 },
+      { xy: [LT[0] - 60, LT[1] + 70], chu: 'Thực hiện vườn không nhà trống', ben: 'ta', t0: 17.7, t1: 20.2 },
+      { xy: chan, chu: 'Quân dân Đà Nẵng ngày đêm quấy rối – liên quân bị cầm chân', ben: 'ta', t0: 20.4, t1: 23.7 },
+      { xy: AH, chu: 'Suốt nhiều tháng, bệnh tật hoành hành', ben: 'dich', t0: 23.8, t1: 26.6 },
+      { xy: ST, chu: 'Kế hoạch đánh nhanh thắng nhanh thất bại', ben: 'ta', t0: 26.8, t1: 29.3 },
+      { xy: at(R(3), .62), chu: 'Đầu năm 1859: địch chuyển hướng vào Gia Định', ben: 'dich', t0: 29.4, t1: 32.7 }] };
+  ghi(id, kb); }
