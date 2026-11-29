@@ -352,6 +352,17 @@
    "ngay": "2026-11-29",
    "mo_ta": "Ngày 20 tháng 11 năm 1873, quân Pháp do Francis Garnier chỉ huy nổ súng đánh thành Hà Nội, mở đầu cuộc xâm lược Bắc Kỳ lần thứ nhất.",
    "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/ha-noi-1873/nguon.json"
+  },
+  {
+   "id": "cau-giay-1873",
+   "ten": "Cầu Giấy 1873",
+   "nam": 1873,
+   "video": "phim-ban-do/cau-giay-1873.mp4",
+   "anh_bia": "phim-ban-do/cau-giay-1873.jpg",
+   "thoi_luong": "1:04",
+   "ngay": "2026-11-29",
+   "mo_ta": "Ngày 21 tháng 12 năm 1873, quân ta phục kích ở Cầu Giấy, phía tây thành Hà Nội, tiêu diệt Francis Garnier.",
+   "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/cau-giay-1873/nguon.json"
   }
  ]
 }
