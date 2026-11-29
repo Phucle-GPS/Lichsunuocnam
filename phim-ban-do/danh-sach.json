@@ -341,6 +341,17 @@
    "ngay": "2026-11-29",
    "mo_ta": "Ngày 10 tháng 12 năm 1861, trên vàm Nhật Tảo, nghĩa quân của Nguyễn Trung Trực đã đốt cháy chiếc tàu chiến Pháp mang tên Hy Vọng.",
    "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/nhat-tao-1861/nguon.json"
+  },
+  {
+   "id": "ha-noi-1873",
+   "ten": "Thành Hà Nội 1873",
+   "nam": 1873,
+   "video": "phim-ban-do/ha-noi-1873.mp4",
+   "anh_bia": "phim-ban-do/ha-noi-1873.jpg",
+   "thoi_luong": "1:12",
+   "ngay": "2026-11-29",
+   "mo_ta": "Ngày 20 tháng 11 năm 1873, quân Pháp do Francis Garnier chỉ huy nổ súng đánh thành Hà Nội, mở đầu cuộc xâm lược Bắc Kỳ lần thứ nhất.",
+   "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/ha-noi-1873/nguon.json"
   }
  ]
 }
