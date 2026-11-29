@@ -1221,7 +1221,13 @@
         PTS(['Tấm gương khí tiết của vị lão tướng', 'Khởi đầu cuộc xâm lược Bắc Kỳ lần thứ nhất', 'Nhân dân tiếp tục đứng lên kháng chiến'], 'Chỉ một tháng sau, quân dân ta phục kích ở Cầu Giấy, tiêu diệt Garnier, buộc Pháp phải trả lại các thành đã chiếm.'),
         END('Hà Nội 1873 · Nguyễn Tri Phương')] },
 
-    /* 33 */ { id: 'cau-giay-1873', year: '1873', name: 'Cầu Giấy 1873', who: 'Hoàng Kế Viêm', vs: 'Pháp', seed: 73, series: PHAP,
+    /* 33 */ { id: 'cau-giay-1873', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/cau-giay-1873/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Binh lính quân Cờ Đen (1873)", "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "caption": "Lăng mộ Hoàng Kế Viêm ở làng Văn La (Quảng Ninh, Quảng Bình)", "credit": "Ảnh: Toanvungtau · Public domain · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Francis Garnier – tử trận ở Cầu Giấy ngày 21/12/1873", "credit": "Ảnh: Khuyết danh (sách Ngô Tất Tố, 1935) · Public domain · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "fit": "contain", "caption": "Lưu Vĩnh Phúc (1837 – 1917), thủ lĩnh quân Cờ Đen", "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons"}
+      ],
+      year: '1873', name: 'Cầu Giấy 1873', who: 'Hoàng Kế Viêm', vs: 'Pháp', seed: 73, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược'], hook: 'GARNIER BỎ MẠNG Ở CẦU GIẤY', hookQ: 'TRẬN PHỤC KÍCH NÀO KHIẾN QUÂN PHÁP HOẢNG LOẠN NĂM 1873?',
       scenes: [
         T('CẦU GIẤY', 'TRẬN CẦU GIẤY LẦN THỨ NHẤT', 'NGÀY 21 THÁNG 12 NĂM 1873', 'GARNIER TỬ TRẬN', { say: 'Ngày 21 tháng 12 năm 1873, quân ta phục kích ở Cầu Giấy, phía tây thành Hà Nội, tiêu diệt Francis Garnier.' }),

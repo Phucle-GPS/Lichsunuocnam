@@ -1231,3 +1231,36 @@ if (!only || only === 'ha-noi-1873') { const id = 'ha-noi-1873', H = moTran(id),
       { xy: TH, chu: 'Nguyễn Tri Phương bị thương nặng, bị bắt', ben: 'ta', t0: 26.4, t1: 29 },
       { xy: [TH[0] - 30, TH[1] - 50], chu: 'Từ chối thuốc chữa của giặc, nhịn ăn cho đến chết', ben: 'ta', t0: 29.1, t1: 33.9 }] };
   ghi(id, kb); }
+
+/* ==================== CẦU GIẤY 1873 (Hoàng Kế Viêm, Lưu Vĩnh Phúc – Garnier tử trận) ==================== */
+if (!only || only === 'cau-giay-1873') { const id = 'cau-giay-1873', H = moTran(id), { R, at, DD, ganDat } = H;
+  const TH = DD['Thành Hà Nội (Pháp chiếm)'], CG = DD['Cầu Giấy'], bay = at(R(2), 1);   // chỗ Garnier lọt vào trận phục kích
+  const pb = [[-40, -56], [30, -60], [-40, 60], [32, 62], [80, -48]].map(([dx, dy]) => ganDat([bay[0] + dx, bay[1] + dy]));
+  const kb = { ...CHUNG, chu_co_ta: 'CỜ ĐEN',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 Cầu Giấy trên sông Tô Lịch, đường Hà Nội – Sơn Tây · 5,9 mưu khiêu chiến nhử Garnier ra khỏi thành
+    // 10,6 kéo đến gần thành khiêu chiến rồi giả rút · 14,6 Garnier đuổi theo ra Cầu Giấy, lọt trận phục kích · 19,2 hai bên đường đổ ra đánh · 21,9 Garnier tử trận, quân Pháp tháo chạy về thành
+    may_quay: [[0, 1270, 720, 560, 62, 0], [5.5, 1290, 720, 480, 60, -4], [10.2, 1250, 720, 420, 58, -4], [14.6, 1180, 730, 380, 56, -6], [19.2, 1110, 740, 320, 55, -8],
+      [22, 1110, 740, 320, 55, -8], [28.63, 1260, 730, 480, 60, -4]],
+    may_quay_sau: [[0, CG[0] - 330, CG[1] - 150, 640, 64, 0], [5.6, CG[0] - 310, CG[1] - 170, 600, 62, -4]],
+    doan_quan: [
+      { ten: 'Quân Pháp giữ thành', ben: 'dich', linh: 8, gian_cach: .25, duong: [ganDat([TH[0] + 26, TH[1] - 10]), ganDat([TH[0] + 6, TH[1]])], t0: .2, t1: .5, an_sau: 14.7 },
+      { ten: 'Quân ta khiêu chiến', ben: 'ta', tuong: true, co: 'CỜ ĐEN', linh: 10, ngua: 3, gian_cach: .04, duong: 0, t0: 10.7, t1: 12.6, an_sau: 12.7 },
+      { ten: 'Quân ta giả vờ rút lui', ben: 'ta', tuong: true, co: 'CỜ ĐEN', linh: 10, ngua: 3, gian_cach: .04, duong: 1, t0: 12.7, t1: 14.6, an_sau: 19.3 },
+      { ten: 'Garnier đuổi theo', ben: 'dich', tuong: true, co: 'GARNIER', linh: 12, gian_cach: .04, duong: 2, t0: 14.7, t1: 18.6, nga_tai: 22.4, an_sau: 24 },
+      { ten: 'Quân Pháp tháo chạy về thành', ben: 'dich', linh: 7, gian_cach: .05, duong: 3, t0: 23.5, t1: 27.6 }],
+    mui_ten: [{ duong: 0, ben: 'ta', t0: 10.7, t1: 12.6, day: 11, an_sau: 14.6 }, { duong: 1, ben: 'ta', t0: 12.7, t1: 14.6, day: 11 }, { duong: 2, ben: 'dich', net: 'dut', t0: 14.7, t1: 18.6 },
+      ...pb.slice(0, 4).map((p, i) => ({ duong: [p, [bay[0] + (p[0] - bay[0]) * .15, bay[1] + (p[1] - bay[1]) * .15]], ben: 'ta', t0: 19.4 + i * .25, t1: 20.6 + i * .25, day: 10 })),
+      { duong: 3, ben: 'dich', net: 'dut', t0: 23.5, t1: 27.6 }],
+    phuc_binh: pb.map((p, i) => ({ xy: p, ben: 'ta', t0: 19.2 + i * .25, huong_toi: bay })),
+    co_cam: [{ xy: ganDat([CG[0] + 16, CG[1] - 20]), ben: 'ta', t0: 23.2 }],
+    nhan: [
+      { xy: CG, chu: 'Cầu Giấy bắc qua sông Tô Lịch', ben: 'ta', t0: .5, t1: 2.8 },
+      { xy: at(R(0), .5), chu: 'Trên đường từ thành Hà Nội đi Sơn Tây', ben: 'ta', t0: 2.9, t1: 5.4 },
+      { xy: TH, chu: 'Quân ta dùng mưu khiêu chiến, nhử Garnier ra khỏi thành', ben: 'ta', t0: 5.9, t1: 10.1 },
+      { xy: at(R(0), .9), chu: 'Kéo đến gần thành khiêu chiến', ben: 'ta', t0: 10.7, t1: 12.6 },
+      { xy: at(R(1), .6), chu: 'Rồi giả vờ rút lui', ben: 'ta', t0: 12.7, t1: 14.5 },
+      { xy: at(R(2), .5), chu: 'Garnier đem quân đuổi theo ra tới Cầu Giấy', ben: 'dich', t0: 14.7, t1: 19.1 },
+      { xy: pb[0], chu: 'Phục binh từ hai bên đường đổ ra đánh', ben: 'ta', t0: 19.2, t1: 21.9 },
+      { xy: bay, chu: 'Garnier và nhiều sĩ quan, binh lính Pháp tử trận', ben: 'ta', t0: 22, t1: 25 },
+      { xy: at(R(3), .7), chu: 'Số còn lại hoảng loạn tháo chạy về thành', ben: 'dich', t0: 25.1, t1: 28.3 }] };
+  ghi(id, kb); }
