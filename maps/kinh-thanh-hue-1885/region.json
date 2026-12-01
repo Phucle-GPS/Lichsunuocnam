@@ -1,0 +1,21 @@
+{
+ "id": "kinh-thanh-hue-1885",
+ "che_do": "co",
+ "ten": "Kinh thành Huế 1885",
+ "ghi_chu": "Bản đồ CỔ: không dùng dữ liệu bản đồ hiện đại (OSM). Sông Hương khai báo tay, vẽ cong trơn; độ rộng PHÓNG ĐẠI. Kinh thành Huế (bờ bắc), đồn Mang Cá (góc đông bắc kinh thành, quân Pháp đóng), Tòa Khâm sứ (bờ nam sông Hương) theo sử liệu, vị trí ước lượng. Căn cứ Tân Sở (Cam Lộ, Quảng Trị) ngoài khung, phía tây bắc.",
+ "vung": { "tay": 107.53, "dong": 107.63, "nam": 16.44, "bac": 16.5 },
+ "song_xua": [
+  { "ten": "Sông Hương", "rong_m": 260, "hut_thung_lung": 0, "diem": [[107.52, 16.44], [107.545, 16.448], [107.563, 16.456], [107.578, 16.462], [107.592, 16.469], [107.606, 16.479], [107.62, 16.492], [107.635, 16.505]] }
+ ],
+ "dia_danh": [
+  { "ten": "Kinh thành Huế", "lon": 107.574, "lat": 16.47, "loai": "thanh", "trai": true },
+  { "ten": "Đồn Mang Cá (quân Pháp)", "lon": 107.585, "lat": 16.478 },
+  { "ten": "Tòa Khâm sứ (quân Pháp)", "lon": 107.592, "lat": 16.4625 }
+ ],
+ "tuyen": [
+  { "ten": "Quân ta tấn công đồn Mang Cá", "ben": "ta", "diem": [[107.57, 16.4705], [107.578, 16.475], [107.5835, 16.4775]] },
+  { "ten": "Quân ta vượt sông đánh Tòa Khâm sứ", "ben": "ta", "cachDi": "thang", "diem": [[107.583, 16.469], [107.588, 16.466], [107.5915, 16.463]] },
+  { "ten": "Quân Pháp phản công vào kinh thành", "ben": "dich", "diem": [[107.585, 16.4775], [107.578, 16.472], [107.57, 16.469]] },
+  { "ten": "Rời kinh thành ra Tân Sở", "ben": "ta", "diem": [[107.57, 16.471], [107.556, 16.477], [107.543, 16.487], [107.532, 16.498]] }
+ ]
+}

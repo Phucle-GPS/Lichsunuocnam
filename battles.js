@@ -1295,7 +1295,13 @@
         PTS(['Lần thứ hai chỉ huy Pháp tử trận ở Cầu Giấy', 'Khẳng định sức mạnh của lối đánh phục kích', 'Cổ vũ tinh thần kháng chiến'], 'Hai trận Cầu Giấy là những chiến thắng tiêu biểu của quân dân ta trong những năm đầu chống Pháp ở Bắc Kỳ.'),
         END('Cầu Giấy 1883 · Lưu Vĩnh Phúc')] },
 
-    /* 36 */ { id: 'kinh-thanh-hue-1885', year: '1885', name: 'Kinh thành Huế 1885', who: 'Tôn Thất Thuyết', vs: 'Pháp', seed: 76, series: PHAP,
+    /* 36 */ { id: 'kinh-thanh-hue-1885', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/kinh-thanh-hue-1885/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Sơ đồ kinh thành Huế năm 1885 (báo L'Illustration)", "credit": "Ảnh: Báo L'Illustration (1885) · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Phụ chính đại thần Tôn Thất Thuyết (1839 – 1913)", "credit": "Ảnh: Khuyết danh (sách Ngô Tất Tố) · Public domain · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Vua Hàm Nghi – nhân danh vua, Chiếu Cần Vương được ban ngày 13/7/1885", "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Ngọ Môn, Hoàng thành Huế ngày nay", "credit": "Ảnh: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"}
+      ],
+      year: '1885', name: 'Kinh thành Huế 1885', who: 'Tôn Thất Thuyết', vs: 'Pháp', seed: 76, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược', 'Chiếu Cần Vương'], hook: 'ĐÊM PHẢN CÔNG MỞ ĐẦU CẦN VƯƠNG', hookQ: 'ĐÊM 4 THÁNG 7 NĂM 1885 Ở KINH THÀNH HUẾ ĐÃ XẢY RA ĐIỀU GÌ?',
       scenes: [
         T('KINH THÀNH HUẾ', 'CUỘC PHẢN CÔNG ĐÊM 4 RẠNG 5.7.1885', 'MỞ ĐẦU PHONG TRÀO CẦN VƯƠNG', 'CẦN VƯƠNG', { size: 140, say: 'Đêm 4 rạng sáng 5 tháng 7 năm 1885, phái chủ chiến trong triều đình Huế do Tôn Thất Thuyết đứng đầu đã mở cuộc tấn công quân Pháp ở kinh thành.' }),

@@ -1,0 +1,357 @@
+{
+ "ghi_chu": "Kịch bản bản đồ chiến dịch 3D (hyperframes/_chung/bando3d.js) – sinh bằng máy, bám từng câu lời dẫn. Thời gian = giây theo đồng hồ cảnh bản đồ (bắt đầu ở đoạn giọng 3). Tọa độ = điểm ảnh trên nen-2k.jpg (2560×1440).",
+ "phong_dai_do_cao": 2.6,
+ "ti_le_nguoi": 4.4,
+ "nghieng_toi_thieu": 46,
+ "chu_co_ta": "CẦN VƯƠNG",
+ "may_quay": [
+  [
+   0,
+   1330,
+   720,
+   520,
+   62,
+   0
+  ],
+  [
+   6.1,
+   1320,
+   720,
+   480,
+   60,
+   -4
+  ],
+  [
+   14.3,
+   1300,
+   700,
+   420,
+   58,
+   -6
+  ],
+  [
+   19.2,
+   1320,
+   700,
+   400,
+   57,
+   -6
+  ],
+  [
+   25,
+   1200,
+   700,
+   420,
+   58,
+   -4
+  ],
+  [
+   27.2,
+   1050,
+   620,
+   520,
+   60,
+   -4
+  ],
+  [
+   33.6,
+   800,
+   450,
+   640,
+   64,
+   -2
+  ]
+ ],
+ "may_quay_sau": [
+  [
+   0,
+   742,
+   570,
+   700,
+   64,
+   0
+  ],
+  [
+   7.3,
+   762,
+   550,
+   660,
+   62,
+   -4
+  ]
+ ],
+ "doan_quan": [
+  {
+   "ten": "Quân Pháp ở đồn Mang Cá",
+   "ben": "dich",
+   "tuong": true,
+   "co": "DE COURCY",
+   "linh": 10,
+   "gian_cach": 0.2,
+   "duong": [
+    [
+     1425,
+     508
+    ],
+    [
+     1395,
+     528
+    ]
+   ],
+   "t0": 0.3,
+   "t1": 0.6,
+   "an_sau": 21.6
+  },
+  {
+   "ten": "Quân Pháp ở Tòa Khâm sứ",
+   "ben": "dich",
+   "linh": 8,
+   "gian_cach": 0.25,
+   "duong": [
+    [
+     1586,
+     916
+    ],
+    [
+     1556,
+     900
+    ]
+   ],
+   "t0": 0.3,
+   "t1": 0.6
+  },
+  {
+   "ten": "Quân phái chủ chiến trong kinh thành",
+   "ben": "ta",
+   "tuong": true,
+   "co": "TÔN THẤT THUYẾT",
+   "linh": 12,
+   "gian_cach": 0.12,
+   "duong": [
+    [
+     1092,
+     730
+    ],
+    [
+     1132,
+     716
+    ]
+   ],
+   "t0": 7,
+   "t1": 8,
+   "an_sau": 14.7
+  },
+  {
+   "ten": "Đánh đồn Mang Cá",
+   "ben": "ta",
+   "tuong": true,
+   "co": "TÔN THẤT THUYẾT",
+   "linh": 14,
+   "ngua": 2,
+   "gian_cach": 0.05,
+   "duong": 0,
+   "t0": 14.8,
+   "t1": 17.6,
+   "an_sau": 22
+  },
+  {
+   "ten": "Đánh Tòa Khâm sứ",
+   "ben": "ta",
+   "linh": 10,
+   "gian_cach": 0.07,
+   "duong": 1,
+   "t0": 15.2,
+   "t1": 17.9,
+   "an_sau": 22
+  },
+  {
+   "ten": "Quân Pháp phản công",
+   "ben": "dich",
+   "tuong": true,
+   "co": "PHÁP",
+   "linh": 16,
+   "gian_cach": 0.04,
+   "duong": 2,
+   "t0": 21.6,
+   "t1": 24.9
+  },
+  {
+   "ten": "Đưa vua Hàm Nghi ra Tân Sở",
+   "ben": "ta",
+   "tuong": true,
+   "co": "HÀM NGHI",
+   "linh": 8,
+   "ngua": 4,
+   "gian_cach": 0.025,
+   "duong": 3,
+   "t0": 27.4,
+   "t1": 32.9
+  }
+ ],
+ "mui_ten": [
+  {
+   "duong": 0,
+   "ben": "ta",
+   "t0": 14.8,
+   "t1": 17.6,
+   "day": 12,
+   "an_sau": 22
+  },
+  {
+   "duong": 1,
+   "ben": "ta",
+   "t0": 15.2,
+   "t1": 17.9,
+   "day": 11,
+   "an_sau": 22
+  },
+  {
+   "duong": 2,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 21.6,
+   "t1": 24.9
+  },
+  {
+   "duong": 3,
+   "ben": "ta",
+   "t0": 27.4,
+   "t1": 32.9,
+   "day": 12
+  }
+ ],
+ "lua": [
+  {
+   "xy": [
+    1389,
+    534
+   ],
+   "ban_kinh": 32,
+   "t0": 16,
+   "t1": 24,
+   "ngon": 5
+  },
+  {
+   "xy": [
+    1552,
+    896
+   ],
+   "ban_kinh": 28,
+   "t0": 16.6,
+   "t1": 23,
+   "ngon": 5
+  },
+  {
+   "xy": [
+    1152,
+    726
+   ],
+   "ban_kinh": 40,
+   "t0": 25.1,
+   "t1": 33.6,
+   "ngon": 7
+  }
+ ],
+ "co_cam": [
+  {
+   "xy": [
+    1146,
+    710
+   ],
+   "ben": "dich",
+   "t0": 25.2
+  }
+ ],
+ "nhan": [
+  {
+   "xy": [
+    1395,
+    528
+   ],
+   "chu": "Quân Pháp đóng ở đồn Mang Cá trong kinh thành",
+   "ben": "dich",
+   "t0": 0.5,
+   "t1": 3.3
+  },
+  {
+   "xy": [
+    1556,
+    900
+   ],
+   "chu": "Và Tòa Khâm sứ bên kia sông Hương",
+   "ben": "dich",
+   "t0": 3.4,
+   "t1": 6
+  },
+  {
+   "xy": [
+    1556,
+    900
+   ],
+   "chu": "Tướng Pháp De Courcy kéo quân vào Huế, đòi triều đình theo ý Pháp",
+   "ben": "dich",
+   "t0": 6.6,
+   "t1": 10.8
+  },
+  {
+   "xy": [
+    1142,
+    720
+   ],
+   "chu": "Cuộc đối đầu không thể tránh khỏi",
+   "ben": "ta",
+   "t0": 10.9,
+   "t1": 14.2
+  },
+  {
+   "xy": [
+    1202,
+    625
+   ],
+   "chu": "Nửa đêm: nổ súng tấn công đồn Mang Cá và Tòa Khâm sứ",
+   "ben": "ta",
+   "t0": 14.8,
+   "t1": 19.1
+  },
+  {
+   "xy": [
+    1395,
+    528
+   ],
+   "chu": "Quân Pháp lúc đầu rối loạn",
+   "ben": "dich",
+   "t0": 19.2,
+   "t1": 21.5
+  },
+  {
+   "xy": [
+    1234,
+    669
+   ],
+   "chu": "Đến sáng, Pháp củng cố lực lượng và phản công",
+   "ben": "dich",
+   "t0": 21.6,
+   "t1": 24.9
+  },
+  {
+   "xy": [
+    1142,
+    720
+   ],
+   "chu": "Kinh thành bị chiếm, bị cướp phá",
+   "ben": "dich",
+   "t0": 25,
+   "t1": 27.2
+  },
+  {
+   "xy": [
+    493,
+    433
+   ],
+   "chu": "Tôn Thất Thuyết đưa vua Hàm Nghi ra căn cứ Tân Sở (Quảng Trị)",
+   "ben": "ta",
+   "t0": 27.4,
+   "t1": 33.2
+  }
+ ]
+}

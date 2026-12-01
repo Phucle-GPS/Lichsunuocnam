@@ -73,7 +73,7 @@ function tuLieu(cid, slot, dur, opt = {}) {
     #${p}-tua{position:absolute;left:104px;top:196px;max-width:1500px;font:700 104px/1.05 'Oswald VN';color:#f4ead3;text-shadow:0 6px 30px rgba(0,0,0,.8)}
     #${p}-gach{position:absolute;left:110px;top:${opt.tua && opt.tua.length > 26 ? 440 : 330}px;height:6px;width:0;background:linear-gradient(90deg,#c8352b,#c9a45c)}
     #${p}-trich{position:absolute;left:180px;right:180px;top:300px;font:italic 600 54px/1.45 'Be Vietnam Pro';color:#f4ead3;text-shadow:0 4px 20px #000}
-    #${p}-tacgia{position:absolute;right:200px;top:640px;font:700 30px 'Oswald VN';color:#c9a45c;letter-spacing:.08em}
+    #${p}-tacgia{position:absolute;right:200px;top:640px;font:700 30px 'Oswald VN';color:#e9c98f;letter-spacing:.08em;background:rgba(10,8,6,.72);padding:6px 16px;border-radius:4px}
   </style>
   <div id="root" data-composition-id="${cid}" data-width="1920" data-height="1080">
     <div id="${p}-khung"><img id="${p}-anh" src="assets/anh/${esc(a.file)}" alt=""></div>

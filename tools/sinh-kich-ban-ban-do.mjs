@@ -1326,3 +1326,37 @@ if (!only || only === 'cau-giay-1883') { const id = 'cau-giay-1883', H = moTran(
       { xy: at(R(1), .6), chu: 'Quân Pháp hoảng loạn tháo chạy về thành Hà Nội', ben: 'dich', t0: 22.6, t1: 25.6 },
       { xy: CG, chu: 'Một lần nữa thất bại thảm hại tại Cầu Giấy', ben: 'ta', t0: 25.7, t1: 29 }] };
   ghi(id, kb); }
+
+/* ==================== KINH THÀNH HUẾ 1885 (Tôn Thất Thuyết – mở đầu Cần Vương) ==================== */
+if (!only || only === 'kinh-thanh-hue-1885') { const id = 'kinh-thanh-hue-1885', H = moTran(id), { R, at, DD, ganDat } = H;
+  const KT = DD['Kinh thành Huế'], MC = DD['Đồn Mang Cá (quân Pháp)'], KS = DD['Tòa Khâm sứ (quân Pháp)'];
+  const kb = { ...CHUNG, chu_co_ta: 'CẦN VƯƠNG',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 Pháp đóng ở đồn Mang Cá và Tòa Khâm sứ bên kia sông Hương · 6,5 De Courcy kéo quân vào Huế, đòi triều đình theo ý Pháp
+    // 14,7 nửa đêm nổ súng đánh Mang Cá và Tòa Khâm sứ · 19,2 Pháp lúc đầu rối loạn, đến sáng phản công · 25 kinh thành bị chiếm, cướp phá · 27,2 đưa vua Hàm Nghi ra Tân Sở
+    may_quay: [[0, 1330, 720, 520, 62, 0], [6.1, 1320, 720, 480, 60, -4], [14.3, 1300, 700, 420, 58, -6], [19.2, 1320, 700, 400, 57, -6], [25, 1200, 700, 420, 58, -4],
+      [27.2, 1050, 620, 520, 60, -4], [33.6, 800, 450, 640, 64, -2]],
+    may_quay_sau: [[0, KT[0] - 400, KT[1] - 150, 700, 64, 0], [7.3, KT[0] - 380, KT[1] - 170, 660, 62, -4]],
+    doan_quan: [
+      { ten: 'Quân Pháp ở đồn Mang Cá', ben: 'dich', tuong: true, co: 'DE COURCY', linh: 10, gian_cach: .2, duong: [ganDat([MC[0] + 30, MC[1] - 20]), ganDat(MC)], t0: .3, t1: .6, an_sau: 21.6 },
+      { ten: 'Quân Pháp ở Tòa Khâm sứ', ben: 'dich', linh: 8, gian_cach: .25, duong: [ganDat([KS[0] + 30, KS[1] + 16]), ganDat(KS)], t0: .3, t1: .6 },
+      { ten: 'Quân phái chủ chiến trong kinh thành', ben: 'ta', tuong: true, co: 'TÔN THẤT THUYẾT', linh: 12, gian_cach: .12, duong: [ganDat([KT[0] - 50, KT[1] + 10]), ganDat([KT[0] - 10, KT[1] - 4])], t0: 7, t1: 8, an_sau: 14.7 },
+      { ten: 'Đánh đồn Mang Cá', ben: 'ta', tuong: true, co: 'TÔN THẤT THUYẾT', linh: 14, ngua: 2, gian_cach: .05, duong: 0, t0: 14.8, t1: 17.6, an_sau: 22 },
+      { ten: 'Đánh Tòa Khâm sứ', ben: 'ta', linh: 10, gian_cach: .07, duong: 1, t0: 15.2, t1: 17.9, an_sau: 22 },
+      { ten: 'Quân Pháp phản công', ben: 'dich', tuong: true, co: 'PHÁP', linh: 16, gian_cach: .04, duong: 2, t0: 21.6, t1: 24.9 },
+      { ten: 'Đưa vua Hàm Nghi ra Tân Sở', ben: 'ta', tuong: true, co: 'HÀM NGHI', linh: 8, ngua: 4, gian_cach: .025, duong: 3, t0: 27.4, t1: 32.9 }],
+    mui_ten: [{ duong: 0, ben: 'ta', t0: 14.8, t1: 17.6, day: 12, an_sau: 22 }, { duong: 1, ben: 'ta', t0: 15.2, t1: 17.9, day: 11, an_sau: 22 }, { duong: 2, ben: 'dich', net: 'dut', t0: 21.6, t1: 24.9 },
+      { duong: 3, ben: 'ta', t0: 27.4, t1: 32.9, day: 12 }],
+    lua: [{ xy: ganDat([MC[0] - 6, MC[1] + 6]), ban_kinh: 32, t0: 16, t1: 24, ngon: 5 }, { xy: ganDat([KS[0] - 4, KS[1] - 4]), ban_kinh: 28, t0: 16.6, t1: 23, ngon: 5 },
+      { xy: ganDat([KT[0] + 10, KT[1] + 6]), ban_kinh: 40, t0: 25.1, t1: 33.6, ngon: 7 }],
+    co_cam: [{ xy: ganDat([KT[0] + 4, KT[1] - 10]), ben: 'dich', t0: 25.2 }],
+    nhan: [
+      { xy: MC, chu: 'Quân Pháp đóng ở đồn Mang Cá trong kinh thành', ben: 'dich', t0: .5, t1: 3.3 },
+      { xy: KS, chu: 'Và Tòa Khâm sứ bên kia sông Hương', ben: 'dich', t0: 3.4, t1: 6 },
+      { xy: KS, chu: 'Tướng Pháp De Courcy kéo quân vào Huế, đòi triều đình theo ý Pháp', ben: 'dich', t0: 6.6, t1: 10.8 },
+      { xy: KT, chu: 'Cuộc đối đầu không thể tránh khỏi', ben: 'ta', t0: 10.9, t1: 14.2 },
+      { xy: at(R(0), .5), chu: 'Nửa đêm: nổ súng tấn công đồn Mang Cá và Tòa Khâm sứ', ben: 'ta', t0: 14.8, t1: 19.1 },
+      { xy: MC, chu: 'Quân Pháp lúc đầu rối loạn', ben: 'dich', t0: 19.2, t1: 21.5 },
+      { xy: at(R(2), .5), chu: 'Đến sáng, Pháp củng cố lực lượng và phản công', ben: 'dich', t0: 21.6, t1: 24.9 },
+      { xy: KT, chu: 'Kinh thành bị chiếm, bị cướp phá', ben: 'dich', t0: 25, t1: 27.2 },
+      { xy: at(R(3), .55), chu: 'Tôn Thất Thuyết đưa vua Hàm Nghi ra căn cứ Tân Sở (Quảng Trị)', ben: 'ta', t0: 27.4, t1: 33.2 }] };
+  ghi(id, kb); }

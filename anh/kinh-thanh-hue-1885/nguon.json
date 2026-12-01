@@ -1,0 +1,45 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Sơ đồ kinh thành Huế năm 1885 (báo L'Illustration)",
+  "credit": "Ảnh: Báo L'Illustration (1885) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Báo L'Illustration (1885)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:10004HuePlanCitadelle1885.jpg",
+  "tep": "File:10004HuePlanCitadelle1885.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Phụ chính đại thần Tôn Thất Thuyết (1839 – 1913)",
+  "credit": "Ảnh: Khuyết danh (sách Ngô Tất Tố) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (sách Ngô Tất Tố)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Portrait_of_Regent_T%C3%B4n_Th%E1%BA%A5t_Thuy%E1%BA%BFt.jpg",
+  "tep": "File:Portrait of Regent Tôn Thất Thuyết.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Vua Hàm Nghi – nhân danh vua, Chiếu Cần Vương được ban ngày 13/7/1885",
+  "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Emperor_Ham_Nghi.jpg",
+  "tep": "File:Emperor Ham Nghi.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Ngọ Môn, Hoàng thành Huế ngày nay",
+  "credit": "Ảnh: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "artist": "Vyacheslav Argenberg",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Vietnam,_Hue,_Imperial_City_of_Hue,_Meridian_Gate.jpg",
+  "tep": "File:Vietnam, Hue, Imperial City of Hue, Meridian Gate.jpg"
+ }
+]
