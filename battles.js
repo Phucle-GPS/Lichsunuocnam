@@ -1319,7 +1319,13 @@
         PTS(['Mở đầu phong trào Cần Vương rộng khắp', 'Vua Hàm Nghi trở thành biểu tượng kháng chiến', 'Hàng loạt cuộc khởi nghĩa nổ ra sau đó'], 'Phong trào Cần Vương với các cuộc khởi nghĩa Ba Đình, Bãi Sậy, Hương Khê kéo dài hơn mười năm.'),
         END('Kinh thành Huế 1885 · Tôn Thất Thuyết')] },
 
-    /* 37 */ { id: 'ba-dinh-1887', year: '1887', name: 'Ba Đình 1886 – 1887', who: 'Đinh Công Tráng', vs: 'Pháp', seed: 77, series: 'SỬ VIỆT · CẦN VƯƠNG',
+    /* 37 */ { id: 'ba-dinh-1887', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/ba-dinh-1887/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Nghĩa quân Ba Đình bị bắt (ảnh thời Pháp)", "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Chân dung Đinh Công Tráng (tranh vẽ)", "credit": "Ảnh: Khánh Hữu · CC BY-SA 4.0 · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Vị trí huyện Nga Sơn (Thanh Hóa) – nơi có căn cứ Ba Đình", "credit": "Ảnh: Bùi Lê Việt Cường · CC BY-SA 4.0 · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Quảng trường Ba Đình ở Hà Nội – mang tên căn cứ Ba Đình", "credit": "Ảnh: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"}
+      ],
+      year: '1887', name: 'Ba Đình 1886 – 1887', who: 'Đinh Công Tráng', vs: 'Pháp', seed: 77, series: 'SỬ VIỆT · CẦN VƯƠNG',
       sources: ['Lịch sử Việt Nam – NXB Khoa học xã hội', 'Việt Nam sử lược'], hook: 'BA LÀNG THÀNH PHÁO ĐÀI', hookQ: 'VÌ SAO BA LÀNG NHỎ CẦM CỰ ĐƯỢC HÀNG THÁNG TRỜI?',
       scenes: [
         T('BA ĐÌNH', 'KHỞI NGHĨA BA ĐÌNH 1886 – 1887', 'CĂN CỨ GIỮA ĐỒNG CHIÊM TRŨNG', 'CẦN VƯƠNG', { say: 'Hưởng ứng Chiếu Cần Vương, cuối năm 1886 nghĩa quân Ba Đình ở Thanh Hóa đã biến ba làng nhỏ thành một pháo đài kiên cố.' }),

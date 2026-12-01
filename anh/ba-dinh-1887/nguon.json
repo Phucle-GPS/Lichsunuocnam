@@ -1,0 +1,45 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Nghĩa quân Ba Đình bị bắt (ảnh thời Pháp)",
+  "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (ảnh thời Pháp)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Ngh%C4%A9a_qu%C3%A2n_Ba_%C4%90%C3%ACnh_b%E1%BB%8B_b%E1%BA%AFt.jpg",
+  "tep": "File:Nghĩa quân Ba Đình bị bắt.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Chân dung Đinh Công Tráng (tranh vẽ)",
+  "credit": "Ảnh: Khánh Hữu · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Khánh Hữu",
+  "nguon": "https://commons.wikimedia.org/wiki/File:%C4%90inh_C%C3%B4ng_Tr%C3%A1ng.jpg",
+  "tep": "File:Đinh Công Tráng.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Vị trí huyện Nga Sơn (Thanh Hóa) – nơi có căn cứ Ba Đình",
+  "credit": "Ảnh: Bùi Lê Việt Cường · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Bùi Lê Việt Cường",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Nga_S%C6%A1n_district_in_Thanh_H%C3%B3a_province.png",
+  "tep": "File:Nga Sơn district in Thanh Hóa province.png",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Quảng trường Ba Đình ở Hà Nội – mang tên căn cứ Ba Đình",
+  "credit": "Ảnh: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "artist": "Vyacheslav Argenberg",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg",
+  "tep": "File:Hanoi, Vietnam, Ba Dinh Square.jpg"
+ }
+]

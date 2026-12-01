@@ -1398,3 +1398,43 @@ if (!only || only === 'bai-say-1885') { const id = 'bai-say-1885', H = moTran(id
       { xy: at(R(0), .3), chu: 'Uy hiếp đường giao thông của Pháp suốt nhiều năm', ben: 'ta', t0: 29, t1: 32.1 },
       { xy: [CC[0] + 160, CC[1] + 130], chu: 'Năm 1889: Pháp tập trung lực lượng lớn đàn áp', ben: 'dich', t0: 32.3, t1: 35.6 }] };
   ghi(id, kb); }
+
+/* ==================== BA ĐÌNH 1886 – 1887 (Đinh Công Tráng – ba làng thành pháo đài) ==================== */
+if (!only || only === 'ba-dinh-1887') { const id = 'ba-dinh-1887', H = moTran(id), { R, at, DD, ganDat } = H;
+  const MT = DD['Mậu Thịnh'], TT = DD['Thượng Thọ'], MK = DD['Mỹ Khê'], TH = DD['Tỉnh thành Thanh Hóa'], MC = DD['Mã Cao'];
+  const BD = [Math.round((MT[0] + TT[0] + MK[0]) / 3), Math.round((MT[1] + TT[1] + MK[1]) / 3)];
+  const lang = [MT, TT, MK].map(p => ganDat(p, 30));
+  const vong = [[-90, -60], [90, -50], [100, 60], [-80, 80]].map(([dx, dy]) => ganDat([BD[0] + dx, BD[1] + dy], 60));   // lũy, hào quanh làng
+  const kb = { ...CHUNG, chu_co_ta: 'CẦN VƯƠNG',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 ba làng Mậu Thịnh, Thượng Thọ, Mỹ Khê giữa đồng chiêm trũng · 9,1 đắp lũy, trồng tre, đào hào – công sự liên hoàn
+    // 16,1 Pháp nhiều lần tấn công đều bị đẩy lùi · 19,5 ẩn sau lũy tre bắn tỉa · 22,9 tháng 12/1886 Pháp vây chặt, đại bác bắn phá · 29,1 tháng 1/1887 mở đường máu rút lên Mã Cao
+    may_quay: [[0, 1650, 620, 560, 62, 0], [8.7, 1720, 600, 420, 58, -4], [15.7, 1740, 540, 520, 60, -4], [19.5, 1730, 590, 400, 57, -6], [22.9, 1500, 720, 760, 66, -2],
+      [29, 1500, 520, 700, 64, -4], [35.47, 1150, 420, 780, 66, 0]],
+    may_quay_sau: [[0, BD[0] - 430, BD[1] - 150, 720, 64, 0], [6.7, BD[0] - 410, BD[1] - 170, 680, 62, -4]],
+    doan_quan: [
+      { ten: 'Đinh Công Tráng ở Mậu Thịnh', ben: 'ta', tuong: true, co: 'CÔNG TRÁNG', linh: 6, gian_cach: .25, duong: [ganDat([lang[0][0] - 14, lang[0][1] + 6], 30), lang[0]], t0: .3, t1: .6, an_sau: 29.2 },
+      { ten: 'Nghĩa quân Thượng Thọ', ben: 'ta', linh: 6, gian_cach: .25, duong: [ganDat([lang[1][0] + 14, lang[1][1]], 30), lang[1]], t0: .3, t1: .6, an_sau: 29.2 },
+      { ten: 'Nghĩa quân Mỹ Khê', ben: 'ta', linh: 6, gian_cach: .25, duong: [ganDat([lang[2][0] - 10, lang[2][1] + 12], 30), lang[2]], t0: .3, t1: .6, an_sau: 29.2 },
+      { ten: 'Pháp tấn công từ phía bắc', ben: 'dich', linh: 10, gian_cach: .05, duong: 1, t0: 16.2, t1: 18.4, an_sau: 19.6 },
+      { ten: 'Pháp tấn công từ phía đông', ben: 'dich', linh: 10, gian_cach: .05, duong: 2, t0: 16.4, t1: 18.6, an_sau: 19.6 },
+      { ten: 'Brissaud từ tỉnh thành', ben: 'dich', tuong: true, co: 'BRISSAUD', linh: 16, ngua: 3, gian_cach: .02, duong: 0, t0: 23, t1: 26.4 },
+      { ten: 'Pháp vây phía bắc', ben: 'dich', linh: 12, gian_cach: .04, duong: 1, t0: 23.2, t1: 25.6 },
+      { ten: 'Pháp vây phía đông', ben: 'dich', linh: 12, gian_cach: .04, duong: 2, t0: 23.4, t1: 25.8 },
+      { ten: 'Mở đường máu rút lên Mã Cao', ben: 'ta', tuong: true, co: 'CÔNG TRÁNG', linh: 10, ngua: 2, gian_cach: .02, duong: 3, t0: 29.2, t1: 34.6 }],
+    mui_ten: [{ duong: 1, ben: 'dich', net: 'dut', t0: 16.2, t1: 18.4, an_sau: 22.9 }, { duong: 2, ben: 'dich', net: 'dut', t0: 16.4, t1: 18.6, an_sau: 22.9 },
+      ...[[lang[0], at(R(1), .85)], [lang[1], at(R(2), .8)], [lang[2], [BD[0] - 20, BD[1] + 120]]].map(([a, b], i) => ({ duong: [a, b], ben: 'ta', t0: 18 + i * .4, t1: 19.4 + i * .4, day: 9, an_sau: 23 })),
+      { duong: 0, ben: 'dich', net: 'dut', t0: 23, t1: 26.4 }, { duong: 3, ben: 'ta', t0: 29.2, t1: 34.6, day: 12 }],
+    phuc_binh: vong.map((p, i) => ({ xy: p, ben: 'ta', t0: 10 + i * .5, huong_toi: [BD[0] + (p[0] - BD[0]) * 3, BD[1] + (p[1] - BD[1]) * 3] })),
+    lua: lang.map((p, i) => ({ xy: p, ban_kinh: 26, t0: 25.2 + i * .6, t1: 35, ngon: 5 })),
+    co_cam: [...lang.map((p, i) => ({ xy: ganDat([p[0] + 10, p[1] - 10], 30), ben: 'ta', t0: 9.3 + i * .4 })), { xy: ganDat([BD[0] + 6, BD[1] - 4], 40), ben: 'dich', t0: 30.4 }],
+    nhan: [
+      { xy: MT, chu: 'Ba làng Mậu Thịnh, Thượng Thọ, Mỹ Khê', ben: 'ta', t0: .5, t1: 4 },
+      { xy: [BD[0] + 30, BD[1] + 100], chu: 'Giữa đồng chiêm trũng – mùa nước như một hòn đảo', ben: 'ta', t0: 4.1, t1: 8.6 },
+      { xy: TT, chu: 'Đắp lũy, trồng tre dày, đào hào sâu', ben: 'ta', t0: 9.1, t1: 12 },
+      { xy: MK, chu: 'Ba làng thành công sự liên hoàn', ben: 'ta', t0: 12.1, t1: 15.5 },
+      { xy: [BD[0] + 170, BD[1] - 30], chu: 'Quân Pháp nhiều lần tấn công đều bị đẩy lùi', ben: 'ta', t0: 16.1, t1: 19.4 },
+      { xy: TT, chu: 'Nghĩa quân ẩn sau lũy tre, bắn tỉa chính xác', ben: 'ta', t0: 19.5, t1: 22.8 },
+      { xy: at(R(0), .5), chu: 'Tháng 12/1886: Pháp huy động lực lượng lớn', ben: 'dich', t0: 23, t1: 25.8 },
+      { xy: BD, chu: 'Vây chặt, dùng đại bác bắn phá', ben: 'dich', t0: 25.9, t1: 29 },
+      { xy: at(R(3), .45), chu: 'Tháng 1/1887: mở đường máu rút lên Mã Cao, tiếp tục kháng chiến', ben: 'ta', t0: 29.2, t1: 35 }] };
+  ghi(id, kb); }

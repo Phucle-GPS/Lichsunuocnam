@@ -1,0 +1,497 @@
+{
+ "ghi_chu": "Kịch bản bản đồ chiến dịch 3D (hyperframes/_chung/bando3d.js) – sinh bằng máy, bám từng câu lời dẫn. Thời gian = giây theo đồng hồ cảnh bản đồ (bắt đầu ở đoạn giọng 3). Tọa độ = điểm ảnh trên nen-2k.jpg (2560×1440).",
+ "phong_dai_do_cao": 2.6,
+ "ti_le_nguoi": 4.4,
+ "nghieng_toi_thieu": 46,
+ "chu_co_ta": "CẦN VƯƠNG",
+ "may_quay": [
+  [
+   0,
+   1650,
+   620,
+   560,
+   62,
+   0
+  ],
+  [
+   8.7,
+   1720,
+   600,
+   420,
+   58,
+   -4
+  ],
+  [
+   15.7,
+   1740,
+   540,
+   520,
+   60,
+   -4
+  ],
+  [
+   19.5,
+   1730,
+   590,
+   400,
+   57,
+   -6
+  ],
+  [
+   22.9,
+   1500,
+   720,
+   760,
+   66,
+   -2
+  ],
+  [
+   29,
+   1500,
+   520,
+   700,
+   64,
+   -4
+  ],
+  [
+   35.47,
+   1150,
+   420,
+   780,
+   66,
+   0
+  ]
+ ],
+ "may_quay_sau": [
+  [
+   0,
+   1304,
+   446,
+   720,
+   64,
+   0
+  ],
+  [
+   6.7,
+   1324,
+   426,
+   680,
+   62,
+   -4
+  ]
+ ],
+ "doan_quan": [
+  {
+   "ten": "Đinh Công Tráng ở Mậu Thịnh",
+   "ben": "ta",
+   "tuong": true,
+   "co": "CÔNG TRÁNG",
+   "linh": 6,
+   "gian_cach": 0.25,
+   "duong": [
+    [
+     1696,
+     570
+    ],
+    [
+     1710,
+     564
+    ]
+   ],
+   "t0": 0.3,
+   "t1": 0.6,
+   "an_sau": 29.2
+  },
+  {
+   "ten": "Nghĩa quân Thượng Thọ",
+   "ben": "ta",
+   "linh": 6,
+   "gian_cach": 0.25,
+   "duong": [
+    [
+     1781,
+     597
+    ],
+    [
+     1770,
+     598
+    ]
+   ],
+   "t0": 0.3,
+   "t1": 0.6,
+   "an_sau": 29.2
+  },
+  {
+   "ten": "Nghĩa quân Mỹ Khê",
+   "ben": "ta",
+   "linh": 6,
+   "gian_cach": 0.25,
+   "duong": [
+    [
+     1712,
+     639
+    ],
+    [
+     1722,
+     627
+    ]
+   ],
+   "t0": 0.3,
+   "t1": 0.6,
+   "an_sau": 29.2
+  },
+  {
+   "ten": "Pháp tấn công từ phía bắc",
+   "ben": "dich",
+   "linh": 10,
+   "gian_cach": 0.05,
+   "duong": 1,
+   "t0": 16.2,
+   "t1": 18.4,
+   "an_sau": 19.6
+  },
+  {
+   "ten": "Pháp tấn công từ phía đông",
+   "ben": "dich",
+   "linh": 10,
+   "gian_cach": 0.05,
+   "duong": 2,
+   "t0": 16.4,
+   "t1": 18.6,
+   "an_sau": 19.6
+  },
+  {
+   "ten": "Brissaud từ tỉnh thành",
+   "ben": "dich",
+   "tuong": true,
+   "co": "BRISSAUD",
+   "linh": 16,
+   "ngua": 3,
+   "gian_cach": 0.02,
+   "duong": 0,
+   "t0": 23,
+   "t1": 26.4
+  },
+  {
+   "ten": "Pháp vây phía bắc",
+   "ben": "dich",
+   "linh": 12,
+   "gian_cach": 0.04,
+   "duong": 1,
+   "t0": 23.2,
+   "t1": 25.6
+  },
+  {
+   "ten": "Pháp vây phía đông",
+   "ben": "dich",
+   "linh": 12,
+   "gian_cach": 0.04,
+   "duong": 2,
+   "t0": 23.4,
+   "t1": 25.8
+  },
+  {
+   "ten": "Mở đường máu rút lên Mã Cao",
+   "ben": "ta",
+   "tuong": true,
+   "co": "CÔNG TRÁNG",
+   "linh": 10,
+   "ngua": 2,
+   "gian_cach": 0.02,
+   "duong": 3,
+   "t0": 29.2,
+   "t1": 34.6
+  }
+ ],
+ "mui_ten": [
+  {
+   "duong": 1,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 16.2,
+   "t1": 18.4,
+   "an_sau": 22.9
+  },
+  {
+   "duong": 2,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 16.4,
+   "t1": 18.6,
+   "an_sau": 22.9
+  },
+  {
+   "duong": [
+    [
+     1710,
+     564
+    ],
+    [
+     1716,
+     418
+    ]
+   ],
+   "ben": "ta",
+   "t0": 18,
+   "t1": 19.4,
+   "day": 9,
+   "an_sau": 23
+  },
+  {
+   "duong": [
+    [
+     1770,
+     598
+    ],
+    [
+     1912,
+     584
+    ]
+   ],
+   "ben": "ta",
+   "t0": 18.4,
+   "t1": 19.799999999999997,
+   "day": 9,
+   "an_sau": 23
+  },
+  {
+   "duong": [
+    [
+     1722,
+     627
+    ],
+    [
+     1714,
+     716
+    ]
+   ],
+   "ben": "ta",
+   "t0": 18.8,
+   "t1": 20.2,
+   "day": 9,
+   "an_sau": 23
+  },
+  {
+   "duong": 0,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 23,
+   "t1": 26.4
+  },
+  {
+   "duong": 3,
+   "ben": "ta",
+   "t0": 29.2,
+   "t1": 34.6,
+   "day": 12
+  }
+ ],
+ "phuc_binh": [
+  {
+   "xy": [
+    1642,
+    538
+   ],
+   "ben": "ta",
+   "t0": 10,
+   "huong_toi": [
+    1458,
+    422
+   ]
+  },
+  {
+   "xy": [
+    1835,
+    529
+   ],
+   "ben": "ta",
+   "t0": 10.5,
+   "huong_toi": [
+    2037,
+    395
+   ]
+  },
+  {
+   "xy": [
+    1834,
+    656
+   ],
+   "ben": "ta",
+   "t0": 11,
+   "huong_toi": [
+    2034,
+    776
+   ]
+  },
+  {
+   "xy": [
+    1654,
+    676
+   ],
+   "ben": "ta",
+   "t0": 11.5,
+   "huong_toi": [
+    1494,
+    836
+   ]
+  }
+ ],
+ "lua": [
+  {
+   "xy": [
+    1710,
+    564
+   ],
+   "ban_kinh": 26,
+   "t0": 25.2,
+   "t1": 35,
+   "ngon": 5
+  },
+  {
+   "xy": [
+    1770,
+    598
+   ],
+   "ban_kinh": 26,
+   "t0": 25.8,
+   "t1": 35,
+   "ngon": 5
+  },
+  {
+   "xy": [
+    1722,
+    627
+   ],
+   "ban_kinh": 26,
+   "t0": 26.4,
+   "t1": 35,
+   "ngon": 5
+  }
+ ],
+ "co_cam": [
+  {
+   "xy": [
+    1720,
+    554
+   ],
+   "ben": "ta",
+   "t0": 9.3
+  },
+  {
+   "xy": [
+    1780,
+    588
+   ],
+   "ben": "ta",
+   "t0": 9.700000000000001
+  },
+  {
+   "xy": [
+    1732,
+    618
+   ],
+   "ben": "ta",
+   "t0": 10.100000000000001
+  },
+  {
+   "xy": [
+    1754,
+    592
+   ],
+   "ben": "dich",
+   "t0": 30.4
+  }
+ ],
+ "nhan": [
+  {
+   "xy": [
+    1710,
+    564
+   ],
+   "chu": "Ba làng Mậu Thịnh, Thượng Thọ, Mỹ Khê",
+   "ben": "ta",
+   "t0": 0.5,
+   "t1": 4
+  },
+  {
+   "xy": [
+    1764,
+    696
+   ],
+   "chu": "Giữa đồng chiêm trũng – mùa nước như một hòn đảo",
+   "ben": "ta",
+   "t0": 4.1,
+   "t1": 8.6
+  },
+  {
+   "xy": [
+    1770,
+    598
+   ],
+   "chu": "Đắp lũy, trồng tre dày, đào hào sâu",
+   "ben": "ta",
+   "t0": 9.1,
+   "t1": 12
+  },
+  {
+   "xy": [
+    1722,
+    627
+   ],
+   "chu": "Ba làng thành công sự liên hoàn",
+   "ben": "ta",
+   "t0": 12.1,
+   "t1": 15.5
+  },
+  {
+   "xy": [
+    1904,
+    566
+   ],
+   "chu": "Quân Pháp nhiều lần tấn công đều bị đẩy lùi",
+   "ben": "ta",
+   "t0": 16.1,
+   "t1": 19.4
+  },
+  {
+   "xy": [
+    1770,
+    598
+   ],
+   "chu": "Nghĩa quân ẩn sau lũy tre, bắn tỉa chính xác",
+   "ben": "ta",
+   "t0": 19.5,
+   "t1": 22.8
+  },
+  {
+   "xy": [
+    1284,
+    1020
+   ],
+   "chu": "Tháng 12/1886: Pháp huy động lực lượng lớn",
+   "ben": "dich",
+   "t0": 23,
+   "t1": 25.8
+  },
+  {
+   "xy": [
+    1734,
+    596
+   ],
+   "chu": "Vây chặt, dùng đại bác bắn phá",
+   "ben": "dich",
+   "t0": 25.9,
+   "t1": 29
+  },
+  {
+   "xy": [
+    1266,
+    346
+   ],
+   "chu": "Tháng 1/1887: mở đường máu rút lên Mã Cao, tiếp tục kháng chiến",
+   "ben": "ta",
+   "t0": 29.2,
+   "t1": 35
+  }
+ ]
+}
