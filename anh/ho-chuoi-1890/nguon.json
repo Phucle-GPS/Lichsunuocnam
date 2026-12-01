@@ -1,0 +1,44 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Một nhóm nghĩa quân Yên Thế của Đề Thám (ảnh thời Pháp)",
+  "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (ảnh thời Pháp)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Tonkin_-_Yen-Th%C3%A9_-_Groupe_de_pirates_des_bandes_du_D%C3%A9-Tham.jpg",
+  "tep": "File:Tonkin - Yen-Thé - Groupe de pirates des bandes du Dé-Tham.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "02-moc.jpg",
+  "slot": "moc",
+  "caption": "Ngôi chùa ở Yên Thế, nơi nghĩa quân Đề Thám họp thề hằng tháng (ảnh Dieulefils)",
+  "credit": "Ảnh: Pierre Dieulefils · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Pierre Dieulefils",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Yen-Th%C3%A9_-_Pagode_des_Serments.jpg",
+  "tep": "File:Yen-Thé - Pagode des Serments.jpg"
+ },
+ {
+  "file": "03-ket.jpg",
+  "slot": "ket",
+  "caption": "Lễ hội Yên Thế ở Phồn Xương ngày nay",
+  "credit": "Ảnh: Usercoca98f1 · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Usercoca98f1",
+  "nguon": "https://commons.wikimedia.org/wiki/File:L%E1%BB%85_h%E1%BB%99i_Y%C3%AAn_Th%E1%BA%BF.jpg",
+  "tep": "File:Lễ hội Yên Thế.jpg"
+ },
+ {
+  "file": "04-hero.jpg",
+  "slot": "hero",
+  "caption": "Hoàng Hoa Thám – Đề Thám (1858 – 1913)",
+  "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (ảnh thời Pháp)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Portrait_of_%C4%90%E1%BB%81_Th%C3%A1m.png",
+  "tep": "File:Portrait of Đề Thám.png",
+  "fit": "contain"
+ }
+]

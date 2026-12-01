@@ -1,0 +1,140 @@
+{
+ "id": "ho-chuoi-1890",
+ "che_do": "co",
+ "ten": "Hố Chuối 1890",
+ "ghi_chu": "Bản đồ CỔ: không dùng dữ liệu bản đồ hiện đại (OSM). Sông Thương khai báo tay, hút về đáy thung lũng; độ rộng PHÓNG ĐẠI. Đồn Hố Chuối (rừng Yên Thế), Nhã Nam, Bố Hạ, Phủ Lạng Thương theo sử liệu, vị trí ước lượng. Các đồn lũy khác của nghĩa quân vẽ minh họa.",
+ "vung": {
+  "tay": 105.98,
+  "dong": 106.32,
+  "nam": 21.3,
+  "bac": 21.6
+ },
+ "song_xua": [
+  {
+   "ten": "Sông Thương",
+   "rong_m": 300,
+   "hut_thung_lung": 1500,
+   "diem": [
+    [
+     106.225,
+     21.47
+    ],
+    [
+     106.185,
+     21.43
+    ],
+    [
+     106.18,
+     21.37
+    ],
+    [
+     106.2,
+     21.28
+    ]
+   ]
+  }
+ ],
+ "dia_danh": [
+  {
+   "ten": "Đồn Hố Chuối",
+   "lon": 106.14,
+   "lat": 21.505,
+   "loai": "thanh",
+   "trai": true
+  },
+  {
+   "ten": "Nhã Nam (đồn Pháp)",
+   "lon": 106.12,
+   "lat": 21.41,
+   "trai": true
+  },
+  {
+   "ten": "Bố Hạ",
+   "lon": 106.18,
+   "lat": 21.43
+  },
+  {
+   "ten": "Phủ Lạng Thương",
+   "lon": 106.2,
+   "lat": 21.29
+  }
+ ],
+ "tuyen": [
+  {
+   "ten": "Mũi quân Pháp từ Nhã Nam",
+   "ben": "dich",
+   "diem": [
+    [
+     106.12,
+     21.415
+    ],
+    [
+     106.13,
+     21.455
+    ],
+    [
+     106.137,
+     21.493
+    ]
+   ]
+  },
+  {
+   "ten": "Mũi quân Pháp từ Bố Hạ",
+   "ben": "dich",
+   "diem": [
+    [
+     106.175,
+     21.435
+    ],
+    [
+     106.162,
+     21.47
+    ],
+    [
+     106.147,
+     21.5
+    ]
+   ]
+  },
+  {
+   "ten": "Quân Pháp từ Phủ Lạng Thương lên",
+   "ben": "dich",
+   "diem": [
+    [
+     106.2,
+     21.295
+    ],
+    [
+     106.17,
+     21.35
+    ],
+    [
+     106.15,
+     21.4
+    ],
+    [
+     106.125,
+     21.418
+    ]
+   ]
+  },
+  {
+   "ten": "Quân Pháp rút lui",
+   "ben": "dich",
+   "diem": [
+    [
+     106.138,
+     21.49
+    ],
+    [
+     106.13,
+     21.455
+    ],
+    [
+     106.12,
+     21.415
+    ]
+   ]
+  }
+ ]
+}

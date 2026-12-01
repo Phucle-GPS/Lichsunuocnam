@@ -1438,3 +1438,41 @@ if (!only || only === 'ba-dinh-1887') { const id = 'ba-dinh-1887', H = moTran(id
       { xy: BD, chu: 'Vây chặt, dùng đại bác bắn phá', ben: 'dich', t0: 25.9, t1: 29 },
       { xy: at(R(3), .45), chu: 'Tháng 1/1887: mở đường máu rút lên Mã Cao, tiếp tục kháng chiến', ben: 'ta', t0: 29.2, t1: 35 }] };
   ghi(id, kb); }
+
+/* ==================== HỐ CHUỐI 1890 (Hoàng Hoa Thám – Hùm xám Yên Thế) ==================== */
+if (!only || only === 'ho-chuoi-1890') { const id = 'ho-chuoi-1890', H = moTran(id), { R, at, DD, ganDat } = H;
+  const HC = DD['Đồn Hố Chuối'], NN = DD['Nhã Nam (đồn Pháp)'], BH = DD['Bố Hạ'];
+  const don = [[-150, 30], [140, -60], [-60, -140]].map(([dx, dy]) => ganDat([HC[0] + dx, HC[1] + dy]));   // các đồn lũy khác trong rừng (minh họa)
+  const e0 = at(R(0), 1), e1 = at(R(1), 1);
+  const suon = [ganDat([e0[0] - 90, e0[1] + 70]), ganDat([e1[0] + 90, e1[1] + 60])];
+  const kb = { ...CHUNG, chu_co_ta: 'ĐỀ THÁM',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 Yên Thế đồi núi rừng rậm (Bắc Giang), nhiều đồn lũy trong rừng · 8,2 đồn Hố Chuối kiên cố, giao thông hào nối các đồn
+    // 14,6 Pháp chia nhiều mũi tiến vào rừng, nhắm đồn Hố Chuối · 18,8 bắn chặn từ đồn lũy, giao thông hào, rồi đánh vào sườn · 25,5 Pháp thiệt hại nặng, rút lui · 29,6 Hùm xám Yên Thế
+    may_quay: [[0, 1260, 640, 760, 66, 0], [7.8, 1240, 520, 520, 60, -4], [14.2, 1320, 900, 720, 64, -2], [18.8, 1240, 560, 440, 58, -6], [25.5, 1200, 640, 480, 60, -4],
+      [29.6, 1230, 560, 520, 60, -4], [33.72, 1240, 600, 640, 64, -2]],
+    may_quay_sau: [[0, HC[0] - 430, HC[1] - 120, 720, 64, 0], [6.2, HC[0] - 410, HC[1] - 140, 680, 62, -4]],
+    doan_quan: [
+      { ten: 'Đề Thám giữ đồn Hố Chuối', ben: 'ta', tuong: true, co: 'ĐỀ THÁM', linh: 10, gian_cach: .15, duong: [ganDat([HC[0] - 30, HC[1] - 20]), ganDat([HC[0] + 4, HC[1] + 10])], t0: 8.3, t1: 9 },
+      { ten: 'Quân Pháp từ Phủ Lạng Thương', ben: 'dich', linh: 14, ngua: 2, gian_cach: .03, duong: 2, t0: 14.7, t1: 16.9, an_sau: 17 },
+      { ten: 'Mũi Nhã Nam', ben: 'dich', tuong: true, co: 'PHÁP', linh: 14, gian_cach: .04, duong: 0, t0: 16, t1: 18.7, nga_tai: 25.8, an_sau: 26.3 },
+      { ten: 'Mũi Bố Hạ', ben: 'dich', linh: 12, gian_cach: .04, duong: 1, t0: 16.2, t1: 18.7, an_sau: 26.3 },
+      { ten: 'Quân Pháp rút lui', ben: 'dich', linh: 10, gian_cach: .05, duong: 3, t0: 26.4, t1: 29.4 }],
+    mui_ten: [...don.map((p, i) => ({ duong: [HC, p], ben: 'ta', t0: 9.2 + i * .5, t1: 10.6 + i * .5, day: 6 })),
+      { duong: 2, ben: 'dich', net: 'dut', t0: 14.7, t1: 16.9 }, { duong: 0, ben: 'dich', net: 'dut', t0: 16, t1: 18.7 }, { duong: 1, ben: 'dich', net: 'dut', t0: 16.2, t1: 18.7 },
+      { duong: [ganDat([HC[0] - 14, HC[1] + 20]), [e0[0], e0[1] + 16]], ben: 'ta', t0: 19, t1: 20.4, day: 10 }, { duong: [ganDat([HC[0] + 20, HC[1] + 16]), [e1[0], e1[1] + 14]], ben: 'ta', t0: 19.3, t1: 20.7, day: 10 },
+      { duong: [suon[0], at(R(0), .8)], ben: 'ta', t0: 22.6, t1: 24, day: 11 }, { duong: [suon[1], at(R(1), .8)], ben: 'ta', t0: 22.9, t1: 24.3, day: 11 },
+      { duong: 3, ben: 'dich', net: 'dut', t0: 26.4, t1: 29.4 }],
+    phuc_binh: suon.map((p, i) => ({ xy: p, ben: 'ta', t0: 22.3 + i * .3, huong_toi: i ? at(R(1), .8) : at(R(0), .8) })),
+    lua: [{ xy: e0, ban_kinh: 26, t0: 19.6, t1: 26, ngon: 4 }, { xy: e1, ban_kinh: 24, t0: 20, t1: 26, ngon: 4 }],
+    co_cam: [...don.map((p, i) => ({ xy: p, ben: 'ta', t0: 3.8 + i * .5 })), { xy: ganDat([HC[0] + 14, HC[1] - 16]), ben: 'ta', t0: 29.8 }],
+    nhan: [
+      { xy: HC, chu: 'Yên Thế: vùng đồi núi, rừng rậm (Bắc Giang ngày nay)', ben: 'ta', t0: .5, t1: 3.7 },
+      { xy: don[1], chu: 'Nghĩa quân dựng nhiều đồn lũy trong rừng', ben: 'ta', t0: 3.8, t1: 7.6 },
+      { xy: HC, chu: 'Đồn Hố Chuối xây dựng kiên cố', ben: 'ta', t0: 8.2, t1: 10.8 },
+      { xy: don[0], chu: 'Giao thông hào nối liền với các đồn khác', ben: 'ta', t0: 10.9, t1: 14.1 },
+      { xy: NN, chu: 'Quân Pháp chia nhiều mũi tiến vào rừng, nhắm đánh đồn Hố Chuối', ben: 'dich', t0: 14.7, t1: 18.7 },
+      { xy: HC, chu: 'Dựa vào đồn lũy, giao thông hào, bắn chặn quyết liệt', ben: 'ta', t0: 18.8, t1: 22.3 },
+      { xy: suon[0], chu: 'Bất ngờ đánh vào sườn địch', ben: 'ta', t0: 22.4, t1: 25.4 },
+      { xy: at(R(3), .5), chu: 'Quân Pháp thiệt hại nặng, nhiều sĩ quan thương vong, phải rút lui', ben: 'dich', t0: 25.5, t1: 29.5 },
+      { xy: HC, chu: 'Tên tuổi “Hùm xám Yên Thế” vang khắp nơi', ben: 'ta', t0: 29.7, t1: 33.4 }] };
+  ghi(id, kb); }

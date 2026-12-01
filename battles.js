@@ -1368,7 +1368,13 @@
         PTS(['Lối đánh du kích linh hoạt giữa đồng bằng', 'Uy hiếp tuyến giao thông của Pháp', 'Tiêu biểu cho phong trào Cần Vương ở Bắc Kỳ'], 'Khởi nghĩa Bãi Sậy cho thấy đồng bằng, nếu dựa vào nhân dân và địa hình, vẫn có thể trở thành căn cứ kháng chiến.'),
         END('Bãi Sậy · Nguyễn Thiện Thuật')] },
 
-    /* 39 */ { id: 'ho-chuoi-1890', year: '1890', name: 'Hố Chuối 1890', who: 'Hoàng Hoa Thám', vs: 'Pháp', seed: 79, series: 'SỬ VIỆT · CHỐNG PHÁP',
+    /* 39 */ { id: 'ho-chuoi-1890', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/ho-chuoi-1890/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Một nhóm nghĩa quân Yên Thế của Đề Thám (ảnh thời Pháp)", "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons"},
+        {"file": "02-moc.jpg", "slot": "moc", "caption": "Ngôi chùa ở Yên Thế, nơi nghĩa quân Đề Thám họp thề hằng tháng (ảnh Dieulefils)", "credit": "Ảnh: Pierre Dieulefils · Public domain · Wikimedia Commons"},
+        {"file": "03-ket.jpg", "slot": "ket", "caption": "Lễ hội Yên Thế ở Phồn Xương ngày nay", "credit": "Ảnh: Usercoca98f1 · CC BY-SA 4.0 · Wikimedia Commons"},
+        {"file": "04-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Hoàng Hoa Thám – Đề Thám (1858 – 1913)", "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons"}
+      ],
+      year: '1890', name: 'Hố Chuối 1890', who: 'Hoàng Hoa Thám', vs: 'Pháp', seed: 79, series: 'SỬ VIỆT · CHỐNG PHÁP',
       sources: ['Lịch sử Việt Nam – NXB Khoa học xã hội', 'Khởi nghĩa Yên Thế'], hook: 'HÙM XÁM YÊN THẾ', hookQ: 'VÌ SAO QUÂN PHÁP GỌI HOÀNG HOA THÁM LÀ HÙM XÁM YÊN THẾ?',
       scenes: [
         T('HỐ CHUỐI', 'TRẬN HỐ CHUỐI NĂM 1890', 'KHỞI NGHĨA YÊN THẾ', 'HÙM XÁM YÊN THẾ', { say: 'Tháng 12 năm 1890, ở rừng Yên Thế, nghĩa quân của Hoàng Hoa Thám đã giáng cho quân Pháp một đòn nặng nề tại Hố Chuối.' }),
