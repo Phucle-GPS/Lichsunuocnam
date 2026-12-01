@@ -374,6 +374,17 @@
    "ngay": "2026-12-01",
    "mo_ta": "Ngày 25 tháng 4 năm 1882, quân Pháp do Henri Rivière chỉ huy đánh thành Hà Nội lần thứ hai.",
    "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/ha-noi-1882/nguon.json"
+  },
+  {
+   "id": "cau-giay-1883",
+   "ten": "Cầu Giấy 1883",
+   "nam": 1883,
+   "video": "phim-ban-do/cau-giay-1883.mp4",
+   "anh_bia": "phim-ban-do/cau-giay-1883.jpg",
+   "thoi_luong": "1:07",
+   "ngay": "2026-12-01",
+   "mo_ta": "Mười năm sau trận Cầu Giấy lần thứ nhất, ngày 19 tháng 5 năm 1883, quân Pháp lại thất bại tại chính nơi này.",
+   "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/cau-giay-1883/nguon.json"
   }
  ]
 }
