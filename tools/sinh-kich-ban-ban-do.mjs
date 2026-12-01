@@ -1264,3 +1264,33 @@ if (!only || only === 'cau-giay-1873') { const id = 'cau-giay-1873', H = moTran(
       { xy: bay, chu: 'Garnier và nhiều sĩ quan, binh lính Pháp tử trận', ben: 'ta', t0: 22, t1: 25 },
       { xy: at(R(3), .7), chu: 'Số còn lại hoảng loạn tháo chạy về thành', ben: 'dich', t0: 25.1, t1: 28.3 }] };
   ghi(id, kb); }
+
+/* ==================== THÀNH HÀ NỘI 1882 (Hoàng Diệu tuẫn tiết) ==================== */
+if (!only || only === 'ha-noi-1882') { const id = 'ha-noi-1882', H = moTran(id), { R, at, DD, ganDat, thuy } = H;
+  const TH = DD['Thành Hà Nội'], CB = DD['Cửa Bắc'], KHO = DD['Kho thuốc súng'], DT = DD['Đồn Thủy (quân Pháp đóng)'], T0 = thuy(0);
+  const kb = { ...CHUNG, chu_co_ta: 'NGUYỄN', ti_le_thuyen: .5,
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 Rivière gửi tối hậu thư đòi nộp thành; không đợi trả lời, nổ súng · 7,5 kho thuốc súng trong thành bị nổ, quân giữ thành hoảng loạn
+    // 14,1 tàu nã pháo, lính Pháp xông vào · 17 Hoàng Diệu chỉ huy chống trả từ sáng đến trưa · 21,2 kho thuốc súng nổ, hỗn loạn · 24,8 viết di biểu gửi vua rồi tuẫn tiết
+    may_quay: [[0, 1400, 780, 600, 64, 0], [7.1, 1260, 680, 460, 60, -4], [13.7, 1340, 700, 480, 60, -4], [17, 1280, 640, 380, 57, -6], [21.2, 1240, 650, 340, 55, -8],
+      [24.8, 1250, 670, 360, 56, -6], [32.8, 1290, 700, 480, 60, -4]],
+    may_quay_sau: [[0, TH[0] - 430, TH[1] - 150, 720, 64, 0], [7, TH[0] - 410, TH[1] - 170, 680, 62, -4]],
+    doan_quan: [
+      { ten: 'Quân Pháp ở Đồn Thủy', ben: 'dich', tuong: true, co: 'RIVIÈRE', linh: 10, gian_cach: .2, duong: [ganDat([DT[0] + 30, DT[1] + 16]), ganDat(DT)], t0: .3, t1: .6, an_sau: 14.3 },
+      { ten: 'Tàu chiến Pháp', ben: 'dich', tuong: true, co: 'PHÁP', phuong_tien: 'thuyen', tau: true, thuyen: 2, gian_cach: .1, ngang: 0, duong: T0, t0: .5, t1: 6.3, ban: [14.1, 21.2] },
+      { ten: 'Quân giữ thành', ben: 'ta', tuong: true, co: 'HOÀNG DIỆU', linh: 14, gian_cach: .1, duong: [ganDat([TH[0] - 40, TH[1] + 30]), ganDat([TH[0] - 10, TH[1] - 10]), ganDat([CB[0] - 14, CB[1] + 20])], t0: .3, t1: .6, nga_tai: 28, an_sau: 30 },
+      { ten: 'Lính Pháp đánh cửa Bắc', ben: 'dich', tuong: true, co: 'PHÁP', linh: 14, gian_cach: .04, duong: 1, t0: 14.3, t1: 17.4 }],
+    mui_ten: [{ duong: T0, ben: 'dich', net: 'dut', t0: .5, t1: 6.3 }, { duong: 1, ben: 'dich', net: 'dut', t0: 14.3, t1: 17.4 },
+      { duong: [ganDat([TH[0] - 6, TH[1] - 20]), ganDat([CB[0] + 6, CB[1] - 6])], ben: 'ta', t0: 17.2, t1: 18.6, day: 10 }, { duong: [ganDat([TH[0] + 26, TH[1] - 12]), ganDat([CB[0] + 30, CB[1] + 2])], ben: 'ta', t0: 17.6, t1: 19, day: 9 }],
+    lua: [{ xy: KHO, ban_kinh: 50, t0: 21.3, t1: 32.8, ngon: 8 }, { xy: ganDat([KHO[0] + 30, KHO[1] + 20]), ban_kinh: 30, t0: 21.9, t1: 31, ngon: 5 }, { xy: ganDat([CB[0], CB[1] + 6]), ban_kinh: 26, t0: 15, t1: 26, ngon: 5 }],
+    co_cam: [{ xy: ganDat([TH[0] + 10, TH[1] - 4]), ben: 'dich', t0: 29.4 }],
+    nhan: [
+      { xy: DT, chu: 'Rivière gửi tối hậu thư đòi nộp thành', ben: 'dich', t0: .6, t1: 3.4 },
+      { xy: TH, chu: 'Không đợi trả lời, quân Pháp nổ súng tấn công', ben: 'dich', t0: 3.5, t1: 7 },
+      { xy: KHO, chu: 'Trận đánh đang diễn ra thì kho thuốc súng trong thành bị nổ', ben: 'ta', t0: 7.6, t1: 10.4 },
+      { xy: TH, chu: 'Quân giữ thành hoảng loạn', ben: 'ta', t0: 10.5, t1: 13.6 },
+      { xy: CB, chu: 'Tàu chiến Pháp nã pháo, lính Pháp xông vào', ben: 'dich', t0: 14.1, t1: 16.9 },
+      { xy: TH, chu: 'Hoàng Diệu trực tiếp chỉ huy chống trả từ sáng đến trưa', ben: 'ta', t0: 17, t1: 21.1 },
+      { xy: KHO, chu: 'Bất ngờ kho thuốc súng nổ, quân giữ thành hỗn loạn', ben: 'ta', t0: 21.2, t1: 24.7 },
+      { xy: TH, chu: 'Hoàng Diệu viết tờ di biểu gửi vua rồi tuẫn tiết', ben: 'ta', t0: 24.8, t1: 28.8 },
+      { xy: [TH[0] - 30, TH[1] - 50], chu: 'Quyết không để rơi vào tay giặc', ben: 'ta', t0: 28.9, t1: 32.5 }] };
+  ghi(id, kb); }

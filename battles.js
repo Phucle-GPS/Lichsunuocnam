@@ -1246,7 +1246,13 @@
         PTS(['Tiêu diệt chỉ huy đạo quân xâm lược', 'Khiến quân Pháp hoang mang, lo sợ', 'Nhân dân càng hăng hái kháng chiến'], 'Chiến thắng Cầu Giấy lần thứ nhất cho thấy quân Pháp không phải là không thể đánh bại.'),
         END('Cầu Giấy 1873 · Hoàng Kế Viêm')] },
 
-    /* 34 */ { id: 'ha-noi-1882', year: '1882', name: 'Thành Hà Nội 1882', who: 'Hoàng Diệu', vs: 'Pháp', seed: 74, series: PHAP,
+    /* 34 */ { id: 'ha-noi-1882', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/ha-noi-1882/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Cửa Bắc thành Hà Nội nhìn từ bên ngoài (ảnh Charles-Édouard Hocquard)", "credit": "Ảnh: Charles-Édouard Hocquard · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Tổng đốc Hà Ninh Hoàng Diệu (1829 – 1882)", "credit": "Ảnh: Khuyết danh (sách Ngô Tất Tố) · Public domain · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Cửa Bắc thành Hà Nội nhìn từ bên trong (ảnh Charles-Édouard Hocquard)", "credit": "Ảnh: Charles-Édouard Hocquard · Public domain · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Đường Hoàng Diệu ở Hà Nội ngày nay, dọc khu Hoàng thành Thăng Long", "credit": "Ảnh: Phan Minh Tuấn · CC BY-SA 4.0 · Wikimedia Commons"}
+      ],
+      year: '1882', name: 'Thành Hà Nội 1882', who: 'Hoàng Diệu', vs: 'Pháp', seed: 74, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược'], hook: 'THÀNH MẤT, NGƯỜI KHÔNG HÀNG', hookQ: 'VỊ TỔNG ĐỐC NÀO TUẪN TIẾT CÙNG THÀNH HÀ NỘI?',
       scenes: [
         T('HÀ NỘI 1882', 'PHÁP ĐÁNH THÀNH HÀ NỘI LẦN THỨ HAI', 'TỔNG ĐỐC HOÀNG DIỆU GIỮ THÀNH', 'TUẪN TIẾT', { size: 150, say: 'Ngày 25 tháng 4 năm 1882, quân Pháp do Henri Rivière chỉ huy đánh thành Hà Nội lần thứ hai.' }),

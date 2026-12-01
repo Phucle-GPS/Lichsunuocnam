@@ -1,0 +1,45 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Cửa Bắc thành Hà Nội nhìn từ bên ngoài (ảnh Charles-Édouard Hocquard)",
+  "credit": "Ảnh: Charles-Édouard Hocquard · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Charles-Édouard Hocquard",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Hanoi_citadel.jpg",
+  "tep": "File:Hanoi citadel.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Tổng đốc Hà Ninh Hoàng Diệu (1829 – 1882)",
+  "credit": "Ảnh: Khuyết danh (sách Ngô Tất Tố) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (sách Ngô Tất Tố)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mr_Ho%C3%A0ng_Di%E1%BB%87u,_T%E1%BB%95ng_%C4%91%E1%BB%91c_of_Ha-Noi_and_Ninh-Binh.jpg",
+  "tep": "File:Portrait of Mr Hoàng Diệu, Tổng đốc of Ha-Noi and Ninh-Binh.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Cửa Bắc thành Hà Nội nhìn từ bên trong (ảnh Charles-Édouard Hocquard)",
+  "credit": "Ảnh: Charles-Édouard Hocquard · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Charles-Édouard Hocquard",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Hanoi_citadel_2.jpg",
+  "tep": "File:Hanoi citadel 2.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Đường Hoàng Diệu ở Hà Nội ngày nay, dọc khu Hoàng thành Thăng Long",
+  "credit": "Ảnh: Phan Minh Tuấn · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Phan Minh Tuấn",
+  "nguon": "https://commons.wikimedia.org/wiki/File:%C4%90%C6%B0%E1%BB%9Dng_Ho%C3%A0ng_Di%E1%BB%87u,_H%C3%A0_N%E1%BB%99i_003.JPG",
+  "tep": "File:Đường Hoàng Diệu, Hà Nội 003.JPG"
+ }
+]
