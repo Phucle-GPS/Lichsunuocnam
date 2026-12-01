@@ -363,6 +363,17 @@
    "ngay": "2026-11-29",
    "mo_ta": "Ngày 21 tháng 12 năm 1873, quân ta phục kích ở Cầu Giấy, phía tây thành Hà Nội, tiêu diệt Francis Garnier.",
    "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/cau-giay-1873/nguon.json"
+  },
+  {
+   "id": "ha-noi-1882",
+   "ten": "Thành Hà Nội 1882",
+   "nam": 1882,
+   "video": "phim-ban-do/ha-noi-1882.mp4",
+   "anh_bia": "phim-ban-do/ha-noi-1882.jpg",
+   "thoi_luong": "1:09",
+   "ngay": "2026-12-01",
+   "mo_ta": "Ngày 25 tháng 4 năm 1882, quân Pháp do Henri Rivière chỉ huy đánh thành Hà Nội lần thứ hai.",
+   "nguon": "Giọng: Manus · Bản đồ: © OpenStreetMap contributors (ODbL), địa hình Terrain Tiles (AWS) · Ảnh tư liệu: xem anh/ha-noi-1882/nguon.json"
   }
  ]
 }
