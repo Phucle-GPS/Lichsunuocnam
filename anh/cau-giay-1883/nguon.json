@@ -1,0 +1,45 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Quân Cờ Đen phục kích – tranh của Charles-Lucien Huard (1883)",
+  "credit": "Ảnh: Charles-Lucien Huard · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Charles-Lucien Huard",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Black_Flag_ambush.jpg",
+  "tep": "File:Black Flag ambush.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Lưu Vĩnh Phúc (1837 – 1917), thủ lĩnh quân Cờ Đen",
+  "credit": "Ảnh: Khuyết danh · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Khuyết danh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Liu_Yongfu_2.jpg",
+  "tep": "File:Liu Yongfu 2.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-ket.jpg",
+  "slot": "ket",
+  "caption": "Mộ Henri Rivière gần Cầu Giấy (ảnh thời Pháp)",
+  "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (ảnh thời Pháp)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Vietnam_-_Tonkin_Tombeau_d%27Henri_Rivi%C3%A8re.jpg",
+  "tep": "File:Vietnam - Tonkin Tombeau d'Henri Rivière.jpg"
+ },
+ {
+  "file": "04-moc.jpg",
+  "slot": "moc",
+  "caption": "Henri Rivière – tử trận ở Cầu Giấy ngày 19/5/1883",
+  "credit": "Ảnh: Khuyết danh (sách Ngô Tất Tố) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (sách Ngô Tất Tố)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Rivi%C3%A8re.jpg",
+  "tep": "File:Portrait of Henri Rivière.jpg",
+  "fit": "contain"
+ }
+]

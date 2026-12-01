@@ -1270,7 +1270,13 @@
         PTS(['Tấm gương trung nghĩa, tuẫn tiết cùng thành', 'Pháp mở rộng xâm lược Bắc Kỳ', 'Tên ông được đặt cho nhiều con đường'], 'Ngày nay, con đường Hoàng Diệu ở Hà Nội chạy dọc khu Hoàng thành Thăng Long, nơi ông từng trấn giữ.'),
         END('Hà Nội 1882 · Hoàng Diệu')] },
 
-    /* 35 */ { id: 'cau-giay-1883', year: '1883', name: 'Cầu Giấy 1883', who: 'Lưu Vĩnh Phúc', vs: 'Pháp', seed: 75, series: PHAP,
+    /* 35 */ { id: 'cau-giay-1883', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/cau-giay-1883/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Quân Cờ Đen phục kích – tranh của Charles-Lucien Huard (1883)", "credit": "Ảnh: Charles-Lucien Huard · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Lưu Vĩnh Phúc (1837 – 1917), thủ lĩnh quân Cờ Đen", "credit": "Ảnh: Khuyết danh · CC BY-SA 4.0 · Wikimedia Commons"},
+        {"file": "03-ket.jpg", "slot": "ket", "caption": "Mộ Henri Rivière gần Cầu Giấy (ảnh thời Pháp)", "credit": "Ảnh: Khuyết danh (ảnh thời Pháp) · Public domain · Wikimedia Commons"},
+        {"file": "04-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Henri Rivière – tử trận ở Cầu Giấy ngày 19/5/1883", "credit": "Ảnh: Khuyết danh (sách Ngô Tất Tố) · Public domain · Wikimedia Commons"}
+      ],
+      year: '1883', name: 'Cầu Giấy 1883', who: 'Lưu Vĩnh Phúc', vs: 'Pháp', seed: 75, series: PHAP,
       sources: ['Đại Nam thực lục', 'Việt Nam sử lược'], hook: 'RIVIÈRE BỎ MẠNG Ở CẦU GIẤY', hookQ: 'CẦU GIẤY CHỨNG KIẾN QUÂN PHÁP THẤT BẠI LẦN THỨ HAI THẾ NÀO?',
       scenes: [
         T('CẦU GIẤY', 'TRẬN CẦU GIẤY LẦN THỨ HAI', 'NGÀY 19 THÁNG 5 NĂM 1883', 'RIVIÈRE TỬ TRẬN', { say: 'Mười năm sau trận Cầu Giấy lần thứ nhất, ngày 19 tháng 5 năm 1883, quân Pháp lại thất bại tại chính nơi này.' }),

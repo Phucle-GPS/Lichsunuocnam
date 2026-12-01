@@ -1,0 +1,388 @@
+{
+ "ghi_chu": "Kịch bản bản đồ chiến dịch 3D (hyperframes/_chung/bando3d.js) – sinh bằng máy, bám từng câu lời dẫn. Thời gian = giây theo đồng hồ cảnh bản đồ (bắt đầu ở đoạn giọng 3). Tọa độ = điểm ảnh trên nen-2k.jpg (2560×1440).",
+ "phong_dai_do_cao": 2.6,
+ "ti_le_nguoi": 4.4,
+ "nghieng_toi_thieu": 46,
+ "chu_co_ta": "CỜ ĐEN",
+ "may_quay": [
+  [
+   0,
+   1270,
+   730,
+   560,
+   62,
+   0
+  ],
+  [
+   6.6,
+   1150,
+   740,
+   480,
+   60,
+   -4
+  ],
+  [
+   12.7,
+   1050,
+   760,
+   420,
+   58,
+   -6
+  ],
+  [
+   17.8,
+   960,
+   770,
+   330,
+   55,
+   -8
+  ],
+  [
+   22.5,
+   980,
+   770,
+   330,
+   55,
+   -8
+  ],
+  [
+   29.3,
+   1200,
+   740,
+   500,
+   60,
+   -4
+  ]
+ ],
+ "may_quay_sau": [
+  [
+   0,
+   564,
+   644,
+   660,
+   64,
+   0
+  ],
+  [
+   6.8,
+   584,
+   624,
+   620,
+   62,
+   -4
+  ]
+ ],
+ "doan_quan": [
+  {
+   "ten": "Rivière ra khỏi thành",
+   "ben": "dich",
+   "tuong": true,
+   "co": "RIVIÈRE",
+   "linh": 16,
+   "ngua": 2,
+   "gian_cach": 0.025,
+   "duong": 0,
+   "tu": 0,
+   "den": 0.45,
+   "t0": 0.6,
+   "t1": 6,
+   "an_sau": 13.1
+  },
+  {
+   "ten": "Rivière vượt Cầu Giấy",
+   "ben": "dich",
+   "tuong": true,
+   "co": "RIVIÈRE",
+   "linh": 16,
+   "ngua": 2,
+   "gian_cach": 0.025,
+   "duong": 0,
+   "tu": 0.45,
+   "den": 0.88,
+   "t0": 13.2,
+   "t1": 16.6,
+   "nga_tai": 20.6,
+   "an_sau": 22.6
+  },
+  {
+   "ten": "Quân Pháp tháo chạy về thành",
+   "ben": "dich",
+   "linh": 8,
+   "gian_cach": 0.05,
+   "duong": 1,
+   "t0": 22.6,
+   "t1": 28.2
+  }
+ ],
+ "mui_ten": [
+  {
+   "duong": 0,
+   "ben": "dich",
+   "net": "dut",
+   "den": 0.45,
+   "t0": 0.6,
+   "t1": 6
+  },
+  {
+   "duong": 0,
+   "ben": "dich",
+   "net": "dut",
+   "bat_dau": 0.45,
+   "t0": 13.2,
+   "t1": 16.6
+  },
+  {
+   "duong": [
+    [
+     816,
+     742
+    ],
+    [
+     884,
+     736.9
+    ]
+   ],
+   "ben": "ta",
+   "t0": 15.4,
+   "t1": 16.8,
+   "day": 11
+  },
+  {
+   "duong": [
+    [
+     902,
+     658
+    ],
+    [
+     896.9,
+     724.3
+    ]
+   ],
+   "ben": "ta",
+   "t0": 15.700000000000001,
+   "t1": 17.1,
+   "day": 11
+  },
+  {
+   "duong": [
+    [
+     910,
+     812
+    ],
+    [
+     898.1,
+     747.4
+    ]
+   ],
+   "ben": "ta",
+   "t0": 16,
+   "t1": 17.400000000000002,
+   "day": 11
+  },
+  {
+   "duong": 1,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 22.6,
+   "t1": 28.2
+  }
+ ],
+ "phuc_binh": [
+  {
+   "xy": [
+    816,
+    742
+   ],
+   "ben": "ta",
+   "t0": 14.8,
+   "huong_toi": [
+    896,
+    736
+   ]
+  },
+  {
+   "xy": [
+    902,
+    658
+   ],
+   "ben": "ta",
+   "t0": 15.100000000000001,
+   "huong_toi": [
+    896,
+    736
+   ]
+  },
+  {
+   "xy": [
+    910,
+    812
+   ],
+   "ben": "ta",
+   "t0": 15.4,
+   "huong_toi": [
+    896,
+    736
+   ]
+  },
+  {
+   "xy": [
+    974,
+    724
+   ],
+   "ben": "ta",
+   "t0": 1.6,
+   "huong_toi": [
+    1511,
+    720
+   ]
+  },
+  {
+   "xy": [
+    944,
+    824
+   ],
+   "ben": "ta",
+   "t0": 2,
+   "huong_toi": [
+    1511,
+    720
+   ]
+  },
+  {
+   "xy": [
+    1078,
+    674
+   ],
+   "ben": "ta",
+   "t0": 2.4000000000000004,
+   "huong_toi": [
+    1511,
+    720
+   ]
+  }
+ ],
+ "lua": [
+  {
+   "xy": [
+    1030,
+    773
+   ],
+   "ban_kinh": 30,
+   "t0": 17.9,
+   "t1": 25,
+   "ngon": 5
+  },
+  {
+   "xy": [
+    906,
+    728
+   ],
+   "ban_kinh": 26,
+   "t0": 18.4,
+   "t1": 24,
+   "ngon": 4
+  }
+ ],
+ "co_cam": [
+  {
+   "xy": [
+    1058,
+    764
+   ],
+   "ben": "ta",
+   "t0": 23
+  }
+ ],
+ "nhan": [
+  {
+   "xy": [
+    1511,
+    720
+   ],
+   "chu": "Rivière đem quân từ thành Hà Nội ra đánh",
+   "ben": "dich",
+   "t0": 0.6,
+   "t1": 3.4
+  },
+  {
+   "xy": [
+    974,
+    724
+   ],
+   "chu": "Hòng phá vòng vây của quân ta ở phía tây thành",
+   "ben": "ta",
+   "t0": 3.5,
+   "t1": 6.5
+  },
+  {
+   "xy": [
+    1197,
+    723
+   ],
+   "chu": "Khoảng 500 quân, có pháo dã chiến",
+   "ben": "dich",
+   "t0": 7.1,
+   "t1": 12.6
+  },
+  {
+   "xy": [
+    1034,
+    784
+   ],
+   "chu": "Quân Pháp vượt qua Cầu Giấy",
+   "ben": "dich",
+   "t0": 13.2,
+   "t1": 15.2
+  },
+  {
+   "xy": [
+    902,
+    658
+   ],
+   "chu": "Bị quân ta chặn đánh từ ba phía",
+   "ben": "ta",
+   "t0": 15.3,
+   "t1": 17.7
+  },
+  {
+   "xy": [
+    1034,
+    784
+   ],
+   "chu": "Trận chiến ác liệt diễn ra quanh cầu",
+   "ben": "ta",
+   "t0": 17.8,
+   "t1": 20.2
+  },
+  {
+   "xy": [
+    896,
+    736
+   ],
+   "chu": "Rivière cùng nhiều sĩ quan tử trận",
+   "ben": "ta",
+   "t0": 20.3,
+   "t1": 22.4
+  },
+  {
+   "xy": [
+    1253,
+    738
+   ],
+   "chu": "Quân Pháp hoảng loạn tháo chạy về thành Hà Nội",
+   "ben": "dich",
+   "t0": 22.6,
+   "t1": 25.6
+  },
+  {
+   "xy": [
+    1034,
+    784
+   ],
+   "chu": "Một lần nữa thất bại thảm hại tại Cầu Giấy",
+   "ben": "ta",
+   "t0": 25.7,
+   "t1": 29
+  }
+ ]
+}

@@ -1294,3 +1294,35 @@ if (!only || only === 'ha-noi-1882') { const id = 'ha-noi-1882', H = moTran(id),
       { xy: TH, chu: 'Hoàng Diệu viết tờ di biểu gửi vua rồi tuẫn tiết', ben: 'ta', t0: 24.8, t1: 28.8 },
       { xy: [TH[0] - 30, TH[1] - 50], chu: 'Quyết không để rơi vào tay giặc', ben: 'ta', t0: 28.9, t1: 32.5 }] };
   ghi(id, kb); }
+
+/* ==================== CẦU GIẤY 1883 (Lưu Vĩnh Phúc – Rivière tử trận) ==================== */
+if (!only || only === 'cau-giay-1883') { const id = 'cau-giay-1883', H = moTran(id), { R, at, DD, ganDat } = H;
+  const TH = DD['Thành Hà Nội (Pháp chiếm)'], CG = DD['Cầu Giấy'], bay = at(R(0), .88);   // quân Pháp qua cầu, lọt vào trận địa
+  const ba = [[-80, 6], [6, -78], [14, 76]].map(([dx, dy]) => ganDat([bay[0] + dx, bay[1] + dy]));   // ba phía: tây, bắc, nam
+  const vay = [[-60, -60], [-90, 40], [30, -110]].map(([dx, dy]) => ganDat([CG[0] + dx, CG[1] + dy]));   // vòng vây phía tây thành
+  const kb = { ...CHUNG, chu_co_ta: 'CỜ ĐEN',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 Rivière đem quân ra khỏi thành, hòng phá vòng vây phía tây · 7 ~500 quân, có pháo dã chiến
+    // 13,1 vượt Cầu Giấy, bị chặn đánh từ ba phía · 17,8 ác liệt quanh cầu · 20,3 Rivière cùng nhiều sĩ quan tử trận · 22,5 hoảng loạn tháo chạy về thành
+    may_quay: [[0, 1270, 730, 560, 62, 0], [6.6, 1150, 740, 480, 60, -4], [12.7, 1050, 760, 420, 58, -6], [17.8, 960, 770, 330, 55, -8], [22.5, 980, 770, 330, 55, -8], [29.3, 1200, 740, 500, 60, -4]],
+    may_quay_sau: [[0, CG[0] - 470, CG[1] - 140, 660, 64, 0], [6.8, CG[0] - 450, CG[1] - 160, 620, 62, -4]],
+    doan_quan: [
+      { ten: 'Rivière ra khỏi thành', ben: 'dich', tuong: true, co: 'RIVIÈRE', linh: 16, ngua: 2, gian_cach: .025, duong: 0, tu: 0, den: .45, t0: .6, t1: 6, an_sau: 13.1 },
+      { ten: 'Rivière vượt Cầu Giấy', ben: 'dich', tuong: true, co: 'RIVIÈRE', linh: 16, ngua: 2, gian_cach: .025, duong: 0, tu: .45, den: .88, t0: 13.2, t1: 16.6, nga_tai: 20.6, an_sau: 22.6 },
+      { ten: 'Quân Pháp tháo chạy về thành', ben: 'dich', linh: 8, gian_cach: .05, duong: 1, t0: 22.6, t1: 28.2 }],
+    mui_ten: [{ duong: 0, ben: 'dich', net: 'dut', den: .45, t0: .6, t1: 6 }, { duong: 0, ben: 'dich', net: 'dut', bat_dau: .45, t0: 13.2, t1: 16.6 },
+      ...ba.map((p, i) => ({ duong: [p, [bay[0] + (p[0] - bay[0]) * .15, bay[1] + (p[1] - bay[1]) * .15]], ben: 'ta', t0: 15.4 + i * .3, t1: 16.8 + i * .3, day: 11 })),
+      { duong: 1, ben: 'dich', net: 'dut', t0: 22.6, t1: 28.2 }],
+    phuc_binh: [...ba.map((p, i) => ({ xy: p, ben: 'ta', t0: 14.8 + i * .3, huong_toi: bay })), ...vay.map((p, i) => ({ xy: p, ben: 'ta', t0: 1.6 + i * .4, huong_toi: TH }))],
+    lua: [{ xy: ganDat([CG[0] + 4, CG[1] - 14]), ban_kinh: 30, t0: 17.9, t1: 25, ngon: 5 }, { xy: ganDat([bay[0] + 10, bay[1] - 8]), ban_kinh: 26, t0: 18.4, t1: 24, ngon: 4 }],
+    co_cam: [{ xy: ganDat([CG[0] + 16, CG[1] - 20]), ben: 'ta', t0: 23 }],
+    nhan: [
+      { xy: TH, chu: 'Rivière đem quân từ thành Hà Nội ra đánh', ben: 'dich', t0: .6, t1: 3.4 },
+      { xy: vay[0], chu: 'Hòng phá vòng vây của quân ta ở phía tây thành', ben: 'ta', t0: 3.5, t1: 6.5 },
+      { xy: at(R(0), .4), chu: 'Khoảng 500 quân, có pháo dã chiến', ben: 'dich', t0: 7.1, t1: 12.6 },
+      { xy: CG, chu: 'Quân Pháp vượt qua Cầu Giấy', ben: 'dich', t0: 13.2, t1: 15.2 },
+      { xy: ba[1], chu: 'Bị quân ta chặn đánh từ ba phía', ben: 'ta', t0: 15.3, t1: 17.7 },
+      { xy: CG, chu: 'Trận chiến ác liệt diễn ra quanh cầu', ben: 'ta', t0: 17.8, t1: 20.2 },
+      { xy: bay, chu: 'Rivière cùng nhiều sĩ quan tử trận', ben: 'ta', t0: 20.3, t1: 22.4 },
+      { xy: at(R(1), .6), chu: 'Quân Pháp hoảng loạn tháo chạy về thành Hà Nội', ben: 'dich', t0: 22.6, t1: 25.6 },
+      { xy: CG, chu: 'Một lần nữa thất bại thảm hại tại Cầu Giấy', ben: 'ta', t0: 25.7, t1: 29 }] };
+  ghi(id, kb); }
