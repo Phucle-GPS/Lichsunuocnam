@@ -1,0 +1,45 @@
+[
+ {
+  "file": "01-hook.jpg",
+  "slot": "hook",
+  "caption": "Tranh in màu năm 1885 của Pháp cổ vũ cuộc chinh phục Đông Dương",
+  "credit": "Ảnh: Khuyết danh (tranh in 1885) · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh (tranh in 1885)",
+  "nguon": "https://commons.wikimedia.org/wiki/File:1885_chromolithograph_celebrating_the_French_conquest_in_Indochina.jpg",
+  "tep": "File:1885 chromolithograph celebrating the French conquest in Indochina.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "02-hero.jpg",
+  "slot": "hero",
+  "caption": "Tán tương quân vụ Nguyễn Thiện Thuật (1844 – 1926)",
+  "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons",
+  "license": "Public domain",
+  "artist": "Khuyết danh",
+  "nguon": "https://commons.wikimedia.org/wiki/File:Tham_t%C3%A1n_qu%C3%A2n_v%E1%BB%A5_Nguy%E1%BB%85n_Thi%E1%BB%87n_Thu%E1%BA%ADt.jpg",
+  "tep": "File:Tham tán quân vụ Nguyễn Thiện Thuật.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "03-moc.jpg",
+  "slot": "moc",
+  "caption": "Lính Pháp ở Bắc Kỳ những năm 1885 (tranh L.C. Bombled)",
+  "credit": "Ảnh: Louis Charles Bombled · CC BY-SA 4.0 · Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "artist": "Louis Charles Bombled",
+  "nguon": "https://commons.wikimedia.org/wiki/File:LAROUSSE_-_L.C.Bombled_(1862-1927)_G%C3%89NIE_Ingenieur_sapeur_mineur_(French_military_engineer_soldiers_historical_uniforms_etc)_Larousse_du_XXe_si%C3%A8cle_(1928-1933)_SI%C3%88GE_DU_TUYEN-QUAN_No_known_copyright.jpg",
+  "tep": "File:LAROUSSE - L.C.Bombled (1862-1927) GÉNIE Ingenieur sapeur mineur (French military engineer soldiers historical uniforms etc) Larousse du XXe siècle (1928-1933) SIÈGE DU TUYEN-QUAN No known copyright.jpg",
+  "fit": "contain"
+ },
+ {
+  "file": "04-ket.jpg",
+  "slot": "ket",
+  "caption": "Văn miếu Xích Đằng ở Hưng Yên, vùng đất của khởi nghĩa Bãi Sậy",
+  "credit": "Ảnh: Nguyễn Thanh Quang · CC BY-SA 3.0 · Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "artist": "Nguyễn Thanh Quang",
+  "nguon": "https://commons.wikimedia.org/wiki/File:V%C4%83n_mi%E1%BA%BFu_X%C3%ADch_%C4%90%E1%BA%B1ng_02.JPG",
+  "tep": "File:Văn miếu Xích Đằng 02.JPG"
+ }
+]

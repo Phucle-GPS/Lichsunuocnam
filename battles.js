@@ -1338,7 +1338,13 @@
         PTS(['Nghệ thuật xây dựng làng chiến đấu', 'Tinh thần kiên cường của phong trào Cần Vương', 'Đi vào ký ức nhân dân Thanh Hóa'], 'Tên Ba Đình sau này được đặt cho quảng trường lịch sử ở Hà Nội, nơi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn độc lập.'),
         END('Ba Đình 1886 – 1887 · Đinh Công Tráng')] },
 
-    /* 38 */ { id: 'bai-say-1885', year: '1885', name: 'Bãi Sậy 1885 – 1889', who: 'Nguyễn Thiện Thuật', vs: 'Pháp', seed: 78, series: 'SỬ VIỆT · CẦN VƯƠNG',
+    /* 38 */ { id: 'bai-say-1885', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/bai-say-1885/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "fit": "contain", "caption": "Tranh in màu năm 1885 của Pháp cổ vũ cuộc chinh phục Đông Dương", "credit": "Ảnh: Khuyết danh (tranh in 1885) · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Tán tương quân vụ Nguyễn Thiện Thuật (1844 – 1926)", "credit": "Ảnh: Khuyết danh · Public domain · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Lính Pháp ở Bắc Kỳ những năm 1885 (tranh L.C. Bombled)", "credit": "Ảnh: Louis Charles Bombled · CC BY-SA 4.0 · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Văn miếu Xích Đằng ở Hưng Yên, vùng đất của khởi nghĩa Bãi Sậy", "credit": "Ảnh: Nguyễn Thanh Quang · CC BY-SA 3.0 · Wikimedia Commons"}
+      ],
+      year: '1885', name: 'Bãi Sậy 1885 – 1889', who: 'Nguyễn Thiện Thuật', vs: 'Pháp', seed: 78, series: 'SỬ VIỆT · CẦN VƯƠNG',
       sources: ['Lịch sử Việt Nam – NXB Khoa học xã hội', 'Việt Nam sử lược'], hook: 'LAU SẬY THÀNH CĂN CỨ', hookQ: 'VÌ SAO QUÂN PHÁP KHIẾP SỢ VÙNG LAU SẬY HƯNG YÊN?',
       scenes: [
         T('BÃI SẬY', 'KHỞI NGHĨA BÃI SẬY 1885 – 1889', 'ĐÁNH DU KÍCH GIỮA ĐỒNG BẰNG', 'CẦN VƯƠNG', { say: 'Giữa đồng bằng Bắc Bộ, vùng lau sậy um tùm ở Hưng Yên đã trở thành căn cứ của một cuộc khởi nghĩa lớn hưởng ứng Chiếu Cần Vương.' }),

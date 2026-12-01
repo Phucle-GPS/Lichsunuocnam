@@ -170,7 +170,7 @@ ${items.map(([s, d, t], k) => `    <div id="pd-${k}" class="clip pd" data-start=
 
 /* ---------- dựng các cảnh ---------- */
 const sc = B.scenes, ttl = sc[0];
-tuLieu('mo-dau', 'hook', khoi(0).dur, { tua: B.name.replace(/\s\d{3,4}$/, '').toUpperCase() + ' ' + B.year, kick: (B.series || 'SỬ VIỆT · TRẬN ĐÁNH LỪNG DANH') });
+tuLieu('mo-dau', 'hook', khoi(0).dur, { tua: /\d{3,4}\s*[–-]\s*\d{3,4}$/.test(B.name) ? B.name.toUpperCase() : B.name.replace(/\s\d{3,4}$/, '').toUpperCase() + ' ' + B.year, kick: (B.series || 'SỬ VIỆT · TRẬN ĐÁNH LỪNG DANH') });
 tuLieu('nhan-vat', 'hero', khoi(1).dur, { contain: true, lia: 0 });
 banDo('ban-do', khoi(2, 4).dur, false);
 const q = sc.find(x => x.type === 'quote'); tuLieu('trich-dan', ANH.moc ? 'moc' : 'dienbien', khoi(5).dur, q && q.quote ? { trich: q.quote, tacgia: q.by, zoomRa: true } : { zoomRa: true });

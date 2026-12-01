@@ -1360,3 +1360,41 @@ if (!only || only === 'kinh-thanh-hue-1885') { const id = 'kinh-thanh-hue-1885',
       { xy: KT, chu: 'Kinh thành bị chiếm, bị cướp phá', ben: 'dich', t0: 25, t1: 27.2 },
       { xy: at(R(3), .55), chu: 'Tôn Thất Thuyết đưa vua Hàm Nghi ra căn cứ Tân Sở (Quảng Trị)', ben: 'ta', t0: 27.4, t1: 33.2 }] };
   ghi(id, kb); }
+
+/* ==================== BÃI SẬY 1885 – 1889 (Nguyễn Thiện Thuật – du kích giữa đồng bằng) ==================== */
+if (!only || only === 'bai-say-1885') { const id = 'bai-say-1885', H = moTran(id), { R, at, DD, ganDat } = H;
+  const VL = DD['Văn Lâm'], YM = DD['Yên Mỹ'], KC = DD['Khoái Châu'], HN = DD['Hà Nội'], HD = DD['Hải Dương'];
+  const CC = ganDat([900, 800]);   // giữa vùng lau sậy
+  const toan = [[760, 700], [1040, 700], [820, 930], [1100, 820], [960, 1000]].map(p => ganDat(p));   // các toán nghĩa quân ẩn trong lau sậy
+  const cq = R(1), don = at(R(0), .55);   // đường càn quét, một đồn bốt trên tuyến giao thông
+  const kb = { ...CHUNG, chu_co_ta: 'CẦN VƯƠNG',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 căn cứ ở Văn Lâm, Yên Mỹ, Khoái Châu, gần tuyến giao thông của Pháp · 8,4 từng toán nhỏ, lúc ẩn lúc hiện, phối hợp nhân dân
+    // 15 Pháp càn quét, nghĩa quân phân tán vào lau sậy · 19,8 phục kích, đánh tỉa, tập kích đồn bốt · 26,1 làm chủ vùng rộng, uy hiếp giao thông · 32,2 năm 1889 Pháp đàn áp
+    may_quay: [[0, 1150, 700, 820, 68, 0], [8, 960, 780, 560, 62, -4], [14.6, 930, 640, 520, 60, -4], [19.8, 930, 660, 460, 58, -6], [26.1, 1100, 640, 720, 66, -2],
+      [32.2, 1150, 600, 860, 68, 0], [35.93, 1100, 700, 760, 66, 0]],
+    may_quay_sau: [[0, CC[0] - 430, CC[1] - 150, 740, 66, 0], [7.1, CC[0] - 410, CC[1] - 170, 700, 64, -4]],
+    doan_quan: [
+      { ten: 'Nguyễn Thiện Thuật', ben: 'ta', tuong: true, co: 'THIỆN THUẬT', linh: 8, gian_cach: .2, duong: [ganDat([CC[0] - 30, CC[1] + 20]), CC], t0: 1, t1: 1.6 },
+      { ten: 'Quân Pháp càn quét', ben: 'dich', tuong: true, co: 'PHÁP', linh: 14, gian_cach: .04, duong: 1, t0: 15.1, t1: 19.2, an_sau: 23 },
+      { ten: 'Quân Pháp rút ra', ben: 'dich', linh: 8, gian_cach: .06, duong: 2, t0: 23.1, t1: 26 },
+      { ten: 'Pháp đàn áp từ Hà Nội', ben: 'dich', tuong: true, co: 'PHÁP', linh: 14, ngua: 2, gian_cach: .03, duong: 3, t0: 32.3, t1: 35.6 },
+      { ten: 'Pháp đàn áp từ Hải Dương', ben: 'dich', linh: 14, ngua: 2, gian_cach: .02, duong: 4, t0: 32.3, t1: 35.6 }],
+    mui_ten: [{ duong: 0, ben: 'dich', net: 'dut', t0: 3.6, t1: 7.2 }, { duong: 1, ben: 'dich', net: 'dut', t0: 15.1, t1: 19.2, an_sau: 23 },
+      ...[.45, .7, .9].map((u, i) => { const p = at(cq, u); return { duong: [ganDat([p[0] + (i % 2 ? 70 : -70), p[1] + 10]), p], ben: 'ta', t0: 20 + i * .4, t1: 21.2 + i * .4, day: 10 }; }),
+      { duong: [ganDat([don[0] - 20, don[1] + 90]), don], ben: 'ta', t0: 24.2, t1: 25.6, day: 11 },
+      { duong: 2, ben: 'dich', net: 'dut', t0: 23.1, t1: 26 }, { duong: 3, ben: 'dich', net: 'dut', t0: 32.3, t1: 35.6 }, { duong: 4, ben: 'dich', net: 'dut', t0: 32.3, t1: 35.6 }],
+    phuc_binh: toan.map((p, i) => ({ xy: p, ben: 'ta', t0: 8.6 + i * .5 })),
+    lua: [{ xy: at(cq, .7), ban_kinh: 26, t0: 20.6, t1: 25, ngon: 4 }, { xy: don, ban_kinh: 32, t0: 25, t1: 31, ngon: 5 }],
+    co_cam: [{ xy: ganDat([CC[0] + 20, CC[1] - 20]), ben: 'ta', t0: 1.5 }, ...[VL, YM, KC].map((p, i) => ({ xy: ganDat([p[0] + 18, p[1] - 14]), ben: 'ta', t0: 26.4 + i * .5 }))],
+    nhan: [
+      { xy: YM, chu: 'Căn cứ chính ở Văn Lâm, Yên Mỹ, Khoái Châu (Hưng Yên)', ben: 'ta', t0: .6, t1: 4.2 },
+      { xy: [VL[0] + 120, VL[1] + 40], chu: 'Gần các tuyến giao thông quan trọng của Pháp', ben: 'dich', t0: 4.3, t1: 7.8 },
+      { xy: toan[1], chu: 'Nghĩa quân hoạt động thành từng toán nhỏ, lúc ẩn lúc hiện', ben: 'ta', t0: 8.5, t1: 11.4 },
+      { xy: KC, chu: 'Phối hợp với nhân dân các làng', ben: 'ta', t0: 11.5, t1: 14.4 },
+      { xy: at(cq, .4), chu: 'Quân Pháp càn quét – nghĩa quân phân tán vào lau sậy, đầm lầy', ben: 'dich', t0: 15.1, t1: 19.7 },
+      { xy: at(cq, .8), chu: 'Khi Pháp mỏi mệt: phục kích, đánh tỉa trên đường hành quân', ben: 'ta', t0: 19.8, t1: 23.9 },
+      { xy: don, chu: 'Tập kích đồn bốt', ben: 'ta', t0: 24, t1: 26 },
+      { xy: VL, chu: 'Làm chủ một vùng rộng lớn', ben: 'ta', t0: 26.2, t1: 28.9 },
+      { xy: at(R(0), .3), chu: 'Uy hiếp đường giao thông của Pháp suốt nhiều năm', ben: 'ta', t0: 29, t1: 32.1 },
+      { xy: [CC[0] + 160, CC[1] + 130], chu: 'Năm 1889: Pháp tập trung lực lượng lớn đàn áp', ben: 'dich', t0: 32.3, t1: 35.6 }] };
+  ghi(id, kb); }

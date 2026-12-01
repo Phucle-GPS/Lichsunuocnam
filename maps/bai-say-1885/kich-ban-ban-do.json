@@ -1,0 +1,450 @@
+{
+ "ghi_chu": "Kịch bản bản đồ chiến dịch 3D (hyperframes/_chung/bando3d.js) – sinh bằng máy, bám từng câu lời dẫn. Thời gian = giây theo đồng hồ cảnh bản đồ (bắt đầu ở đoạn giọng 3). Tọa độ = điểm ảnh trên nen-2k.jpg (2560×1440).",
+ "phong_dai_do_cao": 2.6,
+ "ti_le_nguoi": 4.4,
+ "nghieng_toi_thieu": 46,
+ "chu_co_ta": "CẦN VƯƠNG",
+ "may_quay": [
+  [
+   0,
+   1150,
+   700,
+   820,
+   68,
+   0
+  ],
+  [
+   8,
+   960,
+   780,
+   560,
+   62,
+   -4
+  ],
+  [
+   14.6,
+   930,
+   640,
+   520,
+   60,
+   -4
+  ],
+  [
+   19.8,
+   930,
+   660,
+   460,
+   58,
+   -6
+  ],
+  [
+   26.1,
+   1100,
+   640,
+   720,
+   66,
+   -2
+  ],
+  [
+   32.2,
+   1150,
+   600,
+   860,
+   68,
+   0
+  ],
+  [
+   35.93,
+   1100,
+   700,
+   760,
+   66,
+   0
+  ]
+ ],
+ "may_quay_sau": [
+  [
+   0,
+   470,
+   650,
+   740,
+   66,
+   0
+  ],
+  [
+   7.1,
+   490,
+   630,
+   700,
+   64,
+   -4
+  ]
+ ],
+ "doan_quan": [
+  {
+   "ten": "Nguyễn Thiện Thuật",
+   "ben": "ta",
+   "tuong": true,
+   "co": "THIỆN THUẬT",
+   "linh": 8,
+   "gian_cach": 0.2,
+   "duong": [
+    [
+     870,
+     820
+    ],
+    [
+     900,
+     800
+    ]
+   ],
+   "t0": 1,
+   "t1": 1.6
+  },
+  {
+   "ten": "Quân Pháp càn quét",
+   "ben": "dich",
+   "tuong": true,
+   "co": "PHÁP",
+   "linh": 14,
+   "gian_cach": 0.04,
+   "duong": 1,
+   "t0": 15.1,
+   "t1": 19.2,
+   "an_sau": 23
+  },
+  {
+   "ten": "Quân Pháp rút ra",
+   "ben": "dich",
+   "linh": 8,
+   "gian_cach": 0.06,
+   "duong": 2,
+   "t0": 23.1,
+   "t1": 26
+  },
+  {
+   "ten": "Pháp đàn áp từ Hà Nội",
+   "ben": "dich",
+   "tuong": true,
+   "co": "PHÁP",
+   "linh": 14,
+   "ngua": 2,
+   "gian_cach": 0.03,
+   "duong": 3,
+   "t0": 32.3,
+   "t1": 35.6
+  },
+  {
+   "ten": "Pháp đàn áp từ Hải Dương",
+   "ben": "dich",
+   "linh": 14,
+   "ngua": 2,
+   "gian_cach": 0.02,
+   "duong": 4,
+   "t0": 32.3,
+   "t1": 35.6
+  }
+ ],
+ "mui_ten": [
+  {
+   "duong": 0,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 3.6,
+   "t1": 7.2
+  },
+  {
+   "duong": 1,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 15.1,
+   "t1": 19.2,
+   "an_sau": 23
+  },
+  {
+   "duong": [
+    [
+     818,
+     596
+    ],
+    [
+     888,
+     586
+    ]
+   ],
+   "ben": "ta",
+   "t0": 20,
+   "t1": 21.2,
+   "day": 10
+  },
+  {
+   "duong": [
+    [
+     902,
+     677
+    ],
+    [
+     871,
+     693
+    ]
+   ],
+   "ben": "ta",
+   "t0": 20.4,
+   "t1": 21.599999999999998,
+   "day": 10
+  },
+  {
+   "duong": [
+    [
+     851,
+     775
+    ],
+    [
+     921,
+     765
+    ]
+   ],
+   "ben": "ta",
+   "t0": 20.8,
+   "t1": 22,
+   "day": 10
+  },
+  {
+   "duong": [
+    [
+     1343,
+     550
+    ],
+    [
+     1363,
+     460
+    ]
+   ],
+   "ben": "ta",
+   "t0": 24.2,
+   "t1": 25.6,
+   "day": 11
+  },
+  {
+   "duong": 2,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 23.1,
+   "t1": 26
+  },
+  {
+   "duong": 3,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 32.3,
+   "t1": 35.6
+  },
+  {
+   "duong": 4,
+   "ben": "dich",
+   "net": "dut",
+   "t0": 32.3,
+   "t1": 35.6
+  }
+ ],
+ "phuc_binh": [
+  {
+   "xy": [
+    760,
+    700
+   ],
+   "ben": "ta",
+   "t0": 8.6
+  },
+  {
+   "xy": [
+    1046,
+    700
+   ],
+   "ben": "ta",
+   "t0": 9.1
+  },
+  {
+   "xy": [
+    820,
+    930
+   ],
+   "ben": "ta",
+   "t0": 9.6
+  },
+  {
+   "xy": [
+    1086,
+    829
+   ],
+   "ben": "ta",
+   "t0": 10.1
+  },
+  {
+   "xy": [
+    960,
+    1000
+   ],
+   "ben": "ta",
+   "t0": 10.6
+  }
+ ],
+ "lua": [
+  {
+   "xy": [
+    871,
+    693
+   ],
+   "ban_kinh": 26,
+   "t0": 20.6,
+   "t1": 25,
+   "ngon": 4
+  },
+  {
+   "xy": [
+    1363,
+    460
+   ],
+   "ban_kinh": 32,
+   "t0": 25,
+   "t1": 31,
+   "ngon": 5
+  }
+ ],
+ "co_cam": [
+  {
+   "xy": [
+    920,
+    780
+   ],
+   "ben": "ta",
+   "t0": 1.5
+  },
+  {
+   "xy": [
+    1038,
+    497
+   ],
+   "ben": "ta",
+   "t0": 26.4
+  },
+  {
+   "xy": [
+    1124,
+    892
+   ],
+   "ben": "ta",
+   "t0": 26.9
+  },
+  {
+   "xy": [
+    821,
+    1078
+   ],
+   "ben": "ta",
+   "t0": 27.4
+  }
+ ],
+ "nhan": [
+  {
+   "xy": [
+    1106,
+    906
+   ],
+   "chu": "Căn cứ chính ở Văn Lâm, Yên Mỹ, Khoái Châu (Hưng Yên)",
+   "ben": "ta",
+   "t0": 0.6,
+   "t1": 4.2
+  },
+  {
+   "xy": [
+    1140,
+    551
+   ],
+   "chu": "Gần các tuyến giao thông quan trọng của Pháp",
+   "ben": "dich",
+   "t0": 4.3,
+   "t1": 7.8
+  },
+  {
+   "xy": [
+    1046,
+    700
+   ],
+   "chu": "Nghĩa quân hoạt động thành từng toán nhỏ, lúc ẩn lúc hiện",
+   "ben": "ta",
+   "t0": 8.5,
+   "t1": 11.4
+  },
+  {
+   "xy": [
+    803,
+    1092
+   ],
+   "chu": "Phối hợp với nhân dân các làng",
+   "ben": "ta",
+   "t0": 11.5,
+   "t1": 14.4
+  },
+  {
+   "xy": [
+    887,
+    564
+   ],
+   "chu": "Quân Pháp càn quét – nghĩa quân phân tán vào lau sậy, đầm lầy",
+   "ben": "dich",
+   "t0": 15.1,
+   "t1": 19.7
+  },
+  {
+   "xy": [
+    893,
+    731
+   ],
+   "chu": "Khi Pháp mỏi mệt: phục kích, đánh tỉa trên đường hành quân",
+   "ben": "ta",
+   "t0": 19.8,
+   "t1": 23.9
+  },
+  {
+   "xy": [
+    1363,
+    460
+   ],
+   "chu": "Tập kích đồn bốt",
+   "ben": "ta",
+   "t0": 24,
+   "t1": 26
+  },
+  {
+   "xy": [
+    1020,
+    511
+   ],
+   "chu": "Làm chủ một vùng rộng lớn",
+   "ben": "ta",
+   "t0": 26.2,
+   "t1": 28.9
+  },
+  {
+   "xy": [
+    841,
+    392
+   ],
+   "chu": "Uy hiếp đường giao thông của Pháp suốt nhiều năm",
+   "ben": "ta",
+   "t0": 29,
+   "t1": 32.1
+  },
+  {
+   "xy": [
+    1060,
+    930
+   ],
+   "chu": "Năm 1889: Pháp tập trung lực lượng lớn đàn áp",
+   "ben": "dich",
+   "t0": 32.3,
+   "t1": 35.6
+  }
+ ]
+}
