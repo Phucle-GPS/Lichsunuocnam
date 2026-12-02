@@ -1,0 +1,95 @@
+{
+ "id": "vu-quang-1894",
+ "che_do": "co",
+ "ten": "Vụ Quang 1894",
+ "ghi_chu": "Bản đồ CỔ: không dùng dữ liệu bản đồ hiện đại (OSM). Không vẽ sông (lời dẫn không nhắc, dòng chảy cổ không chắc). Căn cứ Vụ Quang (miền núi Hương Khê, Hà Tĩnh), thung lũng trận địa theo sử liệu, vị trí ước lượng. Tỉnh thành Hà Tĩnh ngoài khung, phía đông.",
+ "vung": {
+  "tay": 105.25,
+  "dong": 105.65,
+  "nam": 18.25,
+  "bac": 18.5
+ },
+ "song_xua": [],
+ "dia_danh": [
+  {
+   "ten": "Căn cứ Vụ Quang",
+   "lon": 105.355,
+   "lat": 18.33,
+   "loai": "thanh",
+   "trai": true
+  },
+  {
+   "ten": "Thung lũng Vụ Quang",
+   "lon": 105.41,
+   "lat": 18.39
+  }
+ ],
+ "tuyen": [
+  {
+   "ten": "Quân Pháp kéo vào đánh căn cứ",
+   "ben": "dich",
+   "diem": [
+    [
+     105.565,
+     18.45
+    ],
+    [
+     105.5,
+     18.435
+    ],
+    [
+     105.45,
+     18.41
+    ],
+    [
+     105.405,
+     18.38
+    ]
+   ]
+  },
+  {
+   "ten": "Nghĩa quân giả vờ rút lui",
+   "ben": "ta",
+   "diem": [
+    [
+     105.44,
+     18.405
+    ],
+    [
+     105.41,
+     18.38
+    ],
+    [
+     105.375,
+     18.35
+    ],
+    [
+     105.36,
+     18.335
+    ]
+   ]
+  },
+  {
+   "ten": "Quân Pháp rút chạy",
+   "ben": "dich",
+   "diem": [
+    [
+     105.405,
+     18.38
+    ],
+    [
+     105.45,
+     18.41
+    ],
+    [
+     105.5,
+     18.435
+    ],
+    [
+     105.565,
+     18.45
+    ]
+   ]
+  }
+ ]
+}

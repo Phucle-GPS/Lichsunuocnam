@@ -1476,3 +1476,36 @@ if (!only || only === 'ho-chuoi-1890') { const id = 'ho-chuoi-1890', H = moTran(
       { xy: at(R(3), .5), chu: 'Quân Pháp thiệt hại nặng, nhiều sĩ quan thương vong, phải rút lui', ben: 'dich', t0: 25.5, t1: 29.5 },
       { xy: HC, chu: 'Tên tuổi “Hùm xám Yên Thế” vang khắp nơi', ben: 'ta', t0: 29.7, t1: 33.4 }] };
   ghi(id, kb); }
+
+/* ==================== VỤ QUANG 1894 (Phan Đình Phùng – khởi nghĩa Hương Khê) ==================== */
+if (!only || only === 'vu-quang-1894') { const id = 'vu-quang-1894', H = moTran(id), { R, at, DD, ganDat, nrm } = H;
+  const CC = DD['Căn cứ Vụ Quang'], TL = DD['Thung lũng Vụ Quang'], bay = at(R(0), 1);   // trận địa: cuối đường quân Pháp tiến vào thung lũng
+  const lui = R(0).slice().reverse();   // quân Pháp rút ngược đường cũ
+  const [nx, ny] = nrm(R(0), .97), pb = [[1, .9], [1, .5], [-1, .9], [-1, .5]].map(([s, u]) => { const p = at(R(0), u * .3 + .7); return ganDat([p[0] + s * nx * 80, p[1] + s * ny * 80]); });
+  const kb = { ...CHUNG, chu_co_ta: 'CẦN VƯƠNG',
+    // Lời dẫn (đồng hồ cảnh bản đồ): 0,4 căn cứ Vụ Quang ở miền núi Hương Khê, hiểm trở, rừng rậm · 5,9 Cao Thắng chế tạo súng trường theo mẫu Pháp
+    // 12,5 Pháp kéo vào đánh căn cứ · 15 nghĩa quân giả rút, nhử vào thung lũng · 19,2 phục binh hai bên núi nổ súng (súng tự chế) · 25 Pháp thua to, rút chạy
+    may_quay: [[0, 900, 860, 560, 62, 0], [5.5, 820, 930, 460, 60, -4], [12.1, 1300, 540, 720, 64, -2], [15, 1150, 620, 560, 62, -4], [19.15, 1060, 650, 380, 56, -6],
+      [25, 1080, 640, 420, 58, -6], [29.16, 1250, 560, 640, 62, -2]],
+    may_quay_sau: [[0, TL[0] - 430, TL[1] - 100, 720, 64, 0], [9.6, TL[0] - 410, TL[1] - 120, 680, 62, -4]],
+    doan_quan: [
+      { ten: 'Phan Đình Phùng ở căn cứ', ben: 'ta', tuong: true, co: 'ĐÌNH PHÙNG', linh: 10, gian_cach: .15, duong: [ganDat([CC[0] - 30, CC[1] + 20]), ganDat([CC[0] + 6, CC[1] - 6])], t0: .3, t1: .8 },
+      { ten: 'Toán nghĩa quân nhử địch', ben: 'ta', tuong: true, co: 'NGHĨA QUÂN', linh: 6, gian_cach: .1, duong: 1, tu: 0, den: .02, t0: 12.6, t1: 12.9, an_sau: 15 },
+      { ten: 'Nghĩa quân giả vờ rút lui', ben: 'ta', tuong: true, co: 'NGHĨA QUÂN', linh: 6, gian_cach: .06, duong: 1, t0: 15.1, t1: 18.6, an_sau: 25 },
+      { ten: 'Quân Pháp kéo vào', ben: 'dich', tuong: true, co: 'PHÁP', linh: 16, ngua: 2, gian_cach: .025, duong: 0, t0: 12.6, t1: 19, nga_tai: 25.2, an_sau: 25.9 },
+      { ten: 'Quân Pháp rút chạy', ben: 'dich', linh: 7, gian_cach: .05, duong: lui, tu: 0, den: .8, t0: 25.9, t1: 28.8 }],
+    mui_ten: [{ duong: 0, ben: 'dich', net: 'dut', t0: 12.6, t1: 19 }, { duong: 1, ben: 'ta', t0: 15.1, t1: 18.6, day: 10 },
+      ...pb.map((p, i) => ({ duong: [p, at(R(0), .97 - (i % 2) * .12)], ben: 'ta', t0: 19.6 + i * .3, t1: 20.9 + i * .3, day: 10 })),
+      { duong: lui, ben: 'dich', net: 'dut', den: .8, t0: 25.9, t1: 28.8 }],
+    phuc_binh: pb.map((p, i) => ({ xy: p, ben: 'ta', t0: 19.2 + i * .25, huong_toi: bay })),
+    lua: [{ xy: bay, ban_kinh: 30, t0: 20, t1: 27, ngon: 5 }, { xy: at(R(0), .88), ban_kinh: 24, t0: 20.6, t1: 26, ngon: 4 }],
+    co_cam: [{ xy: ganDat([CC[0] + 16, CC[1] - 18]), ben: 'ta', t0: 6 }, { xy: ganDat([TL[0] + 14, TL[1] - 18]), ben: 'ta', t0: 26.2 }],
+    nhan: [
+      { xy: CC, chu: 'Căn cứ Vụ Quang – miền núi Hương Khê, Hà Tĩnh', ben: 'ta', t0: .5, t1: 3 },
+      { xy: [CC[0] + 160, CC[1] - 60], chu: 'Hiểm trở, rừng rậm', ben: 'ta', t0: 3.1, t1: 5.4 },
+      { xy: CC, chu: 'Tướng Cao Thắng chế tạo được súng trường theo mẫu súng Pháp', ben: 'ta', t0: 5.9, t1: 11.8 },
+      { xy: at(R(0), .3), chu: 'Quân Pháp kéo vào đánh căn cứ Vụ Quang', ben: 'dich', t0: 12.6, t1: 15 },
+      { xy: at(R(1), .5), chu: 'Nghĩa quân giả vờ rút lui, nhử địch vào sâu trong thung lũng', ben: 'ta', t0: 15.1, t1: 19.1 },
+      { xy: pb[0], chu: 'Phục binh hai bên núi đồng loạt nổ súng – bằng súng tự chế', ben: 'ta', t0: 19.2, t1: 24.9 },
+      { xy: at(R(0), .8), chu: 'Quân Pháp thua to, phải rút chạy, nhiều binh lính bị tiêu diệt', ben: 'ta', t0: 25, t1: 28.9 }] };
+  ghi(id, kb); }

@@ -1392,7 +1392,13 @@
         PTS(['Nghệ thuật đánh giặc trong rừng, dựa vào đồn lũy', 'Cuộc khởi nghĩa nông dân kéo dài gần 30 năm', 'Hoàng Hoa Thám – biểu tượng của ý chí bất khuất'], 'Khởi nghĩa Yên Thế cho thấy sức mạnh to lớn của người nông dân trong cuộc đấu tranh chống thực dân.'),
         END('Hố Chuối 1890 · Hoàng Hoa Thám')] },
 
-    /* 40 */ { id: 'vu-quang-1894', year: '1894', name: 'Vụ Quang 1894', who: 'Phan Đình Phùng', vs: 'Pháp', seed: 80, series: 'SỬ VIỆT · CẦN VƯƠNG',
+    /* 40 */ { id: 'vu-quang-1894', anh: [ // ảnh tư liệu (phim tài liệu) – nguồn & giấy phép: anh/vu-quang-1894/nguon.json
+        {"file": "01-hook.jpg", "slot": "hook", "caption": "Hương Khê (Hà Tĩnh) ngày nay – vùng núi của khởi nghĩa Hương Khê", "credit": "Ảnh: Phó Nháy · Public domain · Wikimedia Commons"},
+        {"file": "02-hero.jpg", "slot": "hero", "fit": "contain", "caption": "Đình nguyên tiến sĩ Phan Đình Phùng (1847 – 1895)", "credit": "Ảnh: Khuyết danh (sách in 1935) · Public domain · Wikimedia Commons"},
+        {"file": "03-moc.jpg", "slot": "moc", "fit": "contain", "caption": "Tượng đài Phan Đình Phùng ở Chợ Lớn, TP. Hồ Chí Minh", "credit": "Ảnh: Thuydaonguyen · CC BY-SA 3.0 · Wikimedia Commons"},
+        {"file": "04-ket.jpg", "slot": "ket", "caption": "Rừng cau ở Hương Khê, Hà Tĩnh (ảnh thời Pháp)", "credit": "Ảnh: Agence économique de l'Indochine · Public domain · Wikimedia Commons"}
+      ],
+      year: '1894', name: 'Vụ Quang 1894', who: 'Phan Đình Phùng', vs: 'Pháp', seed: 80, series: 'SỬ VIỆT · CẦN VƯƠNG',
       sources: ['Lịch sử Việt Nam – NXB Khoa học xã hội', 'Việt Nam sử lược'], hook: 'ĐỈNH CAO KHỞI NGHĨA HƯƠNG KHÊ', hookQ: 'TRẬN VỤ QUANG ĐÃ KHIẾN QUÂN PHÁP THẤT BẠI RA SAO?',
       scenes: [
         T('VỤ QUANG', 'TRẬN VỤ QUANG NĂM 1894', 'ĐỈNH CAO KHỞI NGHĨA HƯƠNG KHÊ', 'CẦN VƯƠNG', { say: 'Tháng 10 năm 1894, ở vùng núi Vụ Quang, Hà Tĩnh, nghĩa quân Hương Khê của Phan Đình Phùng giành thắng lợi lớn trước quân Pháp.' }),
