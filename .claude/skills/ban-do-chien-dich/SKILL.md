@@ -23,7 +23,7 @@ node tools/kiem-muot.mjs <id> --ban-xem                 # đo giật/khựng + x
 node tools/tap-ban-do.mjs <id> --snap 25,40,55,70,84        # dựng + kiểm + chụp khung → hyperframes/_snap/<id>/contact-sheet.jpg
 node tools/tap-ban-do.mjs <id> --render --app                 # dựng + kiểm + render + kiểm mượt + bản xem + đưa lên app
 ```
-- **Đưa lên app**: `node tools/phim-ban-do-app.mjs <id>` → `phim-ban-do/<id>.mp4` (720p ~14–16 MB) + `<id>.jpg` + `phim-ban-do/danh-sach.json`. App (cột Xưởng Lịch sử → "Phim bản đồ chiến dịch") đọc danh sách và phát trong hộp thoại. Commit cả thư mục `phim-ban-do/` (app trên GitHub Pages). Gỡ: `--xoa`.
+- **Đưa lên app**: `node tools/phim-ban-do-app.mjs <id>` → `phim-ban-do/<id>.mp4` (720p ~14–16 MB) + `<id>.jpg` + `phim-ban-do/danh-sach.json`. App (cột Xưởng Lịch sử → "Phim bản đồ chiến dịch") đọc danh sách (xếp theo năm) và phát ngay giữa sân khấu; bộ mẫu người que "Trận đánh lừng danh" và mục "Cảnh" đã gỡ khỏi cột trái (người dùng yêu cầu bỏ trùng lặp). Commit cả thư mục `phim-ban-do/` (app trên GitHub Pages). Gỡ: `--xoa`.
 - Render ~6 phút cho 95 giây phim → chạy nền, báo người dùng đang render.
 - Windows: gọi HyperFrames bằng `node …/hyperframes/bin/hyperframes.mjs` (không có `.bin/hyperframes` chạy trực tiếp). Đường dẫn ổ `C:` trong bộ lọc ffmpeg bị hiểu sai dấu `:` → ghi file tương đối (công cụ đã xử lý).
 - Bản gốc 1080p (~150–190 MB) chỉ xem được trên máy; **luôn gửi bản `-xem.mp4`** bằng SendUserFile để người dùng xem trên điện thoại/web.
