@@ -1,5 +1,5 @@
 /* Bộ nhớ đệm để app chạy cả khi không có mạng. Đổi VERSION mỗi khi cập nhật nội dung. */
-const VERSION = 'v26';
+const VERSION = 'v27';
 const CORE = [
   './',
   'index.html',
@@ -99,6 +99,7 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   if (/\.(mp4|webm)$/i.test(new URL(e.request.url).pathname)) return;   // phim phát theo đoạn (range) – không lưu đệm
   // mạng trước (luôn lấy bản mới), mất mạng thì dùng bản đã lưu
-  e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(VERSION).then(k => k.put(e.request, c)); return r; })
+  // cache: 'no-cache' = luôn hỏi lại máy chủ (không lấy bản cũ trình duyệt còn giữ) → app cài trên máy nhận bản mới ngay sau khi GitHub Pages dựng xong
+  e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => { const c = r.clone(); caches.open(VERSION).then(k => k.put(e.request, c)); return r; })
     .catch(() => caches.match(e.request, { ignoreSearch: true })));
 });

@@ -1675,7 +1675,12 @@ body.render .app{display:none}
   }
 
   /* ---------- cài ứng dụng (PWA) ---------- */
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    // updateViaCache 'none' + update(): mỗi lần mở app đều kiểm tra sw.js mới; có bản mới thì tải lại trang 1 lần để hiện giao diện mới
+    const coCu = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (coCu && !sessionStorage.getItem('swMoi')) { sessionStorage.setItem('swMoi', '1'); location.reload(); } });
+  }
   let installEvt = null;
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; $('bInstall').style.display = 'inline-flex'; });
   $('bInstall').onclick = async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice; installEvt = null; $('bInstall').style.display = 'none'; };
