@@ -483,6 +483,9 @@ button{cursor:pointer}
 .xw-bar{display:flex;gap:6px;margin-bottom:6px}.xw-bar .add{flex:1;margin:0}
 .btn.kit{padding:0 10px;font-size:15px}
 .xw-sub{font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--dim);margin:12px 2px 6px;display:flex;justify-content:space-between}
+.ky-head{margin:10px 2px 4px;padding:4px 6px;border-left:3px solid var(--gold);background:var(--panel2);border-radius:0 6px 6px 0;font-size:12px;font-weight:700;color:var(--gold)}
+.ky-head small{display:block;font-weight:500;font-size:10.5px;color:var(--muted)}
+.pbd i.ok{font-style:normal;color:#7fc28a}
 .edm{border:1px solid var(--line2);border-radius:10px;padding:8px 10px;margin-bottom:6px;background:var(--panel2)}
 .edm b{font-size:13px;display:block}.edm small{color:var(--muted);font-size:11px;display:block;margin:2px 0 6px}
 .edm audio{width:100%;height:30px}
@@ -576,7 +579,7 @@ button{cursor:pointer}
 #pbdStage{display:none;position:absolute;inset:0;width:100%;height:100%;background:#000;object-fit:contain}
 .pbd-cap{display:none;position:absolute;left:12px;top:10px;right:12px;font-size:12px;color:#ddd;text-shadow:0 1px 3px #000;pointer-events:none}
 .app.pbd-on #pbdStage,.app.pbd-on .pbd-cap{display:block}
-.app.pbd-on #frame,.app.pbd-on #bigplay,.app.pbd-on #notice,.app.pbd-on .transport,.app.pbd-on .tl,.app.pbd-on .right,.app.pbd-on #bExport,.app.pbd-on #bYT,.app.pbd-on #bFB,.app.pbd-on #epSel{display:none!important}
+.app.pbd-on #frame,.app.pbd-on #bigplay,.app.pbd-on .transport,.app.pbd-on .tl,.app.pbd-on .right,.app.pbd-on #bExport,.app.pbd-on #bYT,.app.pbd-on #epSel{display:none!important}
 .app.pbd-on{grid-template-columns:250px minmax(0,1fr) 0;grid-template-rows:48px minmax(0,1fr) 0}
 /* ---------- chế độ render ---------- */
 body.render{background:#000;overflow:hidden}
@@ -762,8 +765,14 @@ body.render .app{display:none}
           4. Để app ở chế độ <b>Development</b> là đủ: bạn (quản trị app & Fanpage) dùng được ngay, không cần Facebook duyệt.<br>
           5. Bấm <b>Kết nối Facebook</b> → đăng nhập → tick chọn Fanpage và đồng ý các quyền.</div></details>
       </div>
+      <div class="field fb-lich"><label>📅 Lịch đăng tự động · <b id="fbLichGio">17:30</b> mỗi ngày · phim bản đồ chiến dịch theo đúng trình tự thời gian</label>
+        <div class="summary" id="fbLichTT">…</div>
+        <div class="btnrow" style="margin-top:8px"><button class="btn primary" id="fbLichGo">📅 Lên lịch / bổ sung lịch 17:30</button><button class="btn ghost" id="fbLichXoa" title="Chỉ xóa ghi chép trong app (dùng khi đã xóa bài hẹn trên Facebook). Không xóa gì trên Facebook.">↺ Đặt lại ghi chép</button></div>
+        <div class="hint">Mỗi ngày 1 phim, bắt đầu từ trận sớm nhất chưa hẹn (Bắc thuộc → Ngô – Đinh – Tiền Lê → Lý → Trần → Hồ – Lê sơ → Tây Sơn → Nguyễn). Facebook giữ lịch và tự đăng đúng 17:30 kể cả khi tắt máy, nhưng chỉ cho hẹn trước tối đa 30 ngày: khi lịch sắp hết, app nhắc bạn mở lại đây bấm <b>bổ sung</b>.</div>
+        <div id="fbLichLog" class="summary" style="display:none"></div>
+      </div>
       <div class="field"><label>2 · Chọn video</label>
-        <div class="btnrow"><button class="btn" id="fbUseLast">🎬 Video vừa xuất trong app</button><button class="btn" id="fbPick">📁 Chọn file MP4 (chọn nhiều được)</button></div>
+        <div class="btnrow"><button class="btn" id="fbUsePbd">🗺 Phim bản đồ đang xem</button><button class="btn" id="fbUseLast">🎬 Video vừa xuất trong app</button><button class="btn" id="fbPick">📁 Chọn file MP4 (chọn nhiều được)</button></div>
         <div class="summary" id="fbFiles">Chưa chọn video.</div>
       </div>
       <div class="grid2">
@@ -1124,14 +1133,31 @@ body.render .app{display:none}
     buildPhimBanDo();
   }
   /* phim bản đồ chiến dịch (HyperFrames) đã duyệt: phim-ban-do/danh-sach.json ← tools/phim-ban-do-app.mjs */
+  /* thời kỳ lịch sử theo năm (trận cùng năm giữ thứ tự diễn ra như trong battles.js) */
+  const THOI_KY = [
+    [938, 'Thời Bắc thuộc', '40 – 931'],
+    [1009, 'Thời Ngô – Đinh – Tiền Lê', '938 – 1009'],
+    [1226, 'Thời Lý', '1009 – 1225'],
+    [1400, 'Thời Trần', '1226 – 1400'],
+    [1600, 'Thời Hồ – Hậu Trần – Lê sơ', 'chống Minh · 1400 – 1427'],
+    [1802, 'Thời Tây Sơn', '1771 – 1802'],
+    [9999, 'Thời Nguyễn – chống Pháp', '1858 – 1896']];
+  const thoiKy = nam => THOI_KY.findIndex(k => (+nam || 0) < k[0]);
+  function sapTheoThoiGian(ds) {
+    const vt = id => { const i = BATTLES.findIndex(b => b.id === id); return i < 0 ? 1e4 : i; };
+    return ds.slice().sort((a, b) => (+a.nam || 0) - (+b.nam || 0) || vt(a.id) - vt(b.id));
+  }
   let pbdTai = null;
   function taiPhimBanDo() {
-    return pbdTai || (pbdTai = fetch('phim-ban-do/danh-sach.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : { phim: [] }).then(j => { window._pbd = (j.phim || []).sort((a, b) => (+a.nam || 0) - (+b.nam || 0)); }).catch(() => { window._pbd = []; }).then(() => buildProjects()));
+    return pbdTai || (pbdTai = fetch('phim-ban-do/danh-sach.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : { phim: [] }).then(j => { window._pbd = sapTheoThoiGian(j.phim || []); }).catch(() => { window._pbd = []; }).then(() => { buildProjects(); fbNhacLich(); }));
   }
   function buildPhimBanDo() {
     if (!window._pbd) { taiPhimBanDo(); return; }
     const ds = window._pbd; $('pbdCount').textContent = ds.length ? ds.length + ' phim' : '';
-    $('pbdList').innerHTML = ds.length ? ds.map((f, i) => `<button class="proj pbd" data-i="${i}" title="${esc(f.mo_ta || '')}"><span class="y">${esc(String(f.nam || ''))}</span><span><b>🗺 ${esc(f.ten)}</b><small>Bản đồ 3D · ${esc(f.thoi_luong || '')}</small></span></button>`).join('') : '<div class="hint" style="margin:0 0 4px">Chưa có phim bản đồ.</div>';
+    const lich = fbLich(), nut = (f, i) => `<button class="proj pbd" data-i="${i}" title="${esc(f.mo_ta || '')}"><span class="y">${esc(String(f.nam || ''))}</span><span><b>🗺 ${esc(f.ten)}</b><small>Bản đồ 3D · ${esc(f.thoi_luong || '')}${lich.hen[f.id] ? ` · <i class="ok">📅 FB ${new Date(lich.hen[f.id].when).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' })}</i>` : ''}</small></span></button>`;
+    let html = '', ky = -1;
+    ds.forEach((f, i) => { const k = thoiKy(f.nam); if (k !== ky) { ky = k; const n = ds.filter(x => thoiKy(x.nam) === k).length; html += `<div class="ky-head">${esc(THOI_KY[k][1])} <small>${esc(THOI_KY[k][2])} · ${n} phim</small></div>`; } html += nut(f, i); });
+    $('pbdList').innerHTML = ds.length ? html : '<div class="hint" style="margin:0 0 4px">Chưa có phim bản đồ.</div>';
     document.querySelectorAll('.pbd').forEach(e => { e.onclick = () => xemPhimBanDo(+e.dataset.i, true); e.classList.toggle('on', pbdDang === +e.dataset.i); });
   }
   /* phát phim bản đồ ngay giữa sân khấu (thay cho bộ mẫu người que) */
@@ -1839,6 +1865,70 @@ body.render .app{display:none}
     $('fbAtL').textContent = w === 'series' ? 'Giờ đăng video đầu tiên' : 'Giờ đăng';
     if (!$('fbAt').value) { const d = new Date(Date.now() + 864e5); d.setHours(20, 0, 0, 0); $('fbAt').value = new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 16); }
   }
+  /* ---------- LỊCH ĐĂNG TỰ ĐỘNG 17:30: mỗi ngày 1 phim bản đồ, theo trình tự thời gian ----------
+     Facebook giữ lịch (scheduled_publish_time) nên tắt máy vẫn đăng; chỉ hẹn trước được ≤ 30 ngày → app nhắc bổ sung. */
+  function fbLich() { const l = Object.assign({}, store.get('fbLich', null) || {}); l.gio = l.gio || '17:30'; l.hen = l.hen || {}; return l; }
+  function fbKeHoach(toiDa) {
+    const l = fbLich(), [h, m] = l.gio.split(':').map(Number), now = Date.now();
+    const sapToi = Object.values(l.hen).map(x => x.when).filter(w => w > now);
+    let d = new Date(); d.setHours(h, m, 0, 0);
+    if (sapToi.length) { d = new Date(Math.max(...sapToi)); d.setDate(d.getDate() + 1); d.setHours(h, m, 0, 0); }
+    while (d - now < 15 * 6e4) d.setDate(d.getDate() + 1);
+    const han = now + 29 * 864e5, out = [];
+    for (const f of window._pbd || []) {
+      if (l.hen[f.id]) continue;
+      if (d.getTime() > han || out.length >= toiDa) break;
+      out.push({ f, when: new Date(d) }); d = new Date(d); d.setDate(d.getDate() + 1); d.setHours(h, m, 0, 0);
+    }
+    return out;
+  }
+  function fbLichUI() {
+    const l = fbLich(), ds = window._pbd || [], now = Date.now(), ngay = w => new Date(w).toLocaleDateString('vi-VN', { weekday: 'short', day: '2-digit', month: '2-digit' });
+    const daHen = ds.filter(f => l.hen[f.id]), chua = ds.filter(f => !l.hen[f.id]), sapToi = daHen.filter(f => l.hen[f.id].when > now).sort((a, b) => l.hen[a.id].when - l.hen[b.id].when);
+    const ke = fbKeHoach(99);
+    $('fbLichGio').textContent = l.gio;
+    $('fbLichTT').innerHTML = !ds.length ? 'Chưa tải được danh sách phim bản đồ.'
+      : `Đã hẹn <b>${daHen.length}/${ds.length}</b> phim${sapToi.length ? ` · sắp đăng: <b>${esc(sapToi[0].ten)}</b> (${ngay(l.hen[sapToi[0].id].when)} ${l.gio})${sapToi.length > 1 ? ` … đến ${ngay(l.hen[sapToi[sapToi.length - 1].id].when)}` : ''}` : ''}.`
+        + (!chua.length ? '<br>✔ Đã hẹn hết các phim.'
+          : `<br>Còn <b>${chua.length}</b> phim chưa hẹn. ` + (ke.length ? `Bấm nút dưới sẽ hẹn <b>${ke.length}</b> phim: ${ke.slice(0, 4).map(x => `${esc(x.f.ten)} (${ngay(x.when)})`).join(' → ')}${ke.length > 4 ? ' → …' : ''}`
+            : 'Lịch đã kín 30 ngày tới (giới hạn của Facebook) – vài ngày nữa mở lại đây bấm <b>bổ sung</b>.'));
+    $('fbLichGo').disabled = !ke.length;
+  }
+  async function taiFilePhim(f) {
+    const r = await fetch(f.video); if (!r.ok) throw new Error('Không tải được ' + f.video + ' (HTTP ' + r.status + ')');
+    return new File([await r.blob()], f.video.split('/').pop(), { type: 'video/mp4' });
+  }
+  function moTaPhim(f) {
+    const b = BATTLES.find(x => x.id === f.id), d = FBPost.describe(b || { name: f.ten }), k = THOI_KY[thoiKy(f.nam)];
+    const tags = (d.description.split('\n\n').pop() || '') + ' #BanDoChienDich';
+    return { title: `${f.ten} – Phim bản đồ chiến dịch`.slice(0, 250), description: [f.mo_ta, k ? `Thời kỳ: ${k[1]}.` : '', f.nguon || '', tags].filter(Boolean).join('\n\n') };
+  }
+  $('fbLichGo').onclick = async () => {
+    const page = fbPages.find(p => p.id === $('fbPage').value) || fbPages[0];
+    if (!page) return note('Kết nối Fanpage trước (bước 1 · Kết nối Facebook).', 5000);
+    const ke = fbKeHoach(99); if (!ke.length) return;
+    $('fbLichGo').disabled = true; const log = $('fbLichLog'); log.style.display = ''; log.innerHTML = '';
+    for (const { f, when } of ke) {
+      const line = document.createElement('div'); log.appendChild(line);
+      try {
+        line.innerHTML = `⏳ ${esc(f.ten)} – đang lấy phim…`;
+        const file = await taiFilePhim(f), d = moTaPhim(f);
+        const r = await FBPost.uploadVideo(page, file, { title: d.title, description: d.description, when, onProgress: p => line.innerHTML = `⏳ ${esc(f.ten)} – đang tải lên ${Math.round(p * 100)}%` });
+        const l = fbLich(); l.hen[f.id] = { when: when.getTime(), url: r.url, page: page.name }; store.set('fbLich', l);
+        FBPost.history.add({ at: Date.now(), when: when.getTime(), title: d.title, page: page.name, url: r.url });
+        line.innerHTML = `⏰ ${when.toLocaleString('vi-VN', { weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })} · <b>${esc(f.ten)}</b> · <a href="${r.url}" target="_blank" rel="noopener" style="color:var(--gold)">mở</a>`;
+      } catch (e) { line.innerHTML = `⚠ ${esc(f.ten)}: ${esc(e.message)} – dừng lại, các phim sau chưa hẹn.`; break; }   // dừng để giữ đúng trình tự thời gian
+      buildPhimBanDo();
+    }
+    fbLichUI();
+  };
+  $('fbLichXoa').onclick = () => { if (!confirm('Xóa ghi chép lịch đăng trong app? (Bài đã hẹn trên Facebook KHÔNG bị xóa – vào Meta Business Suite nếu muốn hủy.)')) return; const l = fbLich(); l.hen = {}; store.set('fbLich', l); fbLichUI(); buildPhimBanDo(); };
+  /* mở app: lịch còn ≤ 3 ngày mà vẫn còn phim chưa hẹn → nhắc bổ sung */
+  function fbNhacLich() {
+    const l = fbLich(), ds = window._pbd || [], ws = Object.values(l.hen).map(x => x.when); if (!ws.length || !ds.some(f => !l.hen[f.id])) return;
+    const conNgay = (Math.max(...ws) - Date.now()) / 864e5;
+    if (conNgay < 3) note(conNgay < 0 ? '📅 Lịch Facebook 17:30 đã hết – bấm "Đăng Facebook" → "Lên lịch / bổ sung" để đăng tiếp các trận sau.' : `📅 Lịch Facebook 17:30 chỉ còn ${Math.ceil(conNgay)} ngày – bấm "Đăng Facebook" → "bổ sung lịch".`, 9000);
+  }
   /* ---------- ĐĂNG YOUTUBE ---------- */
   let yuFileObj = null;
   function yuHist() { const h = YTUp.history.list().slice(0, 5); $('yuHist').innerHTML = h.length ? 'Đã đăng gần đây: ' + h.map(x => `<a href="${x.url}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.when ? ' (hẹn ' + new Date(x.when).toLocaleString('vi-VN') + ')' : ''}`).join(' · ') : ''; }
@@ -1979,7 +2069,7 @@ body.render .app{display:none}
     $('gStatus').textContent = `✔ Đã nạp ${ok.length} trận. Mở trận để nghe; Xuất video sẽ dùng giọng này.`; gPend = null; $('gRows').innerHTML = ''; $('gActs').style.display = 'none'; gShowStd(); buildProjects();
     if (P && ok.some(r => r.b.id === P.id)) reload(true);
   };
-  $('bFB').onclick = () => { $('fbApp').value = store.get('fbApp', ''); fbFill(); fbWhenUI(); $('fbModal').classList.add('on'); popIn($('fbModal')); };
+  $('bFB').onclick = () => { $('fbApp').value = store.get('fbApp', ''); fbFill(); fbWhenUI(); fbLichUI(); $('fbModal').classList.add('on'); popIn($('fbModal')); };
   $('fbClose').onclick = () => $('fbModal').classList.remove('on');
   $('fbWhen').onchange = fbWhenUI;
   $('fbConnect').onclick = async () => {
@@ -1988,7 +2078,13 @@ body.render .app{display:none}
     catch (e) { $('fbStatus').innerHTML = '⚠ ' + esc(e.message); }
   };
   $('fbPage').onchange = e => store.set('fbPage', e.target.value);
-  $('fbUseLast').onclick = () => { if (!window._lastExport) return note('Chưa có video vừa xuất. Bấm "Xuất video" trước, hoặc chọn file MP4.', 5000); fbSetFiles([window._lastExport]); };
+  $('fbUsePbd').onclick = async () => {
+    const f = (window._pbd || [])[pbdDang]; if (!f) return note('Chưa mở phim bản đồ nào – chọn một phim ở cột trái.', 5000);
+    $('fbFiles').textContent = '⏳ Đang lấy ' + f.ten + '…';
+    try { const file = await taiFilePhim(f); fbSetFiles([{ file, battle: BATTLES.find(b => b.id === f.id) }]); const d = moTaPhim(f); $('fbTitle').value = d.title; $('fbDesc').value = d.description; }
+    catch (e) { $('fbFiles').textContent = '⚠ ' + e.message; }
+  };
+  $('fbUseLast').onclick =() => { if (!window._lastExport) return note('Chưa có video vừa xuất. Bấm "Xuất video" trước, hoặc chọn file MP4.', 5000); fbSetFiles([window._lastExport]); };
   $('fbPick').onclick = () => { const i = $('fbFile'); i.value = ''; i.onchange = () => fbSetFiles([...i.files].map(f => ({ file: f, battle: battleOfFile(f) }))); i.click(); };
   $('fbHist').onclick = () => { const h = FBPost.history.list(); $('fbLog').innerHTML = h.length ? h.slice(0, 20).map(x => `${x.when ? '⏰ ' + new Date(x.when).toLocaleString('vi-VN') : '✔ ' + new Date(x.at).toLocaleString('vi-VN')} · <b>${esc(x.title)}</b> · ${esc(x.page)} · <a href="${x.url}" target="_blank" rel="noopener" style="color:var(--gold)">mở</a>`).join('<br>') : 'Chưa đăng video nào từ máy này.'; };
   $('fbGo').onclick = async () => {
