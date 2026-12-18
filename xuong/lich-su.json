@@ -63,6 +63,16 @@
    "mo_ta": "Zip gồm prompt từng clip, ảnh nhân vật (Ingredients), khung mở đầu từng clip (Frames to Video), giọng Manus, nhạc nền, phim người que mẫu và hướng dẫn."
   },
   {
+   "ten": "🎥 GÓI PROMPT KLING AI (dùng tài khoản Kling thường)",
+   "lenh": "node tools/kling.mjs goi <id-trận>",
+   "mo_ta": "Ra video/kling-<id>/ + .zip: prompt tiếng Anh từng clip 5/10 giây (16:9) theo lời dẫn và giọng Manus, prompt ảnh khung đầu, negative prompt theo thời kỳ, bảng mốc thời gian, hướng dẫn. Dán vào Kling trên web/app, tải clip về rồi Thêm ảnh/video vào dự án. Clip Kling là MINH HỌA AI – ghi rõ khi đăng."
+  },
+  {
+   "ten": "🎥 KLING API – tạo clip tự động (cần khóa API, 1 clip mẫu trước)",
+   "lenh": "node tools/kling.mjs tao <id-trận> [--thu | --clip 3,4 | --tat-ca]",
+   "mo_ta": "Gửi prompt trong gói lên Kling API, chờ và tải clip về video/kling-<id>/clips/. Mặc định chỉ tạo clip mẫu đầu tiên; --thu xem trước không gọi mạng; ảnh khung-dau/clip-NN.jpg → image-to-video. Khóa: biến môi trường KLING_ACCESS_KEY + KLING_SECRET_KEY hoặc ~/.kling.json trên máy chạy lệnh (không ghi vào repo). Xem trạng thái: node tools/kling.mjs xem <id>."
+  },
+  {
    "ten": "Xuất PHIM TÀI LIỆU của một trận (16:9) – ảnh tư liệu + người que + giọng Manus",
    "lenh": "node tools/render-video.mjs <id-trận> --nguoi-dan --nhac hungca-<số>",
    "mo_ta": "Mặc định của mục Trận đánh lừng danh. Ảnh tư liệu ở anh/<id>/ (chú thích + nguồn, giấy phép), câu hỏi mở đầu, cảnh người que theo lời dẫn xen bản đồ/sơ đồ, thẻ giới thiệu, người dẫn ở góc, nhạc Hùng ca tự hạ khi có giọng Manus, −14 LUFS."
