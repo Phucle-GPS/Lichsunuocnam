@@ -39,6 +39,25 @@ function negTheoThoiKy(neg, b) {
   if (nam < 1850) return neg;
   return neg.split(',').map(x => x.trim()).filter(x => x && !/european ships or soldiers|^firearms$|anachronistic flags/i.test(x)).join(', ');
 }
+/* GÓI VIẾT TAY: kling/<id>.json (phong cách chung, nhân vật có ảnh tham chiếu, prompt từng clip bám lời dẫn) */
+function goiVietTay(b, giong, KB) {
+  fs.mkdirSync(path.join(DIR, 'nhan-vat'), { recursive: true }); fs.mkdirSync(path.join(DIR, 'giong-manus'), { recursive: true });
+  const NV = Object.fromEntries(KB.nhan_vat.map(n => [n.ma, n]));
+  KB.nhan_vat.forEach((n, k) => fs.writeFileSync(path.join(DIR, 'nhan-vat', `${pad(k + 1)}-${n.ma}.txt`), `NHÂN VẬT ${n.ma} – ${n.ten}\nTạo ẢNH THAM CHIẾU trong Kling (Image, tỉ lệ 16:9 hoặc 3:4), chọn ảnh đẹp nhất, lưu tên ${pad(k + 1)}-${n.ma}.png\n\nIMAGE PROMPT:\n${n.prompt_anh}\n\nMÔ TẢ (đã ghép sẵn vào prompt các clip có nhân vật này):\n${n.mo_ta}\n`));
+  b.scenes.forEach((_, i) => { const f = path.join(ROOT, 'loi-dan', id, pad(i + 1) + '.mp3'); if (fs.existsSync(f)) fs.copyFileSync(f, path.join(DIR, 'giong-manus', `canh-${pad(i + 1)}.mp3`)); });
+  const dau = [0]; giong.forEach(g => dau.push(+(dau[dau.length - 1] + g + 1).toFixed(2)));
+  const daDung = {}, jobs = [];
+  KB.clip.forEach((c, k) => {
+    const n = k + 1, t0 = dau[c.canh - 1] + (daDung[c.canh] || 0); daDung[c.canh] = (daDung[c.canh] || 0) + c.thoi_luong;
+    const ds = (c.nhan_vat || []).map(m => NV[m]).filter(Boolean);
+    const prompt = [c.prompt, ds.length ? 'Characters: ' + ds.map(x => x.mo_ta).join('; ') + '.' : '', KB.phong_cach, 'No dialogue, no on-screen text, no subtitles.'].filter(Boolean).join(' ').replace(/\s+/g, ' ').slice(0, 2450);
+    const sc = b.scenes[c.canh - 1];
+    jobs.push({ clip: n, canh: c.canh, nhan: c.nhan, bat_dau: +t0.toFixed(1), thoi_luong: c.thoi_luong, ti_le: '16:9', nhan_vat: c.nhan_vat || [], prompt, negative_prompt: KB.negative, prompt_anh: c.prompt_anh + ' ' + KB.phong_cach.replace(/, no text on screen\.?/, '.'), loi_dan: sc ? sc.say : '' });
+    fs.writeFileSync(path.join(DIR, 'prompt', `clip-${pad(n)}.txt`), `CLIP ${pad(n)} · Cảnh ${c.canh} · ${c.nhan}\n${c.thoi_luong} giây · 16:9 · bắt đầu ở giây ${t0.toFixed(1)} của phim\nNhân vật (ảnh tham chiếu đính kèm): ${ds.length ? ds.map(x => x.ma + ' – ' + x.ten).join(', ') : 'không'}\nLời dẫn đi kèm (giọng Manus, cảnh ${c.canh}): ${sc ? sc.say : ''}\n\nVIDEO PROMPT (dán vào Kling):\n${prompt}\n\nNEGATIVE PROMPT:\n${KB.negative}\n\nẢNH KHUNG ĐẦU (tùy chọn – tạo trong Kling Image rồi dùng Image to Video, lưu khung-dau/clip-${pad(n)}.png):\n${jobs[jobs.length - 1].prompt_anh}\n`);
+  });
+  fs.writeFileSync(path.join(DIR, '00-PHONG-CACH.txt'), `PHONG CÁCH CHUNG (đã ghép vào mọi prompt):\n${KB.phong_cach}\n\nNEGATIVE PROMPT CHUNG:\n${KB.negative}\n\nGHI CHÚ LỊCH SỬ:\n${KB.ghi_chu}\n`);
+  return { jobs, tong: dau[dau.length - 1], vietTay: true };
+}
 function goi() {
   const ctx = { document: {}, console }; ctx.window = ctx; vm.createContext(ctx);
   for (const f of ['battles.js', 'lib/aiprompt.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
@@ -46,8 +65,9 @@ function goi() {
   const probe = f => +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString();
   const giong = b.scenes.map((_, i) => { const f = path.join(ROOT, 'loi-dan', id, pad(i + 1) + '.mp3'); return fs.existsSync(f) ? probe(f) : 8; });
   fs.rmSync(DIR, { recursive: true, force: true }); fs.mkdirSync(path.join(DIR, 'prompt'), { recursive: true }); fs.mkdirSync(path.join(DIR, 'khung-dau'), { recursive: true });
-  const jobs = []; let t = 0;
-  b.scenes.forEach((sc, i) => {
+  const KBf = path.join(ROOT, 'kling', id + '.json'); let jobs = [], t = 0, vietTay = false;
+  if (fs.existsSync(KBf)) { const r = goiVietTay(b, giong, JSON.parse(fs.readFileSync(KBf, 'utf8'))); jobs = r.jobs; t = r.tong; vietTay = true; }
+  else b.scenes.forEach((sc, i) => {
     const ps = ctx.AIPrompt.forScene(b, sc, i), moi = (giong[i] + 1) / ps.length;   // thời lượng khối giọng chia đều cho các clip của cảnh
     ps.forEach((p, k) => {
       const dur = moi > 6.5 ? 10 : 5, n = jobs.length + 1;
@@ -59,11 +79,19 @@ function goi() {
     t += giong[i] + 1;
   });
   fs.writeFileSync(JOBS, JSON.stringify({ tran: b.name, id, tong_giay: +t.toFixed(1), clip: jobs }, null, 1) + '\n');
-  const bang = jobs.map(j => `clip-${pad(j.clip)}  cảnh ${j.canh}  ${String(j.bat_dau).padStart(5)}s  ${j.thoi_luong}s  ${j.nhan}`).join('\n');
-  fs.writeFileSync(path.join(DIR, 'HUONG-DAN.txt'), `GÓI KLING AI – ${b.name.toUpperCase()} (Xưởng film Lịch sử Việt Nam)
-${jobs.length} clip, khung 16:9, tổng ≈ ${t.toFixed(0)} giây theo giọng Manus.
+  const bang = jobs.map(j => `clip-${pad(j.clip)}  cảnh ${j.canh}  ${String(j.bat_dau).padStart(5)}s  ${j.thoi_luong}s  ${j.nhan}${j.nhan_vat && j.nhan_vat.length ? '  [' + j.nhan_vat.join(', ') + ']' : ''}`).join('\n');
+  const buocVietTay = vietTay ? `BƯỚC 0 – ẢNH THAM CHIẾU NHÂN VẬT (làm 1 lần, dùng cho mọi clip)
+   Mở thư mục nhan-vat/: mỗi file là 1 nhân vật. Tạo ảnh bằng Kling Image (dán IMAGE PROMPT), chọn ảnh đẹp nhất,
+   lưu đúng tên (vd. 01-TRAC.png). Đọc 00-PHONG-CACH.txt để biết phong cách và ghi chú lịch sử.
+   Khi tạo từng clip, đính kèm ảnh của các nhân vật ghi trong ngoặc [ ] ở bảng mốc thời gian (tính năng tham chiếu
+   nhiều ảnh / Elements của Kling, nếu tài khoản có), hoặc dùng Image to Video với ảnh khung đầu.
 
-CÁCH 1 – TÀI KHOẢN KLING THƯỜNG (web/app)
+` : '';
+  fs.writeFileSync(path.join(DIR, 'HUONG-DAN.txt'), `GÓI KLING AI – ${b.name.toUpperCase()} (Xưởng film Lịch sử Việt Nam)
+${jobs.length} clip, khung 16:9, tổng ≈ ${t.toFixed(0)} giây theo giọng Manus${vietTay ? ' · kịch bản hình ảnh viết tay (kling/' + id + '.json)' : ''}.
+Giọng Manus từng cảnh ở giong-manus/ để canh thời lượng – KHÔNG dùng tiếng nói do Kling tạo.
+
+${buocVietTay}CÁCH 1 – TÀI KHOẢN KLING THƯỜNG (web/app)
 1. Mở Kling → Video → chọn mô hình mới nhất, tỉ lệ 16:9, thời lượng như ghi trong từng file prompt/clip-NN.txt.
 2. Dán VIDEO PROMPT vào ô prompt, NEGATIVE PROMPT vào ô negative (nếu có). Tắt/bỏ âm thanh do Kling tạo.
 3. Muốn nhân vật, trang phục nhất quán: tạo ảnh khung đầu bằng IMAGE PROMPT (Kling Image), rồi dùng Image to Video.
@@ -79,7 +107,7 @@ CÁCH 2 – TỰ ĐỘNG QUA KLING API (cần khóa API, phí API tính riêng)
    node tools/kling.mjs tao ${id} --tat-ca  (tạo các clip còn lại)
    Clip tải về: clips/clip-NN.mp4. Khóa API đặt trong biến môi trường hoặc ~/.kling.json – không ghi vào repo.
 
-MỐC THỜI GIAN (giây tính từ đầu phim):
+MỐC THỜI GIAN (giây tính từ đầu phim; clip Kling 5/10 giây có thể dài hơn đoạn lời – cắt bớt khi ghép):
 ${bang}
 `);
   const zip = path.join(ROOT, 'video', `kling-${id}.zip`); fs.rmSync(zip, { force: true });
